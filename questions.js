@@ -423,11 +423,10 @@ const questions = [
     category: "Yerüstü quyular. Təzahürlərin səbəbləri",
     correctIndex: 0,
     optionExplanations: [
-      "Aşağıdakı şəklə baxaq.\n\nŞəkildə a xətti yer səthini, c xətti isə su ilə qazın sərhəddini göstərir. b xətti qaz papağının ən yuxarı nöqtəsindən keçir.\nMəsələnin şərti təsdiqləyir ki, X nöqtəsindəki təzyiq Y və Z nöqtələrindəki təzyiqdən yuxarı olur və soruşur ki, bu niyə belədir.\n\nb xəttinin keçdiyi dərinlikdə hər hansı bir nöqtədə lay təzyiqini iki yolla hesablamaq olar:\n1) sadəcə olaraq a ilə b arasındakı hidrostatik təzyiqi hesablamaq, və ya\n2) c dərinlikdəki hidrostatik təzyiqdən b ilə c arasındakı hidrostatik təzyiqi çıxmaq kifayətdir.\nBizim məsələdə qaz papağı yuxarıdan keçirməyən layla bağlandığından birinci üsul yaramır. Ona görə də ikinci üsuldan istifadə etmək məcburiyyətində qalırıq.\n\nBelə olduqda da aşkardır ki, X nöqtəsində təzyiq Y nöqtəsindəki təzyiqdən ona görə çox olur ki, X-in altındakı qazın sıxlığı (və ya hidrostatikası) Y nöqtəsinin altındakı lay suyunun sıxlığından kiçikdir.",
+      "Aşağıdakı şəklə baxaq.\n[image1.png]\n\nŞəkildə a xətti yer səthini, c xətti isə su ilə qazın sərhəddini göstərir. b xətti qaz papağının ən yuxarı nöqtəsindən keçir.\nMəsələnin şərti təsdiqləyir ki, X nöqtəsindəki təzyiq Y və Z nöqtələrindəki təzyiqdən yuxarı olur və soruşur ki, bu niyə belədir.\n\nb xəttinin keçdiyi dərinlikdə hər hansı bir nöqtədə lay təzyiqini iki yolla hesablamaq olar:\n1) sadəcə olaraq a ilə b arasındakı hidrostatik təzyiqi hesablamaq, və ya\n2) c dərinlikdəki hidrostatik təzyiqdən b ilə c arasındakı hidrostatik təzyiqi çıxmaq kifayətdir.\nBizim məsələdə qaz papağı yuxarıdan keçirməyən layla bağlandığından birinci üsul yaramır. Ona görə də ikinci üsuldan istifadə etmək məcburiyyətində qalırıq.\n\nBelə olduqda da aşkardır ki, X nöqtəsində təzyiq Y nöqtəsindəki təzyiqdən ona görə çox olur ki, X-in altındakı qazın sıxlığı (və ya hidrostatikası) Y nöqtəsinin altındakı lay suyunun sıxlığından kiçikdir.",
       "Artezian effektinin qaz papağı ilə birbaşa əlaqəsi yoxdur. O, ancaq lay suyu sütununun hündürlüyü ilə əlaqədardır.",
       "Qaz (söhbət real qazdan gedir!!) papağının yuxarı hissəsində əslində onun sıxlığı daha böyük yox, daha kiçik olan fazası yerləşir (məsələn, atmosferdə olduğu kimi).",
     ],
-    image: "images/image1.png",
   },
   {
     question:
@@ -438,10 +437,9 @@ const questions = [
     optionExplanations: [
       "Təsadüfi və ya çaşdırıcı ədəddir",
       "Təsadüfi və ya çaşdırıcı ədəddir",
-      "Aşağıdakı şəklə bax:\n\nb xəttinin dərinliyi = 4000 ft\nc xəttinin dərinliyi = 5400 ft\n\nOna görə də X nöqtəsindəki lay təzyiqi:\n5400 x 0,465 - 1400 x 0,1 = 2511 - 140 = 2371 psi",
+      "Aşağıdakı şəklə bax:\n[image1.png]\nb xəttinin dərinliyi = 4000 ft\nc xəttinin dərinliyi = 5400 ft\n\nOna görə də X nöqtəsindəki lay təzyiqi:\n5400 x 0,465 - 1400 x 0,1 = 2511 - 140 = 2371 psi",
       "Təsadüfi və ya çaşdırıcı ədəddir",
     ],
-    image: "images/image1.png",
   },
   {
     question:
@@ -548,18 +546,10 @@ const questions = [
     category: "Yerüstü quyular. Təzahürlərin səbəbləri",
     correctIndex: 0,
     optionExplanations: [
-      "Düzgün cavabı başa düşmək üçün aşağıdakıları nəzərə almaq lazımdır:\n\nÇökmə (sedimentar) suxurlar yer qabığı materialının aşınaraq xırdalanması və həmin hissəciklərin su və ya hava kütlələrinin hərəkəti vasitəsilə, eləcə də öz ağırlığının təsirilə daha çökək yerlərdə toplanması nəticəsində yaranmışdır. Yer səthinin təxminən dörddən üçünün su ilə örtüldüyünü nəzərə alsaq, qəbul etməliyik ki, bu laylar əsasən su altında, yəni dəniz dibində formalaşmışdır.\n\nŞəkil A-da şərti olaraq artıq formalaşmış birinci lay (Lay A) göstərilir.\n\nTutaq ki, birinci layın üzərində növbəti lay (Lay B) əmələ gəlməyə başlamışdır (Şəkil B).\n\nBu zaman A layı B layının ağırlığı nəticəsində sıxılaraq kipləşir və onun tərkibindəki su B layına, oradan isə daha yuxarı keçərək dəniz suyuna qarışır.\n\nNövbəti laylar əmələ gəldikcə bu proses təkrar olunur (Şəkil C) və hər bir lay özündən yuxarıda yerləşən laylara nisbətən daha sıx olur. Bu zaman lay suyunun yuxarıya qalxmasına maneə yaranmadıqda onun təzyiqi dərinliyi üçün normal olaraq qalır.\n\nAmma bu proses heç də həmişə yuxarıda təsvir olunduğu kimi getmir. Bu cür layların müəyyən yerlərində tez-tez keçirməyən zonalar yaranır. Şəkil D-də belə bir zonanın konturu göstərilmişdir. Həmin keçirməyən zonaların daxilində qalmış hissələrdən artıq suyun çıxması mümkün olmur və növbəti laylar yarandıqca və ağırlıq artdıqca, su təzyiqi tamamilə öz üzərinə götürür (qaz kimi sıxıla bilmədiyindən). Beləliklə, orada həm anomal yüksək lay təzyiqi yaranır (Şəkil E və F), həm də suxurlar sıxılmaya/kipləşməyə məruz qalmadığı üçün daha az sıxlığa malik olurlar.\n\nTəcrübə göstərir ki, bu fenomen qazma zamanı rast gəlinən anomal yüksək lay təzyiqinin ən çox yayılmış səbəbidir.",
+      "Düzgün cavabı başa düşmək üçün aşağıdakıları nəzərə almaq lazımdır:\n\nÇökmə (sedimentar) suxurlar yer qabığı materialının aşınaraq xırdalanması və həmin hissəciklərin su və ya hava kütlələrinin hərəkəti vasitəsilə, eləcə də öz ağırlığının təsirilə daha çökək yerlərdə toplanması nəticəsində yaranmışdır. Yer səthinin təxminən dörddən üçünün su ilə örtüldüyünü nəzərə alsaq, qəbul etməliyik ki, bu laylar əsasən su altında, yəni dəniz dibində formalaşmışdır.\n\nŞəkil A-da şərti olaraq artıq formalaşmış birinci lay (Lay A) göstərilir.\n[image2a.png]\nTutaq ki, birinci layın üzərində növbəti lay (Lay B) əmələ gəlməyə başlamışdır.\n[image2b.png]\nBu zaman A layı B layının ağırlığı nəticəsində sıxılaraq kipləşir və onun tərkibindəki su B layına, oradan isə daha yuxarı keçərək dəniz suyuna qarışır.\n\nNövbəti laylar əmələ gəldikcə bu proses təkrar olunur (Şəkil C) \n[image2c.png]\n və hər bir lay özündən yuxarıda yerləşən laylara nisbətən daha sıx olur. Bu zaman lay suyunun yuxarıya qalxmasına maneə yaranmadıqda onun təzyiqi dərinliyi üçün normal olaraq qalır.\n\nAmma bu proses heç də həmişə yuxarıda təsvir olunduğu kimi getmir. Bu cür layların müəyyən yerlərində tez-tez keçirməyən zonalar yaranır. Şəkil D-də \n[image2d.png]\nbelə bir zonanın konturu göstərilmişdir. Həmin keçirməyən zonaların daxilində qalmış hissələrdən artıq suyun çıxması mümkün olmur və növbəti laylar yarandıqca və ağırlıq artdıqca, su təzyiqi tamamilə öz üzərinə götürür (qaz kimi sıxıla bilmədiyindən). Beləliklə, orada həm anomal yüksək lay təzyiqi yaranır (Şəkil E və F), \n[image2e.png]\n \n[image2f.png]\nhəm də suxurlar sıxılmaya/kipləşməyə məruz qalmadığı üçün daha az sıxlığa malik olurlar.\n\nTəcrübə göstərir ki, bu fenomen qazma zamanı rast gəlinən anomal yüksək lay təzyiqinin ən çox yayılmış səbəbidir.",
       "Təsadüfi seçilmiş cavabdır",
       "Təsadüfi seçilmiş cavabdır",
       "Təsadüfi seçilmiş cavabdır",
-    ],
-    images: [
-      "images/image2a.png",
-      "images/image2b.png",
-      "images/image2c.png",
-      "images/image2d.png",
-      "images/image2e.png",
-      "images/image2f.png",
     ],
   },
   {
@@ -1032,7 +1022,7 @@ const questions = [
   },
   {
     question:
-      "Verilir: Quyunun dərinliyi 9020 ft TVD, 9 5/8 Başmaq 9000 ft TVD, İşçi məhlulun sıxlığı 10,3 ppg. Yarılma testi aparılmış və qrafik alınmışdır. Qrafikdən istifadə edərək yarılma təzyiqini tapın.",
+      "Verilir: Quyunun dərinliyi 9020 ft TVD, 9 5/8 Başmaq 9000 ft TVD, İşçi məhlulun sıxlığı 10,3 ppg. Yarılma testi aparılmış və qrafik alınmışdır. Qrafikdən istifadə edərək yarılma təzyiqini tapın.\n[image3.png]",
     options: ["1200 psi", "1400 psi", "1600 psi", "1800 psi"],
     category: "Yerüstü quyular. Layın yarılması və MQİT",
     correctIndex: 1,
@@ -1042,11 +1032,10 @@ const questions = [
       "Qrafikdən səhv oxunmuş ədəddir.",
       "Qrafikdən səhv oxunmuş ədəddir.",
     ],
-    image: "images/image3.png",
   },
   {
     question:
-      "Verilir: Quyunun dərinliyi 9020 ft TVD, 9 5/8 Başmaq 9000 ft TVD, İşçi məhlulun sıxlığı 10,3 ppg. Yarılma testi aparılmış və qrafik alınmışdır. Qrafikdən istifadə edərək quyunun növbəti hissəsini qazarkən istifadə oluna bilən məhlulun maksimal sıxlığını tapın.",
+      "Verilir: Quyunun dərinliyi 9020 ft TVD, 9 5/8 Başmaq 9000 ft TVD, İşçi məhlulun sıxlığı 10,3 ppg. Yarılma testi aparılmış və qrafik alınmışdır. Qrafikdən istifadə edərək quyunun növbəti hissəsini qazarkən istifadə oluna bilən məhlulun maksimal sıxlığını tapın.\n[image3.png]",
     options: ["12,0 ppg", "12,6 ppg", "13,2 ppg", "13,8 ppg"],
     category: "Yerüstü quyular. Layın yarılması və MQİT",
     correctIndex: 2,
@@ -1056,11 +1045,10 @@ const questions = [
       "Maksimal məhlul sıxlığı = 1400 / 9000 / 0.052 + 10.3 = 13.2 ppg.",
       "Səhv hesablamanın nəticəsidir.",
     ],
-    image: "images/image3.png",
   },
   {
     question:
-      "Verilir: Quyunun dərinliyi 9020 ft TVD, 9 5/8 Başmaq 9000 ft TVD, İşçi məhlulun sıxlığı 10,3 ppg. Yarılma testi aparılmış və qrafik alınmışdır. Qrafikdən istifadə edərək başmağı yaran həqiqi təzyiqi tapın.",
+      "Verilir: Quyunun dərinliyi 9020 ft TVD, 9 5/8 Başmaq 9000 ft TVD, İşçi məhlulun sıxlığı 10,3 ppg. Yarılma testi aparılmış və qrafik alınmışdır. Qrafikdən istifadə edərək başmağı yaran həqiqi təzyiqi tapın.\n[image3.png]",
     options: ["4820 psi", "5620 psi", "6220 psi", "6820 psi"],
     category: "Yerüstü quyular. Layın yarılması və MQİT",
     correctIndex: 2,
@@ -1070,7 +1058,6 @@ const questions = [
       "Başmağı yaran həqiqi təzyiq = 1400 + 9000 x 10.3 x 0.052 = 6220 psi.",
       "Səhv hesablamanın nəticəsidir.",
     ],
-    image: "images/image3.png",
   },
   {
     question:
@@ -1133,13 +1120,12 @@ const questions = [
     correctIndex: [1, 3, 5],
     optionExplanations: [
       "Açıq lülənin qısa olması başmağa düşən təzyiqi azaldır, çünki qaz daha az genişlənir.",
-      "Quyuda lay fluidinin həcmi çox olduqca, onun hər yerində, o cümlədən quyu ağzında da təzyiqlər daha yüksək olur ki, bu da MQİT-in aşma ehtimalını artırır. (Şəkil image4a.png və image4b.png-ə baxın)",
+      "Quyuda lay fluidinin həcmi çox olduqca, onun hər yerində, o cümlədən quyu ağzında da təzyiqlər daha yüksək olur ki, bu da MQİT-in aşma ehtimalını artırır. (Şəkil \n[image4a.png]\n və \n[image4b.png]\n-ə baxın)",
       "Quyuda lay fluidinin həcmi az olduqca təzyiqlər daha aşağı olur.",
       "Aşkardır: əgər bilərəkdən (məsələn, ehtiyat kimi) və ya bilməyərəkdən quyuda böyük müsbət balans saxlanılırsa, bu yol verilə bilən təzyiqin aşma ehtimalını artırır.",
       "Kiçik müsbət balans təzyiqləri aşağı saxlayır.",
       "Fluidin qaz olduğu hallarda, açıq lülənin daha uzun olması ümumiyyətlə başmağa düşən təzyiqin daha yüksək olmasına səbəb ola bilər. Quyunun boğulması zamanı qaz həlqəvi fəza ilə yuxarı hərəkət etdikcə genişlənir və genişləndikcə daha çox məhlulun yerini tutaraq hidrostatikanı azaldır. Bu səbəbdən də quyudakı təzyiqləri artırır. Şəkil A-da açıq lülə B-yə nisbətən qısa olduğundan başmağa çatınca o, daha az genişlənmişdir və buna görə də oraya daha az təzyiq verir.",
     ],
-    images: ["images/image4a.png", "images/image4b.png"],
   },
   {
     question:
@@ -1530,10 +1516,9 @@ const questions = [
     correctIndex: 1,
     optionExplanations: [
       "Səhvdir. Aşağıdakı şəklə baxaq. Şəkildə qazın həlqəvi fəzada miqrasiya etməsi zamanı quyudibi təzyiq sabit saxlanıldığı halda QB-nun və HF-nın dəyişmə qrafiki göstərilmişdir. Bu şəkil əyani şəkildə göstərir ki, quyudibi təzyiqi sabit saxlamaq üçün QB-nun təzyiqi sabit saxlanmalıdır. HF-nın təzyiqi bu zaman müəyyən əyri üzrə artır.",
-      "Düzgün cavab b. Aşağıdakı şəklə baxaq (image5.png). Şəkil əyani şəkildə göstərir ki, quyudibi təzyiqi sabit saxlamaq üçün QB-nun təzyiqi sabit saxlanmalıdır. HF-nın təzyiqi bu zaman müəyyən əyri üzrə artır. Bu şəraitdə əgər biz HF –nın təzyiqini sabit saxlamaq istəsək, onda QB-nun təzyiqi, və deməli quyudibi təzyiq aşağı düşəcəkdir.",
+      "Düzgün cavab b. Aşağıdakı şəklə baxaq \n[image5.png]\n. Şəkil əyani şəkildə göstərir ki, quyudibi təzyiqi sabit saxlamaq üçün QB-nun təzyiqi sabit saxlanmalıdır. HF-nın təzyiqi bu zaman müəyyən əyri üzrə artır. Bu şəraitdə əgər biz HF –nın təzyiqini sabit saxlamaq istəsək, onda QB-nun təzyiqi, və deməli quyudibi təzyiq aşağı düşəcəkdir.",
       "Səhvdir.",
     ],
-    image: "images/image5.png",
   },
 
   {
@@ -1840,11 +1825,10 @@ const questions = [
     category: "Yerüstü quyular. Boğma metodları",
     correctIndex: 0,
     optionExplanations: [
-      "Aşağıdakı şəkillərə baxaq.\n\n[Şəkil 1: image6.png]\n\nŞəkil A-da QB-nun daxili həcmi açıq lülə minus fluidin başmaq altındakı həcmindən kiçik, Şəkil B-də isə QB-nun daxili həcmi açıq lülə minus fluidin başmaq altındakı həcmindən böyükdür.\n\nYuxarıda bir neçə dəfə istinad edilmiş iki müddəanı bir daha təkrar edək:\n1) quyunun hər hansı bir nöqtəsində təzyiqi hesablamaq üçün lay təzyiqindən quyunun dibindən həmin nöqtəyə qədər olan hidrostatikanı çıxmaq olar.\n2) belə hallarda biz quyunun ən zəif nöqtəsi başmağı hesab edirik.\n\nTutaq ki, biz G/A metodundan istifadə edirik.\nYuxarıdakı şəkillərə bu baxımdan yanaşsaq görərik ki, QB-nun daxili həcmi kiçik olanda (Şəkil A) fluid paçkası başmağa çatana qədər ağır məhlul baltadan çıxaraq həlqəvi fəzaya daxil olur və orada hidrostatikanı artırır. Bu səbəbdən başmağa düşən təzyiq qazmaçı metoduna nisbətən az olur.\nBöyük olduqda isə (Şəkil B) onun açıq lülədə olduğu zaman başmaqdan aşağıdakı hidrostatika artmır, çünki ağır məhlul baltadan çıxana qədər paçka başmağı keçir. Bu halda qazmaçı metodu ilə G/A metodu arasında bu mənada fərq olmur.",
+      "Aşağıdakı şəkillərə baxaq.\n\n[image6.png]\n\nŞəkil A-da QB-nun daxili həcmi açıq lülə minus fluidin başmaq altındakı həcmindən kiçik, Şəkil B-də isə QB-nun daxili həcmi açıq lülə minus fluidin başmaq altındakı həcmindən böyükdür.\n\nYuxarıda bir neçə dəfə istinad edilmiş iki müddəanı bir daha təkrar edək:\n1) quyunun hər hansı bir nöqtəsində təzyiqi hesablamaq üçün lay təzyiqindən quyunun dibindən həmin nöqtəyə qədər olan hidrostatikanı çıxmaq olar.\n2) belə hallarda biz quyunun ən zəif nöqtəsi başmağı hesab edirik.\n\nTutaq ki, biz G/A metodundan istifadə edirik.\nYuxarıdakı şəkillərə bu baxımdan yanaşsaq görərik ki, QB-nun daxili həcmi kiçik olanda (Şəkil A) fluid paçkası başmağa çatana qədər ağır məhlul baltadan çıxaraq həlqəvi fəzaya daxil olur və orada hidrostatikanı artırır. Bu səbəbdən başmağa düşən təzyiq qazmaçı metoduna nisbətən az olur.\nBöyük olduqda isə (Şəkil B) onun açıq lülədə olduğu zaman başmaqdan aşağıdakı hidrostatika artmır, çünki ağır məhlul baltadan çıxana qədər paçka başmağı keçir. Bu halda qazmaçı metodu ilə G/A metodu arasında bu mənada fərq olmur.",
       "Cavab a-dan aydındır.",
       "Cavab a-dan aydındır.",
     ],
-    image: "images/image6.png",
   },
   {
     question:
@@ -1924,11 +1908,10 @@ const questions = [
     category: "Yerüstü quyular. Boğma metodları",
     correctIndex: 0,
     optionExplanations: [
-      "Cavab aşağıdakı şəkildən aydındır. Burada tünd rənglə şaquli quyuda QB-nun təzyiqinin düşmə qrafiki göstərilmişdir. Açıq rənglə həmin təzyiqin maili hissəsi olan quyuda düşmə qrafiki göstərilmişdir. Burada maili quyu üçün qrafikin sınma nöqtəsi quyunun profilinin əyilmə nöqtəsinə uyğundur.\n\n[Şəkil: image7.png]\n\nMaili quyuda ağır məhlulun səthdən baltaya qədər vurulması zamanı QB-nun təzyiqi şaquli quyuya nisbətən daha aşağı olur. Bunun səbəbi ondadır ki, maili quyuda ağır məhlulun yaratdığı hidrostatik təzyiq daha azdır, çünki eyni alət üzrə dərinlikdə şaquli hündürlük fərqi daha azdır.",
+      "Cavab aşağıdakı şəkildən aydındır. Burada tünd rənglə şaquli quyuda QB-nun təzyiqinin düşmə qrafiki göstərilmişdir. Açıq rənglə həmin təzyiqin maili hissəsi olan quyuda düşmə qrafiki göstərilmişdir. Burada maili quyu üçün qrafikin sınma nöqtəsi quyunun profilinin əyilmə nöqtəsinə uyğundur.\n\n[image7.png]\n\nMaili quyuda ağır məhlulun səthdən baltaya qədər vurulması zamanı QB-nun təzyiqi şaquli quyuya nisbətən daha aşağı olur. Bunun səbəbi ondadır ki, maili quyuda ağır məhlulun yaratdığı hidrostatik təzyiq daha azdır, çünki eyni alət üzrə dərinlikdə şaquli hündürlük fərqi daha azdır.",
       "Düzgün cavabdan aydındır.",
       "Düzgün cavabdan aydındır.",
     ],
-    image: "images/image7.png",
   },
   {
     question:
@@ -1968,10 +1951,9 @@ const questions = [
     correctIndex: [1, 2],
     optionExplanations: [
       "Qaz paçkası preventora çatan zaman quyuağzı təzyiq özünün maksimal qiymətini alır. Başmağın təzyiqinə gəldikdə isə, fluid paçkası içəri keçib qurtaran andan onun təzyiqi sabit qalır. Buna görə də bu cavab düzgün deyil.",
-      "Aşağıdakı şəkillərə baxaq.\n\n[Şəkil: image8.png]\n\nAçıq lülənin uzunluğundan asılı olaraq iki hal baş verə bilər:\n1) Açıq lülənin uzunluğu nisbətən qısadır və qazın yuxarısı başmağa çatan an onun hündürlüyü (H2) ilkin hündürlükdən (H1) azdır. Bu halda başmağa düşən təzyiqin maksimum qiyməti qazın quyunun dibində olduğu momentə təsadüf edəcəkdir.\n2) Açıq lülənin uzunluğu nisbətən uzundur və qazın yuxarısı başmağa çatan an onun hündürlüyü (H3) ilkin hündürlükdən (H1-dən) çoxdur. Bu halda başmağa düşən təzyiqin maksimum qiyməti paçkanın başmağın altında olduğu momentə təsadüf edəcəkdir.\n\nBeləliklə, fluid başmağa çatanda başmaqda təzyiq maksimal qiymət ala bilər.",
+      "Aşağıdakı şəkillərə baxaq.\n\n[image8.png]\n\nAçıq lülənin uzunluğundan asılı olaraq iki hal baş verə bilər:\n1) Açıq lülənin uzunluğu nisbətən qısadır və qazın yuxarısı başmağa çatan an onun hündürlüyü (H2) ilkin hündürlükdən (H1) azdır. Bu halda başmağa düşən təzyiqin maksimum qiyməti qazın quyunun dibində olduğu momentə təsadüf edəcəkdir.\n2) Açıq lülənin uzunluğu nisbətən uzundur və qazın yuxarısı başmağa çatan an onun hündürlüyü (H3) ilkin hündürlükdən (H1-dən) çoxdur. Bu halda başmağa düşən təzyiqin maksimum qiyməti paçkanın başmağın altında olduğu momentə təsadüf edəcəkdir.\n\nBeləliklə, fluid başmağa çatanda başmaqda təzyiq maksimal qiymət ala bilər.",
       "Şəkil A-da fluid quyuya düşmüş, quyu bağlanmış və təzyiqlər stabilləşmişdir. Bu zaman onun tutduğu hündürlük H1-dir. Miqrasiya etdikcə, fluid paçkası AşQB-nun ətrafından qalxaraq QB-nun ətrafına keçir (Şəkil B). Bu mərhələdə genişlənmə yavaş getdiyindən və QB-nun ətrafında HF-nın en kəsiyinin sahəsi daha böyük olduğundan o, daha az hündürlük tutur. Bu da başmaqdan aşağı hidrostatikanın artmasına və başmağın təzyiqinin düşməsinə səbəb olur.\n\nAçıq lülənin uzunluğundan asılı olaraq bundan sonra iki hal baş verə bilər:\n1) Açıq lülənin uzunluğu nisbətən qısadır və qazın yuxarısı başmağa çatan an onun hündürlüyü (H2) ilkin hündürlükdən (H1) azdır. Bu halda başmağa düşən təzyiqin maksimum qiyməti qazın quyunun dibində olduğu momentə təsadüf edəcəkdir.\n2) Açıq lülənin uzunluğu nisbətən uzundur və qazın yuxarısı başmağa çatan an onun hündürlüyü (H3) ilkin hündürlükdən (H1-dən) çoxdur. Bu halda başmağa düşən təzyiqin maksimum qiyməti paçkanın başmağın altında olduğu momentə təsadüf edəcəkdir.\n\nBeləliklə, quyu bağlanan zaman da başmaqda təzyiq maksimal qiymət ala bilər.",
     ],
-    image: "images/image8.png",
   },
   {
     question:
@@ -2516,11 +2498,10 @@ const questions = [
     correctIndex: 1,
     optionExplanations: [
       "Bu, Boyl qanununa görə 3000 psi təzyiqdə qazın tutduğu həcmdir: 1000 × 10 / 3000 = 3,3 qalon.",
-      "Düzgün cavab: 5,0 qalon. Aşağıdakı şəklə baxaq (image9.png). Tutaq ki, balonun həcmi 10 qalondur. Azotla ilkin yükləmə zamanı balonda işçi (hidravlik) maye yoxdur və onun təzyiqi 1000 psi – dır. Fluidlə tam yükləndikdə onun təzyiqi 3000 psi-ya çatır. Boyl qanununa görə akkumulyator balonunda qazın hansı həcmi tutduğunu tapmaq olar: 1000 x 10 / 3000 = 3,3 qalon. API normativlərinə görə bu balondan mayeni onun təzyiqi 1200 psi-ya düşüncəyə qədər götürmək olar. Yenə də Boyl qanununa görə bu təzyiqdə balondakı qazın həcmini hesablamaq olar: 1000 x 10 / 1200 = 8,3 qalon. Buradan belə çıxır ki, təzyiq 3000 psi-dan 1200 psi-ya düşüncə qazın həcmi 5 qalon artmışdır. Bu isə o deməkdir ki, balondan 5 qalon maye götürülmüşdür. Buna faydalı maye deyilir. Yuxarıdakıları bir ifadə ilə yazsaq alarıq: 1000 x 10/1200 - 1000 x 10/3000 = 5 qalon.",
+      "Düzgün cavab: 5,0 qalon. Aşağıdakı şəklə baxaq \n[image9.png]\n. Tutaq ki, balonun həcmi 10 qalondur. Azotla ilkin yükləmə zamanı balonda işçi (hidravlik) maye yoxdur və onun təzyiqi 1000 psi – dır. Fluidlə tam yükləndikdə onun təzyiqi 3000 psi-ya çatır. Boyl qanununa görə akkumulyator balonunda qazın hansı həcmi tutduğunu tapmaq olar: 1000 x 10 / 3000 = 3,3 qalon. API normativlərinə görə bu balondan mayeni onun təzyiqi 1200 psi-ya düşüncəyə qədər götürmək olar. Yenə də Boyl qanununa görə bu təzyiqdə balondakı qazın həcmini hesablamaq olar: 1000 x 10 / 1200 = 8,3 qalon. Buradan belə çıxır ki, təzyiq 3000 psi-dan 1200 psi-ya düşüncə qazın həcmi 5 qalon artmışdır. Bu isə o deməkdir ki, balondan 5 qalon maye götürülmüşdür. Buna faydalı maye deyilir. Yuxarıdakıları bir ifadə ilə yazsaq alarıq: 1000 x 10/1200 - 1000 x 10/3000 = 5 qalon.",
       "Bu, Boyl qanununa görə 1200 psi təzyiqdə qazın tutduğu həcmdir: 1000 × 10 / 1200 = 8,3 qalon.",
       "Bu, balonun tam həcmidir, faydalı maye deyil.",
     ],
-    image: "images/image9.png",
   },
   {
     question:
@@ -2530,11 +2511,10 @@ const questions = [
     correctIndex: 1,
     optionExplanations: [
       "Səhv hesablamanın nəticəsidir.",
-      "Düzgün cavab: 12,5 qalon. Yuxarıdakı tapşırıqdakı qeydə nəzər salsaq, dərhal deyə bilərik ki, bu balondan 12,5 qalon faydalı maye götürmək olar. Hesablama yenə də oxşardır: 1000 x 25/1200 - 1000 x 25/3000 = 20,8 - 8,3 = 12,5 qalon. Burada onu yadda saxlamaq olar ki, hər hansı tutumlu balondan API normativlərinə görə ancaq onun həcminin yarısı qədər faydalı maye götürmək olar. 25 qalonluq balon üçün bu 12,5 qalon edir.",
+      "Düzgün cavab: 12,5 qalon. \n[image9.png]\nYuxarıdakı tapşırıqdakı qeydə nəzər salsaq, dərhal deyə bilərik ki, bu balondan 12,5 qalon faydalı maye götürmək olar. Hesablama yenə də oxşardır: 1000 x 25/1200 - 1000 x 25/3000 = 20,8 - 8,3 = 12,5 qalon. Burada onu yadda saxlamaq olar ki, hər hansı tutumlu balondan API normativlərinə görə ancaq onun həcminin yarısı qədər faydalı maye götürmək olar. 25 qalonluq balon üçün bu 12,5 qalon edir.",
       "Bu, 1200 psi təzyiqdə qazın tutduğu həcmdir: 1000 × 25 / 1200 = 20,8 qalon.",
       "Bu, balonun tam həcmidir, faydalı maye deyil.",
     ],
-    image: "images/image9.png",
   },
   {
     question:
@@ -2853,7 +2833,7 @@ const questions = [
   },
   {
     question:
-      "Qazma zamanı stansiyadakı manometrlərin göstəriciləri belədir (heç bir funksiya işlədilməmişdir): [image10.png] Düzgün cavabı seçin:",
+      "Qazma zamanı stansiyadakı manometrlərin göstəriciləri belədir (heç bir funksiya işlədilməmişdir): \n[image10.png]\n Düzgün cavabı seçin:",
     options: [
       "Hər şey qaydasındadır.",
       "Hidravlik sistemdə sızma vardır.",
@@ -2868,11 +2848,10 @@ const questions = [
       "Problem ancaq tənzimləyicidə olsaydı başqa əlamətlər olmalıydı. Məsələn, akkumulyatorun təzyiqi azalardısa, amma universal preventorun təzyiqi artardısa, onda tənzimləyici buraxardı. Başqa nümunələr də gətirmək olar.",
       "Normativlərə görə nasosların işə salma releləri onları akkumulyatorun təzyiqi 10% düşəndə işə salmalıdır. 3000 psi-lıq sistem üçün bu ədəd 2700 psi-ya bərabərdir. Amma sxemdən göründüyü kimi akkumulyatorun təzyiqi hələ 2900 psi-ya bərabərdir.",
     ],
-    image: "images/image10.png",
   },
   {
     question:
-      "Qazma zamanı stansiyadakı manometrlərin göstəriciləri belədir (heç bir funksiya işlədilməmişdir): [image11.png] Düzgün cavabı seçin:",
+      "Qazma zamanı stansiyadakı manometrlərin göstəriciləri belədir (heç bir funksiya işlədilməmişdir): \n[image11.png]\n Düzgün cavabı seçin:",
     options: [
       "Hər şey qaydasındadır.",
       "Hidravlik sistemdə sızma vardır.",
@@ -2887,11 +2866,10 @@ const questions = [
       "Manifoldun təzyiqinin azalmasına baxmayaraq, nə akkumulyatorun, nə də universal preventorun təzyiqi azalmır. Problem ancaq manifoldun tənzimləyicisindədir.",
       "Akkumulyatorun təzyiqi öz nominal qiymətindədir (3000 psi). Ona görə də kontakt manometrlər hələ ki nasosları qoşmamalıdır.",
     ],
-    image: "images/image11.png",
   },
   {
     question:
-      "Qazma zamanı stansiyadakı manometrlərin göstəriciləri belədir (heç bir funksiya işlədilməmişdir): [image12.png] Düzgün cavabı seçin:",
+      "Qazma zamanı stansiyadakı manometrlərin göstəriciləri belədir (heç bir funksiya işlədilməmişdir): \n[image12.png]\n Düzgün cavabı seçin:",
     options: [
       "Hər şey qaydasındadır.",
       "Hidravlik sistemdə sızma vardır.",
@@ -2906,11 +2884,10 @@ const questions = [
       "Tənzimləyicilər düzgün işləməsəydi, təzyiqlər ya çox yüksək, ya da çox aşağı olardı. Burada isə bütün təzyiqlər normal həddədir (3000 psi). Tənzimləyicilər düzgün işləyir.",
       "Nasoslar işləməsəydi, akkumulyator təzyiqi tədricən aşağı düşərdi, çünki sistemdəki təbii sızmalar (kiçik olsa da) akkumulyatoru boşaldar. Lakin akkumulyator təzyiqi 3000 psi-də sabitdir. Bu da nasosların normal işlədiyini göstərir.",
     ],
-    image: "images/image12.png",
   },
   {
     question:
-      "Quyu işləyərək universal preventorla bağlanmışdır. Universal preventorun təzyiqi düşərək yenidən qalxmışdır və indi manometrlər aşağıdakıları göstərir: [image13.png] Düzgün cavabı seçin:",
+      "Quyu işləyərək universal preventorla bağlanmışdır. Universal preventorun təzyiqi düşərək yenidən qalxmışdır və indi manometrlər aşağıdakıları göstərir: \n[image13.png]\n Düzgün cavabı seçin:",
     options: [
       "Hər şey qaydasındadır.",
       "Hidravlik sistemdə sızma vardır.",
@@ -2925,7 +2902,6 @@ const questions = [
       "Tənzimləyicilər düzgün işləməsəydi, universal preventorun təzyiqi dəyişərdi (ya çox yüksək, ya da çox aşağı olardı). Lakin universal preventorun təzyiqi 3000 psi-də sabitdir. Buna görə də tənzimləyicilər düzgün işləyir.",
       "Akkumulyatorun təzyiqinin 2500 psi-ya düşməsinə baxmayaraq nasoslar işləmir. API RP 53 normativlərinə görə akkumulyatorun təzyiqi 10% düşdükdə (3000 psi üçün 2700 psi) nasoslar avtomatik işə düşməlidir. Lakin təzyiq 2500 psi-ya düşdüyü halda nasoslar işləmirsə, deməli ya relelər (kontakt manometrlər), ya da nasoslar özləri işləmir.",
     ],
-    image: "images/image13.png",
   },
   {
     question:
@@ -3122,11 +3098,10 @@ const questions = [
     correctIndex: [1, 3],
     optionExplanations: [
       "Bu düzgün cavab deyil. Qapağın kipləşdiricisinin buraxdığını göstərmək nəzarət dəliyinin funksiyası deyil.",
-      "Düzgün cavabdır. Aşağıdakı şəklə baxaq [image14.png]. Şəklin sağ tərəfi açma kamerası, sol tərəfi isə quyunun içərisidir. Aydındır ki, ştokun əsas kipləşdiricisi buraxarsa, nəzarət dəliyindən qazma məhlulu çıxacaqdır. Bu dəliyin köməyilə həm də açma kamerasının kipləşdiricisinin buraxdığını bilmək olar: əgər açma kamerasının kipgəcləri buraxarsa, onda dəlikdən hidravlik maye axacaqdır.",
+      "Düzgün cavabdır. Aşağıdakı şəklə baxaq.\n [image14.png]\n Şəklin sağ tərəfi açma kamerası, sol tərəfi isə quyunun içərisidir. Aydındır ki, ştokun əsas kipləşdiricisi buraxarsa, nəzarət dəliyindən qazma məhlulu çıxacaqdır. Bu dəliyin köməyilə həm də açma kamerasının kipləşdiricisinin buraxdığını bilmək olar: əgər açma kamerasının kipgəcləri buraxarsa, onda dəlikdən hidravlik maye axacaqdır.",
       "Bu düzgün cavab deyil. Nəzarət dəliyinin əlaqəli olduğu boşluq normal halda sınaq zamanı təzyiqə məruz qalmamalıdır.",
       "Düzgün cavabdır. Əgər nəzarət dəliyi olmasaydı, onda əsas kipləşdirici buraxdığı hallarda təzyiq plaşkanın açma kamerasına keçə və onu zədələyə bilərdi. Beləliklə, nəzarət dəliyi açma kamerasının zədələnməsinin qarşısını alır.",
     ],
-    image: "images/image14.png",
   },
   {
     question:
@@ -4233,11 +4208,10 @@ const questions = [
     correctIndex: 1,
     optionExplanations: [
       "Səhv hesablamanın nəticəsidir.",
-      "Aşağıdakı şəklə baxaq.[image15.png] Dənizin dərinliyi 350 fut, başmağın dənizin dibindən dərinliyi 800 - (70 + 350) = 380 fut olduğundan, başmağın yarılma təzyiqi: 350 × 0,45 + 380 × 0,7 = 157,5 + 266 = 423,5 psi = 423 psi (aşağı yuvarlaşdırırıq). İndi bu təzyiqi sıxlığa çevirsək: 423 / 800 / 0,052 = 10,1 ppg (aşağı yuvarlaşdırırıq).",
+      "Aşağıdakı şəklə baxaq.\n[image15.png]\n Dənizin dərinliyi 350 fut, başmağın dənizin dibindən dərinliyi 800 - (70 + 350) = 380 fut olduğundan, başmağın yarılma təzyiqi: 350 × 0,45 + 380 × 0,7 = 157,5 + 266 = 423,5 psi = 423 psi (aşağı yuvarlaşdırırıq). İndi bu təzyiqi sıxlığa çevirsək: 423 / 800 / 0,052 = 10,1 ppg (aşağı yuvarlaşdırırıq).",
       "Səhv hesablamanın nəticəsidir.",
       "Səhv hesablamanın nəticəsidir.",
     ],
-    image: "images/image15.png",
   },
   {
     question:
@@ -4298,10 +4272,9 @@ const questions = [
     correctIndex: 1,
     optionExplanations: [
       "Hər iki halda bağlama funksiyasını yerinə yetirən kameraların porşenlərinin sahəsi b-dəkindən az olacaqdır.",
-      "Bu zaman bağlama funksiyasını yerinə yetirən iki kameranın porşenlərinin ümumi sahəsi daha böyük olduğundan, bağlanma üçün daha az təzyiq tələb olunur (aşağıdakı şəklə bax - image16.png).",
+      "Bu zaman bağlama funksiyasını yerinə yetirən iki kameranın porşenlərinin ümumi sahəsi daha böyük olduğundan, bağlanma üçün daha az təzyiq tələb olunur. Aşağıdakı şəklə bax.\n[image16.png]",
       "Hər iki halda bağlama funksiyasını yerinə yetirən kameraların porşenlərinin sahəsi b-dəkindən az olacaqdır.",
     ],
-    image: "images/image16.png",
   },
   {
     question:
@@ -4550,10 +4523,9 @@ const questions = [
     category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
     correctIndex: 1,
     optionExplanations: [
-      "Səhvdir. Məkik klapanın vəzifəsi bir kollektoru o birindən ayırmaqdır (şəklə baxaq)[image17.png]. Burada məkik klapanın bir konstruksiyasının sxematik quruluşu göstərilmişdir. Təsəvvür edək ki, bu preventorlardan birinin bağlama xəttinin üstündəki klapandır. Sol və sağ tərəflərdə uyğun olaraq sarı və göy kollektorlardan gələn işçi xəttlər göstərilmişdir. Hal-hazırda sarı kollektor işləyir. Ona görə məkik sağ tərəfə hərəkət etmiş və göy kollektordan gələn girişi bağlamışdır. Sarı kollektordan gələn işçi maye aşağı, preventorun bağlama kamerasına gedərək onu bağlayır. Göründüyü kimi onun pilot sistemlə heç bir əlaqəsi yoxdur.",
+      "Səhvdir. Məkik klapanın vəzifəsi bir kollektoru o birindən ayırmaqdır. Səklə baxaq.\n[image17.png]\n Burada məkik klapanın bir konstruksiyasının sxematik quruluşu göstərilmişdir. Təsəvvür edək ki, bu preventorlardan birinin bağlama xəttinin üstündəki klapandır. Sol və sağ tərəflərdə uyğun olaraq sarı və göy kollektorlardan gələn işçi xəttlər göstərilmişdir. Hal-hazırda sarı kollektor işləyir. Ona görə məkik sağ tərəfə hərəkət etmiş və göy kollektordan gələn girişi bağlamışdır. Sarı kollektordan gələn işçi maye aşağı, preventorun bağlama kamerasına gedərək onu bağlayır. Göründüyü kimi onun pilot sistemlə heç bir əlaqəsi yoxdur.",
       "Doğrudur. Məkik klapanlar işçi sistemi pilot sistemindən ayırmaq üçün deyil, bir kollektoru digərindən ayırmaq üçündür.",
     ],
-    image: "images/image17.png",
   },
   {
     question:
@@ -4672,11 +4644,10 @@ const questions = [
     correctIndex: 1,
     optionExplanations: [
       "Səhv cavabdır. Selector tipli klapanlar yerüstü quyularda istifadə olunur və blok vəziyyətində təzyiqi saxlayır.",
-      "Preventorların idarəetmə sistemlərində istifadə olunan 4-yollu 3-vəziyyətli klapanlar, selector və manipulyator tipli olurlar. Selektor tipli klapanlar yerüstü quyularda, manipulyator tiplilər isə sualtı quyularda işlənir. Hər iki tipin iş prinsipini izah edək. Aşağıdakı şəkillərə baxaq. Şəkil A-da selector klapanın iş prinsipi göstərilmişdir (YERÜSTÜ SİSTEMLƏR!). [image18.png]. Bu klapan bağlı vəziyyətə qoyularkən işçi maye təzyiq altında girişdən bağlama xəttinə gedir. Bu zaman klapanın açma xətti çıxış xətti ilə birləşir və açma xəttindəki maye bu yolla rezervuara qayıdır. Klapan açıq vəziyyətə qoyularkən təzyiq açma xəttinə verilir. Bu zaman bağlama xətti çıxışla birləşir və oradakı maye rezervuara qayıdır. Blok vəziyyətinə qoyulduqda isə giriş, açma və bağlama xəttləri bağlanır. Yalnız çıxış xətti rezervuara açıq qalır. Şəkil B-də manipulyator klapanın iş prinsipi göstərilmişdir (SUALTI SİSTEMLƏR!). [image19.png]. Bu klapanlar açıq və bağlı vəziyyətə qoyulduqda yollar selector klapanlardakı kimi birləşir. Blok vəziyyətinə qoyulduqda isə fərqli vəziyyət alınır: açma və bağlama xəttləri çıxış xətti ilə birləşir və onlardan qayıdan maye SPM klapanlardan çıxaraq dənizə tökülür. Giriş xətti isə bağlanır. Göründüyü kimi burada təzyiq ancaq giriş xəttində qalır.",
+      "Preventorların idarəetmə sistemlərində istifadə olunan 4-yollu 3-vəziyyətli klapanlar, selector və manipulyator tipli olurlar. Selektor tipli klapanlar yerüstü quyularda, manipulyator tiplilər isə sualtı quyularda işlənir. Hər iki tipin iş prinsipini izah edək. Aşağıdakı şəkillərə baxaq. Şəkil A-da selector klapanın iş prinsipi göstərilmişdir (YERÜSTÜ SİSTEMLƏR!). \n[image18.png]\n Bu klapan bağlı vəziyyətə qoyularkən işçi maye təzyiq altında girişdən bağlama xəttinə gedir. Bu zaman klapanın açma xətti çıxış xətti ilə birləşir və açma xəttindəki maye bu yolla rezervuara qayıdır. Klapan açıq vəziyyətə qoyularkən təzyiq açma xəttinə verilir. Bu zaman bağlama xətti çıxışla birləşir və oradakı maye rezervuara qayıdır. Blok vəziyyətinə qoyulduqda isə giriş, açma və bağlama xəttləri bağlanır. Yalnız çıxış xətti rezervuara açıq qalır. Şəkil B-də manipulyator klapanın iş prinsipi göstərilmişdir (SUALTI SİSTEMLƏR!). \n[image19.png]\n Bu klapanlar açıq və bağlı vəziyyətə qoyulduqda yollar selector klapanlardakı kimi birləşir. Blok vəziyyətinə qoyulduqda isə fərqli vəziyyət alınır: açma və bağlama xəttləri çıxış xətti ilə birləşir və onlardan qayıdan maye SPM klapanlardan çıxaraq dənizə tökülür. Giriş xətti isə bağlanır. Göründüyü kimi burada təzyiq ancaq giriş xəttində qalır.",
       "Səhv cavabdır. Selector tipli klapanlar yerüstü quyularda istifadə olunur, sualtı quyularda isə manipulyator tipli klapanlar istifadə olunur.",
       "Səhv cavabdır. Sualtı quyularda manipulyator tipli klapanlar blok vəziyyətində təzyiqi saxlamır, buraxır.",
     ],
-    images: ["images/image18.png", "images/image19.png"],
   },
   {
     question:

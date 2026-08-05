@@ -13,6 +13,31 @@ const esc = (s) =>
 const setsEq = (a, b) => a.size === b.size && [...a].every((x) => b.has(x));
 const frac = (n, d) =>
   `<span class="frac"><span class="fn">${n}</span><span class="fd">${d}</span></span>`;
+const escRaw = (s) =>
+  String(s ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+const keepNL = (s) =>
+  String(s ?? "")
+    .replace(/[ \t]+/g, " ")
+    .replace(/\r/g, "")
+    .trim();
+let imgQueue = [];
+const nextImgTag = () =>
+  imgQueue.length
+    ? `<img class="q-img" src="${clean(imgQueue.shift())}" alt="şəkil" loading="lazy">`
+    : "";
+const rich = (s) =>
+  escRaw(keepNL(s))
+    .replace(/\[image\]/gi, () => nextImgTag())
+    .replace(
+      /\[\s*((?:[\w.-]+\/)*[\w-]+\.(?:png|jpe?g|gif|webp|svg))\s*\]/gi,
+      (m, name) =>
+        `<img class="q-img" src="${name.includes("/") ? name : "images/" + name}" alt="şəkil" loading="lazy">`,
+    )
+    .replace(/\n/g, "<br>");
 
 const LS_KEY = "wcq-state-v1";
 let state = {};
@@ -101,7 +126,7 @@ function buildSidebar() {
     html += `</div>`;
   });
 
-  html += `<div class="nav-title">Arayış</div>
+  html += `<div class="nav-title">SAHƏ VAHİDLƏR SİSTEMİ</div>
     <button class="nav-item ${view.name === "formulas" ? "active" : ""}" data-nav="formulas">${ICONS.calc}<span class="label">Düsturlar</span></button>`;
 
   nav.innerHTML = html;
@@ -589,7 +614,7 @@ function quizIdxs() {
 
 function renderOptions(q, st, multi) {
   let html = multi
-    ? `<p class="hint">Bu sualda bir neçə düzgün cavab var.</p>`
+    ? `<p class="hint">Bu sualda ${q.correctIndex.length} düzgün cavab var — seçim sayı tamamlanan kimi avtomatik yoxlanılır.</p>`
     : "";
   q.options.forEach((opt, i) => {
     let cls = "option";
@@ -602,13 +627,11 @@ function renderOptions(q, st, multi) {
       else if (isSel) cls += " wrong";
     }
     html += `<div><button class="${cls}" data-i="${i}" ${st ? "disabled" : ""}>
-      <span class="letter">${String.fromCharCode(97 + i)}</span><span>${esc(opt)}</span></button>`;
+      <span class="letter">${String.fromCharCode(97 + i)}</span><span>${rich(opt)}</span></button>`;
     if (st && q.optionExplanations && q.optionExplanations[i])
-      html += `<div class="expl">${esc(q.optionExplanations[i])}</div>`;
+      html += `<div class="expl">${rich(q.optionExplanations[i])}</div>`;
     html += `</div>`;
   });
-  if (multi && !st)
-    html += `<button class="btn primary" id="checkBtn">Cavabı yoxla</button>`;
   if (st)
     html += `<div class="result ${st.ok ? "ok" : "bad"}">${st.ok ? "✔ Düzgün cavab!" : "✘ Səhv cavab"}</div>`;
   return html;
@@ -643,6 +666,8 @@ function renderQuiz() {
   const isMulti = Array.isArray(q.correctIndex);
   const isDiagram = clean(q.questionType) === "diagram-labeling";
 
+  imgQueue = q.images ? [...q.images] : q.image ? [q.image] : [];
+
   $("#pageTitle").textContent =
     view.name === "all"
       ? "Bütün suallar"
@@ -662,19 +687,42 @@ function renderQuiz() {
       })
       .join("") +
     `</div>
-    <h2 class="q-text">${esc(q.question)}</h2>`;
+    <h2 class="q-text">${rich(q.question)}</h2>`;
 
-  (q.images || (q.image ? [q.image] : [])).forEach(
-    (src) =>
-      (html += `<img class="q-img" src="${clean(src)}" alt="şəkil" loading="lazy">`),
-  );
+  const bodyHtml = isDiagram
+    ? renderDiagram(q, st)
+    : renderOptions(q, st, isMulti);
+  const tailHtml =
+    q.extraNote && st
+      ? `<div class="note"><b>Qeyd:</b> ${rich(q.extraNote)}</div>`
+      : "";
 
-  html += isDiagram ? renderDiagram(q, st) : renderOptions(q, st, isMulti);
-  if (q.extraNote)
-    html += `<div class="note"><b>Qeyd:</b> ${esc(q.extraNote)}</div>`;
-  html += `</div><div class="nav-row">
-    <button class="btn ghost" id="prevBtn" ${view.pos === 0 ? "disabled" : ""}>← Əvvəlki</button>
-    <button class="btn primary" id="nextBtn" ${view.pos === n - 1 ? "disabled" : ""}>Növbəti →</button></div>`;
+  let midHtml = "",
+    endHtml = "";
+  if (imgQueue.length) {
+    const imgsHtml = imgQueue
+      .map(
+        (src) =>
+          `<img class="q-img" src="${clean(src)}" alt="şəkil" loading="lazy">`,
+      )
+      .join("");
+    if (/şək|sxem/i.test(clean(q.question))) midHtml = imgsHtml;
+    else if (st) endHtml = imgsHtml;
+    else
+      endHtml = `<p class="hint">📷 Şəkil cavab verdikdən sonra göstəriləcək.</p>`;
+    imgQueue = [];
+  }
+
+  html +=
+    midHtml +
+    bodyHtml +
+    endHtml +
+    tailHtml +
+    `</div>
+    <div class="nav-row">
+      <button class="btn ghost" id="prevBtn" ${view.pos === 0 ? "disabled" : ""}>← Əvvəlki</button>
+      <button class="btn primary" id="nextBtn" ${view.pos === n - 1 ? "disabled" : ""}>Növbəti →</button>
+    </div>`;
 
   $("#content").innerHTML = html;
   const go = (p) => {
@@ -717,17 +765,17 @@ function renderQuiz() {
             const i = +b.dataset.i;
             multiSel.has(i) ? multiSel.delete(i) : multiSel.add(i);
             b.classList.toggle("selected");
+            // seçim sayı düzgün cavab sayına çatanda AVTOMATİK yoxla
+            if (multiSel.size === q.correctIndex.length) {
+              state[qi] = {
+                sel: [...multiSel],
+                ok: setsEq(multiSel, new Set(q.correctIndex)),
+              };
+              save();
+              render();
+            }
           }),
       );
-    $("#checkBtn").onclick = () => {
-      if (!multiSel.size) return;
-      state[qi] = {
-        sel: [...multiSel],
-        ok: setsEq(multiSel, new Set(q.correctIndex)),
-      };
-      save();
-      render();
-    };
   } else {
     $("#content")
       .querySelectorAll(".option")
