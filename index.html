@@ -3,21 +3,41 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Well-Control-Quiz</title>
+    <title>Well Control Quiz — Təzahürlərə Nəzarət</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div class="quiz-container">
-      <p class="question-category"></p>
-      <h2 class="question-text"></h2>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="logo-row">
+          <div class="logo">WC</div>
+          <span class="logo-text">WellControl</span>
+        </div>
+        <nav id="sidebarNav"></nav>
+        <div class="user-card">
+          <div class="avatar">ƏM</div>
+          <div class="user-info">
+            <strong>Well Control</strong>
+            <span>IWCF • WellCAP</span>
+          </div>
+        </div>
+      </aside>
 
-      <ul class="options-list"></ul>
+      <main class="main">
+        <header class="topbar">
+          <div class="topbar-left">
+            <button class="icon-btn" id="sidebarToggle" aria-label="Menyu">
+              ☰
+            </button>
+            <h1 id="pageTitle">Dashboard</h1>
+          </div>
+          <div class="score-badge" id="scoreBadge"></div>
+        </header>
+        <section class="content" id="content"></section>
+      </main>
 
-      <p class="extra-note"></p>
-
-      <button class="next-btn">Növbəti sual</button>
+      <div class="backdrop" id="backdrop"></div>
     </div>
-
     <script src="questions.js"></script>
     <script src="script.js"></script>
   </body>

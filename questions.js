@@ -203,7 +203,7 @@ const questions = [
 
   {
     question:
-      "Verilir: QB-nun daxili tutumu 0,0178 bbls/fut, QB-nun metalı 0,008 bbls/fut, Şamın uzunluğu 92 fut. Hansı cavablar düzgündür?",
+      "Verilir: QB-nun daxili tutumu 0,0178 bbls/fut, QB-nun metalı 0,008 bbls/fut, Şamın uzunluğu 92 fut. Hansı cavablar düzgündür?(iki cavab)",
     options: [
       "Sifonsuz qaldırma: 0,736 bbls",
       "Sifonsuz qaldırma: 0,536 bbls",
@@ -1145,7 +1145,7 @@ const questions = [
     question:
       "9 5/8 başmağın şaquli dərinliyi 8900 futdur. Başmaqda layın yarılma təzyiqi 6,350 psi, məhlulun sıxlığı isə 11 ppg - dir. MQİT -i hesablayın.",
     options: ["5091 psi.", "1259 psi.", "3832 psi.", "685 psi."],
-    category: "Yerüstü quyular. Layın yarılması ve MQİT",
+    category: "Yerüstü quyular. Layın yarılması və MQİT",
     correctIndex: 1,
     optionExplanations: [
       "Bu, başmağa qədər olan məhlulun hidrostatikasıdır (8900 x 11 x 0.052 = 5091 psi).",
@@ -1162,7 +1162,7 @@ const questions = [
       "Hər 12 saatdan bir.",
       "Hər başmağın altında.",
     ],
-    category: "Yerüstü quyular. Layın yarılması ve MQİT",
+    category: "Yerüstü quyular. Layın yarılması və MQİT",
     correctIndex: 1,
     optionExplanations: [
       "Səhv cavabdır.",
@@ -1893,6 +1893,2864 @@ const questions = [
       "Səhv hesablamanın nəticəsidir.",
       "Ağır məhlulun sıxlığı = QBİT / (Üfüqi hissənin başlanıcında şaquli dərinlik × 0,052) + Məhlulun sıxlığı = 150 / (4050 × 0,052) + 11,2 = 150 / 210,6 + 11,2 = 0,71 + 11,2 = 11,91 ≈ 12,0 ppg.",
       "Səhv hesablamanın nəticəsidir.",
+    ],
+  },
+  {
+    question:
+      "Üfüqi hissənin qazılması zamanı baş verən təzahürlər zamanı QBİT ilə HFİT arasında ya heç fərq olmur, ya da çox az fərq olur. Niyə?",
+    options: [
+      "Üfüqi quyularda fluid miqrasiya edə bilmir.",
+      "Üfüqi quyularda məhlulun və lay fluidinin sıxlıqları eyni olur.",
+      "Alətin daxili həcmi ilə həlqəvi fəzanın həcmi eynidir.",
+      "Quyuya düşmüş lay fluidinin şaquli hündürlüyünün hidrostatikaya təsiri azdır.",
+    ],
+    category: "Yerüstü quyular. Boğma metodları",
+    correctIndex: 3,
+    optionExplanations: [
+      "Əgər lay fluidi mayedirsə o, ümumiyyətlə miqrasiya etmir (Əslində miqrasiya baş verir, amma onun sürəti olduqca az olduğundan hiss edilmir). Miqrasiyanın təzyiqlərə təsiri fluid qaz olduqda və o da, ancaq onların ilkin stabilləşməsindən (QBİT və HFİT-in müəyyən olunmasından) sonra özünü büruzə verir. Ona görə də bu cavab düzgün deyil.",
+      "Bu cavab şaquli quyular üçün doğru olardı. Üfüqi quyularda məhlulun və lay fluidinin sıxlıqları eyni olmur, bu, ümumi bir qayda deyil.",
+      "Tamamilə əlaqəsiz bir müddəadır. Alətin daxili həcmi ilə həlqəvi fəzanın həcmi arasında heç bir əlaqə yoxdur və bu, QBİT ilə HFİT arasındakı fərqə təsir etmir.",
+      "Məlumdur ki, laydan fluid paçkası quyuya düşərkən QBİT və HFİT arasındakı fərq birbaşa olaraq paçkanın həcmindən yox, onun HF-da tutduğu şaquli hündürlükdən asılıdır. Üfüqi quyularda paçkanın maili və ya şaquli hissəyə çıxmayaraq ancaq üfüqi hissəsində yerləşdiyi zaman isə onun tutduğu maksimum hündürlük quyunun həmin hissədəki diametrindən çox ola bilməz. Bu isə çox kiçik bir hündürlük olduğundan HF-nın hidrostatikasına nəzərə çarpacaq dərəcədə təsir etmir. Buna görə də QBİT ilə HFİT arasında ya heç fərq olmur, ya da çox az fərq olur.",
+    ],
+  },
+  {
+    question:
+      "Biri şaquli, digəri isə maili olan iki quyunun alət üzrə dərinliyi, həmçinin yumanın ilkin və son təzyiqləri eynidir. Ağır məhlulun səthdən baltaya qədər vurulması zamanı QB-nun təzyiqi bunların hansında həmişə digərinə nisbətən aşağı olur?",
+    options: [
+      "Maili quyuda.",
+      "Şaquli quyuda.",
+      "Təzyiqlər hər iki quyuda bərabər olur.",
+    ],
+    category: "Yerüstü quyular. Boğma metodları",
+    correctIndex: 0,
+    optionExplanations: [
+      "Cavab aşağıdakı şəkildən aydındır. Burada tünd rənglə şaquli quyuda QB-nun təzyiqinin düşmə qrafiki göstərilmişdir. Açıq rənglə həmin təzyiqin maili hissəsi olan quyuda düşmə qrafiki göstərilmişdir. Burada maili quyu üçün qrafikin sınma nöqtəsi quyunun profilinin əyilmə nöqtəsinə uyğundur.\n\n[Şəkil: image7.png]\n\nMaili quyuda ağır məhlulun səthdən baltaya qədər vurulması zamanı QB-nun təzyiqi şaquli quyuya nisbətən daha aşağı olur. Bunun səbəbi ondadır ki, maili quyuda ağır məhlulun yaratdığı hidrostatik təzyiq daha azdır, çünki eyni alət üzrə dərinlikdə şaquli hündürlük fərqi daha azdır.",
+      "Düzgün cavabdan aydındır.",
+      "Düzgün cavabdan aydındır.",
+    ],
+    image: "images/image7.png",
+  },
+  {
+    question:
+      "Birtərəfli klapanı olan qazma aləti bağlı preventorun içərisilə quyuya buraxılmalıdır. Şamın orta uzunluğu 93 ft, QB-nun daxili tutumu 0,0346 bbls/ft, QB-nun tam tutumu 0,0438 bbls/ft, Metal 0,0092 bbls/ft. Buraxılan hər bir şam üçün həlqəvi fəzadan buraxılacaq məhlulun həcmini hesablayın.",
+    options: ["3,22 bbls", "4,07 bbls", "0,86 bbls", "8,15 bbls"],
+    category: "Yerüstü quyular. Boğma metodları",
+    correctIndex: 1,
+    optionExplanations: [
+      "Bu, QB-nun daxili tutumunun həcmidir: 0,0346 x 93 = 3,22 bbls. Lakin sual həlqəvi fəzadan buraxılacaq məhlulun həcmini soruşur.",
+      "Həlqəvi fəzadan buraxılacaq məhlulun həcmi = QB-nun tam tutumu × Şamın uzunluğu = 0,0438 × 93 = 4,07 bbls. Çünki quyuya buraxılan borunun tam həcmi qədər məhlul həlqəvi fəzadan buraxılmalıdır.",
+      "Bu, metalın həcmidir: 0,0092 x 93 = 0,86 bbls.",
+      "Səhv hesablamanın nəticəsidir.",
+    ],
+  },
+  {
+    question:
+      "Birtərəfli klapanı olan qazma aləti bağlı preventorun içərisilə quyuya buraxılmalıdır. Şamın orta uzunluğu 93 ft, QB-nun daxili tutumu 0,0346 bbls/ft, QB-nun tam tutumu 0,0438 bbls/ft, Metal 0,0092 bbls/ft. Buraxılan hər bir şam üçün QB-nun içərisini doldurmaq üçün lazım olan məhlulun həcmini hesablayın.",
+    options: ["3,22 bbls", "4,07 bbls", "0,86 bbls", "8,15 bbls"],
+    category: "Yerüstü quyular. Boğma metodları",
+    correctIndex: 0,
+    optionExplanations: [
+      "QB-nun içərisini doldurmaq üçün lazım olan məhlulun həcmi = QB-nun daxili tutumu × Şamın uzunluğu = 0,0346 × 93 = 3,22 bbls.",
+      "Bu, həlqəvi fəzadan buraxılacaq məhlulun həcmidir: 0,0438 x 93 = 4,07 bbls.",
+      "Bu, metalın həcmidir: 0,0092 x 93 = 0,86 bbls.",
+      "Səhv hesablamanın nəticəsidir.",
+    ],
+  },
+  {
+    question:
+      "Volumetrik metoddan istifadə olunarkən başmaqda təzyiq nə zaman (maksimal) ən böyük qiymət ala bilər? (İki cavab)",
+    options: [
+      "Fluid preventora çatanda.",
+      "Fluid başmağa çatanda.",
+      "Quyu bağlanan zaman.",
+    ],
+    category: "Yerüstü quyular. Boğma metodları",
+    correctIndex: [1, 2],
+    optionExplanations: [
+      "Qaz paçkası preventora çatan zaman quyuağzı təzyiq özünün maksimal qiymətini alır. Başmağın təzyiqinə gəldikdə isə, fluid paçkası içəri keçib qurtaran andan onun təzyiqi sabit qalır. Buna görə də bu cavab düzgün deyil.",
+      "Aşağıdakı şəkillərə baxaq.\n\n[Şəkil: image8.png]\n\nAçıq lülənin uzunluğundan asılı olaraq iki hal baş verə bilər:\n1) Açıq lülənin uzunluğu nisbətən qısadır və qazın yuxarısı başmağa çatan an onun hündürlüyü (H2) ilkin hündürlükdən (H1) azdır. Bu halda başmağa düşən təzyiqin maksimum qiyməti qazın quyunun dibində olduğu momentə təsadüf edəcəkdir.\n2) Açıq lülənin uzunluğu nisbətən uzundur və qazın yuxarısı başmağa çatan an onun hündürlüyü (H3) ilkin hündürlükdən (H1-dən) çoxdur. Bu halda başmağa düşən təzyiqin maksimum qiyməti paçkanın başmağın altında olduğu momentə təsadüf edəcəkdir.\n\nBeləliklə, fluid başmağa çatanda başmaqda təzyiq maksimal qiymət ala bilər.",
+      "Şəkil A-da fluid quyuya düşmüş, quyu bağlanmış və təzyiqlər stabilləşmişdir. Bu zaman onun tutduğu hündürlük H1-dir. Miqrasiya etdikcə, fluid paçkası AşQB-nun ətrafından qalxaraq QB-nun ətrafına keçir (Şəkil B). Bu mərhələdə genişlənmə yavaş getdiyindən və QB-nun ətrafında HF-nın en kəsiyinin sahəsi daha böyük olduğundan o, daha az hündürlük tutur. Bu da başmaqdan aşağı hidrostatikanın artmasına və başmağın təzyiqinin düşməsinə səbəb olur.\n\nAçıq lülənin uzunluğundan asılı olaraq bundan sonra iki hal baş verə bilər:\n1) Açıq lülənin uzunluğu nisbətən qısadır və qazın yuxarısı başmağa çatan an onun hündürlüyü (H2) ilkin hündürlükdən (H1) azdır. Bu halda başmağa düşən təzyiqin maksimum qiyməti qazın quyunun dibində olduğu momentə təsadüf edəcəkdir.\n2) Açıq lülənin uzunluğu nisbətən uzundur və qazın yuxarısı başmağa çatan an onun hündürlüyü (H3) ilkin hündürlükdən (H1-dən) çoxdur. Bu halda başmağa düşən təzyiqin maksimum qiyməti paçkanın başmağın altında olduğu momentə təsadüf edəcəkdir.\n\nBeləliklə, quyu bağlanan zaman da başmaqda təzyiq maksimal qiymət ala bilər.",
+    ],
+    image: "images/image8.png",
+  },
+  {
+    question:
+      "Əgər qaz miqrasiya etməyə başlamışsa və sirkulyasiya/dövran mümkün deyilsə, quyudibi təzyiqi sabit saxlamaq üçün hansı təzyiqi sabit saxlamaq lazımdır?",
+    options: ["HFİT.", "Başmağın təzyiqini.", "Fluidin təzyiqini.", "QBİT."],
+    category: "Yerüstü quyular. Boğma metodları",
+    correctIndex: 3,
+    optionExplanations: [
+      "Quyudibi təzyiqin sabitliyini təmin etmək məqsədilə QB-nun təzyiqini sabit saxlayarkən həlqəvi fəzadan periodik olaraq müəyyən miqdarda qazma məhlulunu ştuser vasitəsilə buraxmaq lazım gələcəkdir. Nəticədə qaz genişlənərək quyuda daha çox hündürlük tutacaq və orada hidrostatik təzyiqi azaldacaqdır. Bu səbəbdən HF-nın təzyiqi getdikcə artacaqdır. Əgər bu halda onu sabit saxlamağa çalışsaq, onda avtomatik olaraq QB-nun təzyiqi və onunla bərabər quyudibi təzyiq düşəcəkdir. Buna görə də HFİT-i sabit saxlamaq düzgün deyil.",
+      "Qazın başmaqdan hələ aşağıda olduğu halda onun (başmağın) təzyiqini sabit saxlamaq üçün ştuser təzyiqini sabit saxlamaq lazım gələcəkdir. Bu isə quyudibi təzyiqin düşməsi deməkdir. (Bax: Cavab a). Buna görə də başmağın təzyiqini sabit saxlamaq düzgün deyil.",
+      "Əgər qazın genişlənməsinə imkan verilməzsə, təmiz miqrasiya olacaqdır və nəticədə başqa təzyiqlərlə birgə quyudibi təzyiq də artacaqdır. Buna görə də fluidin təzyiqini sabit saxlamaq düzgün deyil.",
+      "Məlumdur ki, quyudibi təzyiq QBİT ilə QB-nun içərisindəki hidrostatikanın cəminə bərabərdir. Verilmiş situasiyada QB-nun hidrostatikası dəyişmir. Ona görə də, quyudibi təzyiqin sabit qalması üçün QB-təzyiqini sabit və QBİT-nə bərabər saxlamaq lazımdır.",
+    ],
+  },
+  {
+    question:
+      "Alət bağlı preventorun içərisilə dibə endirilərkən aşağıdakılardan hansı yerinə yetirilməlidir?",
+    options: [
+      "Quyudan 100 psi təzyiqə uyğun həcmi buraxmaq.",
+      "Quyudan, endirilmiş borunun tam həcmi (daxili+metal) qədər məhlul buraxmaq.",
+      "Quyudan, endirilmiş borunun metalının həcmi qədər məhlul buraxmaq.",
+    ],
+    category: "Yerüstü quyular. Boğma metodları",
+    correctIndex: 1,
+    optionExplanations: [
+      "Təsadüfi mülahizədir. 100 psi təzyiqə uyğun həcmi buraxmaq heç bir əsaslandırmaya malik deyil və quyudibi təzyiqin sabit saxlanmasını təmin etmir.",
+      "Aşkardır. Quyudan, endirilmiş borunun tam həcmi (daxili+metal) qədər məhlul buraxmaq lazımdır. Çünki quyuya endirilən hər bir boru öz həcmi qədər məhlulu sıxışdırır. Quyudibi təzyiqin dəyişməməsi üçün bu həcm qədər məhlul buraxılmalıdır.",
+      "Ancaq metalın həcminə bərabər məhlulun buraxılması quyudibi təzyiqin azalmasına səbəb olacaqdır. Çünki borunun daxili həcmi də nəzərə alınmalıdır.",
+    ],
+  },
+  {
+    question:
+      "Başmaq 6000 ft, Quyunun dərinliyi 9000 ft, Məhlulun sıxlığı 11,4 ppg, AşQB-nun daxili həcmi 0,0077 bbls/ft, AşQB-nun metalı 0,033 bbls/ft, AşQB-nun uzunluğu 1000 ft, QB-nun daxili 0,0178 bbls/ft, QB-nun metalı 0,0082 bbls/ft, MB/QB həlqəvi 0,052 bbls/ft, Açıq lülə/QB həlqəvi 0,046 bbls/ft, Açıq lülə/AşQB həlqəvi 0,029 bbls/ft. 50 şam qaldırıldıqdan sonra quyu işləyir: Baltanın dərinliyi 4350 ft, Fluidin həcmi 38 bbls, QBİT 400 psi, Fluidin qradienti 0,12 psi/ft (quyuda miqrasiya yoxdur). Bağlı preventorla aləti quyunun dibinə endirincə buraxılacaq məhlulun həcmini hesablayın.",
+    options: ["60,5 bbls", "120,9 bbls", "180,5 bbls", "240,8 bbls"],
+    category: "Yerüstü quyular. Boğma metodları",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhv hesablamanın nəticəsidir.",
+      "Bağlı preventorla aləti quyunun dibinə endirincə buraxılacaq məhlulun həcmi = (Quyunun dərinliyi - Baltanın dərinliyi) × (QB-nun metalı + QB-nun daxili tutumu) = (9000 - 4350) × (0,0082 + 0,0178) = 4650 × 0,026 = 120,9 bbls.",
+      "Səhv hesablamanın nəticəsidir.",
+      "Səhv hesablamanın nəticəsidir.",
+    ],
+  },
+  {
+    question:
+      "Başmaq 6000 ft, Quyunun dərinliyi 9000 ft, Məhlulun sıxlığı 11,4 ppg, AşQB-nun daxili həcmi 0,0077 bbls/ft, AşQB-nun metalı 0,033 bbls/ft, AşQB-nun uzunluğu 1000 ft, QB-nun daxili 0,0178 bbls/ft, QB-nun metalı 0,0082 bbls/ft, MB/QB həlqəvi 0,052 bbls/ft, Açıq lülə/QB həlqəvi 0,046 bbls/ft, Açıq lülə/AşQB həlqəvi 0,029 bbls/ft. 50 şam qaldırıldıqdan sonra quyu işləyir: Baltanın dərinliyi 4350 ft, Fluidin həcmi 38 bbls, QBİT 400 psi, Fluidin qradienti 0,12 psi/ft (quyuda miqrasiya yoxdur). Əgər tələb olunandan çox məhlul buraxılarsa quyudibi təzyiq necə dəyişər?",
+    options: ["Artar", "Azalar", "Dəyişməz"],
+    category: "Yerüstü quyular. Boğma metodları",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhvdir. Əgər tələb olunandan çox məhlul buraxılarsa, quyudibi təzyiq azalar. Çünki həlqəvi fəzadan çox məhlul buraxıldıqda hidrostatik təzyiq azalır və bu da quyudibi təzyiqin azalmasına səbəb olur.",
+      "Əgər bundan çox məhlul buraxılarsa quyudibi təzyiq azalar. Çünki həlqəvi fəzadan çox məhlul buraxıldıqda hidrostatik təzyiq azalır.",
+      "Səhvdir. Çox məhlul buraxıldıqda quyudibi təzyiq dəyişməz qala bilməz.",
+    ],
+  },
+  {
+    question:
+      "Başmaq 6000 ft, Quyunun dərinliyi 9000 ft, Məhlulun sıxlığı 11,4 ppg, AşQB-nun daxili həcmi 0,0077 bbls/ft, AşQB-nun metalı 0,033 bbls/ft, AşQB-nun uzunluğu 1000 ft, QB-nun daxili 0,0178 bbls/ft, QB-nun metalı 0,0082 bbls/ft, MB/QB həlqəvi 0,052 bbls/ft, Açıq lülə/QB həlqəvi 0,046 bbls/ft, Açıq lülə/AşQB həlqəvi 0,029 bbls/ft. 50 şam qaldırıldıqdan sonra quyu işləyir: Baltanın dərinliyi 4350 ft, Fluidin həcmi 38 bbls, QBİT 400 psi, Fluidin qradienti 0,12 psi/ft (quyuda miqrasiya yoxdur). Əgər tələb olunandan az məhlul buraxılarsa quyudibi təzyiq necə dəyişər?",
+    options: ["Artar", "Azalar", "Dəyişməz"],
+    category: "Yerüstü quyular. Boğma metodları",
+    correctIndex: 0,
+    optionExplanations: [
+      "Əgər bundan az məhlul buraxılarsa quyudibi təzyiq artar. Çünki həlqəvi fəzadan az məhlul buraxıldıqda hidrostatik təzyiq artır və bu da quyudibi təzyiqin artmasına səbəb olur.",
+      "Səhvdir. Az məhlul buraxıldıqda quyudibi təzyiq azalmaz.",
+      "Səhvdir. Az məhlul buraxıldıqda quyudibi təzyiq dəyişməz qala bilməz.",
+    ],
+  },
+  {
+    question:
+      "Başmaq 6000 ft, Quyunun dərinliyi 9000 ft, Məhlulun sıxlığı 11,4 ppg, AşQB-nun daxili həcmi 0,0077 bbls/ft, AşQB-nun metalı 0,033 bbls/ft, AşQB-nun uzunluğu 1000 ft, QB-nun daxili 0,0178 bbls/ft, QB-nun metalı 0,0082 bbls/ft, MB/QB həlqəvi 0,052 bbls/ft, Açıq lülə/QB həlqəvi 0,046 bbls/ft, Açıq lülə/AşQB həlqəvi 0,029 bbls/ft. 50 şam qaldırıldıqdan sonra quyu işləyir: Baltanın dərinliyi 4350 ft, Fluidin həcmi 38 bbls, QBİT 400 psi, Fluidin qradienti 0,12 psi/ft (quyuda miqrasiya yoxdur). Alət quyudakı fluidə daxil olarkən həlqəvi fəzanın təzyiqi necə dəyişər?",
+    options: ["Artar", "Azalar", "Dəyişməz"],
+    category: "Yerüstü quyular. Boğma metodları",
+    correctIndex: 0,
+    optionExplanations: [
+      "Alət quyudakı fluidə daxil olarkən həlqəvi fəzanın təzyiqi artar. Məsələ burasındadır ki, qazma aləti fluid paçkasına daxil olduqda onun hündürlüyü artır. Bu isə hidrostatikanın azalmasına və nəticədə HF-nın təzyiqinin artmasına səbəb olur.",
+      "Səhvdir. Alət fluidə daxil olduqda HF-nın təzyiqi azalmaz.",
+      "Səhvdir. Alət fluidə daxil olduqda HF-nın təzyiqi dəyişməz qala bilməz.",
+    ],
+  },
+  {
+    question:
+      "Boğma zamanı məhlul nasosu sıradan çıxır. Ən birinci nə etmək lazımdır?",
+    options: [
+      "Quyunu bağlamaq.",
+      "Nasosu mümkün qədər tez təmir etmək.",
+      "İkinci nasosa keçmək.",
+      "Divertoru işə salmaq.",
+    ],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: 0,
+    optionExplanations: [
+      "Bu cavabın düzgünlüyü ondadır ki, quyu dərhal bağlanır və lay təzyiqinə nəzarət tez bir zamanda bərpa olunur. Bundan başqa, ikinci nasosun sistemə daxil edilməsini yenə də qaydalara uyğun olaraq HF-nın təzyiqini sabit saxlamaqla yerinə yetirmək mümkün olur.",
+      "Olduqca uyğun gəlməyən bir hərəkətdir. Nasosun təmirinin nə qədər vaxt aparacağı qeyri-müəyyəndir. Ona görə də təmir getdiyi vaxt ərzində bütün avadanlığın təzyiq altında qalması lazımsızdır.",
+      "Bu, heç də ən yaxşı yol deyildir. Buna bir neçə səbəb göstərmək olar. Məsələn, əgər ikinci nasosun özündə və ya xəttlərdə bir problem olarsa, bu problem aşkar olununcaya və aradan qaldırılıncaya qədər keçən vaxt ərzində quyuya əlavə fluid paçkası düşə bilər.",
+      "Qazmadan kənar şəxslərə hesablanmış cavabdır. Lay fluidinin quyudan kənarlaşdırılması, preventorun olmaması və ya ondan istifadəyə icazə verilmədiyi hallarda qəza tədbiri kimi yol verilə bilən təhlükəli bir əməliyyatdır.",
+    ],
+  },
+  {
+    question: "Əgər boğma zamanı məhlul şlanqı partlayarsa, nə etmək lazımdır?",
+    options: [
+      "Kəsici plaşkanı bağlamaq.",
+      "Tərs dövrana hazırlaşmaq.",
+      "Nasosu saxlamaq və qazma alətindəki təhlükəsizlik klapanını (kürəli, tam açılan) bağlamaq. Sonra ştuseri bağlamaq.",
+    ],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: 2,
+    optionExplanations: [
+      "Kəsici plaşkanın bağlanması böyük maddi itkilərə gətirib çıxara bilər. Əlavə olaraq qazma alətinin quyuda qalan hissəsi onun üzərində görülməsi zəruri olan işlərin aparılması üçün böyük çətinliklər törədər.",
+      "Tərs dövran lazımsız bir hərəkət olardı.",
+      "Aparıcı kvadratın təhlükəsizlik klapanının və ştuserin bağlanması mümkün qısa bir zaman ərzində quyunu tamamilə bağlı hala gətirir.",
+    ],
+  },
+  {
+    question: "Boğma zamanı ştuser xətti partlayarsa nə etmək lazımdır?",
+    options: [
+      "Əgər fluid paçkası başmağı keçmişsə boğmanı davam etdirmək.",
+      "Nasosu saxlamaq və QB-nu kəsmək.",
+      "Nasosları saxlamaq və ştuseri bağlamaq.",
+      "Nasosları saxlamaq və ştuser xəttinin əsas siyirtməsini bağlamaq.",
+    ],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: 3,
+    optionExplanations: [
+      "Fluid paçkası başmağı keçmişsə belə, ştuser xətti partlamışsa təzyiqlərə nəzarət etmək mümkün olmayacaqdır.",
+      "Bax Sual 2, cavab a.",
+      "Ştuserin bağlanması ştuser xəttinin partlamış hissəsindən axını saxlamayacaqdır.",
+      "Preventorun yan çıxış siyirtməsinin bağlanması ən qısa mümkün zaman ərzində quyunun bağlanmasını təmin edir.",
+    ],
+  },
+  {
+    question:
+      "Məhlul/qaz separatorunun (MQS) içərisində təzyiqin artması nəyə görə təhlükəli ola bilər?",
+    options: [
+      "Qaz vibroələklər olan sahəyə keçə bilər.",
+      "Bunun QB-nun təzyiqinə təsiri ola bilər.",
+      "Bu, məhlul itkilərinin ehtimalını artıra bilər.",
+      "Bu, qazın çıxış xətti ilə kənarlaşmasına imkan verər.",
+    ],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: 0,
+    optionExplanations: [
+      "Məhlul/Qaz separatorunun (MQS) funksiyası quyudan qayıdan məhlulu və qazı bir-birindən ayırmaqdır. Bu proses onun içərisində baş verir. Ayrılmadan sonra qaz çıxış xətti ilə yuxarıya-havaya qalxır, məhlul isə vibroələklərə istiqamətləndirilir. Həmin məhlul xəttinin üzərində 'maye tıxac' olmalıdır. 'Maye tıxac' U-şəkilli, və ya başqa formada boruda saxlanılan müəyyən məhlul sütunudur. Qazın vibroələklərə keçməsi üçün o, həmin məhlul sütununun hidrostatikasını dəf etməlidir. Bu, separatorun daxilində təzyiqin normadan artıq qalxması zamanı baş verə bilər.",
+      "MQS dövran sistemində ştuserdən sonra gəlir. Buna görə də onun quyunun içərisindəki təzyiqlərə təsiri ola bilməz.",
+      "Bax cavab b.",
+      "Qazın ayrılması zamanı o, onsuz da çıxış xətti ilə havaya gedir.",
+    ],
+  },
+  {
+    question: "Boğma zamanı məhlul itkiləri adətən necə aşkar edilir?",
+    options: [
+      "Nasosun sürətinə (gediş/dəq) nəzarət etməklə.",
+      "Aktiv məhlul çəninin səviyyəsinə nəzarət etməklə.",
+      "Jolobda qayıdan axına nəzarət etməklə.",
+      "Tal-bloka düşən yükə nəzarət etməklə.",
+    ],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: 1,
+    optionExplanations: [
+      "Əlaqəsiz müddəadır.",
+      "Məhlul itkilərini birbaşa ya quyudan gələn axının miqdarını göstərən cihazdan, ya da aktiv məhlul çəninin səviyyəsindən aşkar etmək olur. Quyunun boğulması zamanı preventorlar bağlı olduğundan qayıdan axın normal yolu ilə ('jolob'la) getməyib, ştuserdən çıxır. Ona görə çənin səviyyəsinin dəyişməsi itkilərin aşkar olunmasının yeganə yoludur.",
+      "Bax cavab b.",
+      "Əlaqəsiz müddəadır.",
+    ],
+  },
+  {
+    question:
+      "Qazmaçı metodu ilə boğmanın birinci dövrü zamanı nasosda sızma başlayır. Əgər bu zaman supervayzer QB-nun təzyiqini sabit saxlayarsa, QT (quyudibi təzyiq) necə dəyişər?",
+    options: ["Artar", "Sabit qalar", "Azalar"],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: 0,
+    optionExplanations: [
+      "Nasosda sızma baş verirsə bu, onun sürətinin azaldılması kimidir. Nasosun sürəti azaldıqda normal halda quyudibi təzyiqin sabit qalması üçün ştuser vasitəsilə HF-nın təzyiqini sabit saxlamaq lazımdır. Bu zaman nasosun təzyiqi düşməlidir. Əgər buna imkan verilməyibsə, deməli ştuser lazım olandan çox bağlanmışdır. Bu da o deməkdir ki, quyudibi təzyiq artmışdır.",
+      "Cavab a-dan aydındır.",
+      "Cavab a-dan aydındır.",
+    ],
+  },
+  {
+    question:
+      "Əgər QB-nun içərisi tutulmuşsa və QBİT-i manometrdən götürmək olmursa, aşağıdakılardan hansıları hesablamaq olmaz? (İki cavab)",
+    options: [
+      "Başmaqdakı təzyiqi",
+      "Lay təzyiqini",
+      "İşçi məhlulun hidrostatik təzyiqini",
+      "Layın yarılma təzyiqini",
+      "Ağır məhlulun sıxlığını",
+    ],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: [1, 4],
+    optionExplanations: [
+      "Başmaqdakı təzyiqi hesablamaq üçün QBİT yox, HFİT-dən istifadə olunur.",
+      "Quyu bağlanan zaman lay təzyiqi (LT) QBİT ilə alətin içərisindəki hidrostatikanın cəminə bərabərdir. Alətin içərisindəki məhlulun sıxlığı məlum olduğundan QBİT-ni bu hidrostatika ilə toplayaraq lay təzyiqini tapırlar. Əgər QBİT məlum deyilsə boğma vərəqində istifadə olunan düsturların köməyilə lay təzyiqini hesablamaq olmaz.",
+      "Hər hansı hidrostatik təzyiqi hesablamaq üçün ancaq verilmiş fluidin sıxlığı və hündürlüyü lazımdır. İzafi təzyiq hidrostatikanın hesablanması üçün lazım deyildir.",
+      "Layın yarılma/sızma təzyiqi mühafizə kəməri buraxıldıqdan sonra, yarılma testi zamanı müəyyənləşdirilir. QBİT isə quyu işləyərək bağlandıqdan sonra müəyyən edilir. Ona görə də QBİT-nin layın yarılma təzyiqinin hesablanmasında heç bir rolu ola bilməz.",
+      "Buradan quyunu boğmaq üçün lazım olan ağır məhlulun sıxlığını hesablamaq üçün lay təzyiqi lazımdır. Əgər QBİT məlum deyilsə boğma vərəqində istifadə olunan düsturların köməyilə ağır məhlulun sıxlığını hesablamaq olmaz.",
+    ],
+  },
+  {
+    question:
+      "Quyu işləyərək bağlandıqdan sonra QB-nun və HF-nin təzyiqləri qalxmağa başlayır, amma stabilləşmədən əvvəl hər ikisi qəflətən düşür. Aşağıdakılardan hansı bunun ən ehtimallı səbəbidir?",
+    options: [
+      "Lay yarılmışdır.",
+      "Qazma alətində yeyilmə baş vermişdir.",
+      "Manometrlər sıradan çıxmışdır.",
+      "Suxurlar uçaraq həlqəvi fəzanı bağlamışdır.",
+      "Duzlu sudan ibarət olan lay fluidi quyuda miqrasiya etməkdədir.",
+    ],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: 0,
+    optionExplanations: [
+      "Əgər içərisində təzyiq olan qapalı sistemdə təzyiqin azalması müşahidə olunursa deməli sistemdə sızma var. Verilmiş halda sızma ya havaya (sualtı quyularda həm də suya), ya da laya ola bilər. Verilmiş cavablar arasında havaya sızma olmadığından yeganə düzgün cavab a olur.",
+      "Əgər qazma alətində yeyilmə və ya deşik olsaydı onda hər iki təzyiqdə dəyişiklik ola bilərdi amma onların hər ikisi birdən azalmazdı.",
+      "QBİT və HFİT-nin hər biri bir neçə manometrdən götürülə bilər. Bir neçə manometrin eyni zamanda sıradan çıxması isə olduqca az ehtimallı haldır.",
+      "Əgər həlqəvi fəzada layın uçması baş versəydi onda HF-nin təzyiqi azala bilərdi amma QB-nin təzyiqi qalxmaqda davam etməli idi.",
+      "Neft və qaz quyularında maye halında olan fluidin miqrasiyası hiss olunmaz dərəcədə yavaş-yavaş gedir. Ona görə də bu zaman kəsiyində onun təzyiqlərə təsiri ola bilməz. Amma hətta miqrasiya baş versəydi belə o, təzyiqləri azaltmalı yox, artırmalıydı.",
+    ],
+  },
+  {
+    question:
+      "Ştuseri bağlayaraq QB-nun təzyiqini 150 psi qaldırmışlar (nasosun sürəti sabitdir). Başmağa düşən təzyiq necə dəyişər?",
+    options: ["Artar", "Azalar", "Dəyişməz"],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: 0,
+    optionExplanations: [
+      "Aşkardır. Ştuser bağlandıqda həlqəvi fəzada təzyiq artır. Bu təzyiq başmağa da ötürülür. Buna görə də başmağa düşən təzyiq artar.",
+      "Səhvdir. Ştuser bağlandıqda başmağa düşən təzyiq azalmaz.",
+      "Səhvdir. Ştuser bağlandıqda başmağa düşən təzyiq dəyişməz qalmaz.",
+    ],
+  },
+  {
+    question:
+      "Ştuseri bağlayaraq QB-nun təzyiqini 150 psi qaldırmışlar (nasosun sürəti sabitdir). Quyudibi təzyiq necə dəyişər?",
+    options: ["Artar", "Azalar", "Dəyişməz"],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: 0,
+    optionExplanations: [
+      "Aşkardır. Ştuser bağlandıqda həlqəvi fəzada təzyiq artır. Bu təzyiq quyunun dibinə də ötürülür. Buna görə də quyudibi təzyiq artar.",
+      "Səhvdir. Ştuser bağlandıqda quyudibi təzyiq azalmaz.",
+      "Səhvdir. Ştuser bağlandıqda quyudibi təzyiq dəyişməz qalmaz.",
+    ],
+  },
+  {
+    question:
+      "Ştuseri bağlayaraq QB-nun təzyiqini 150 psi qaldırmışlar (nasosun sürəti sabitdir). Ştuserin (HF-nın) təzyiqi necə dəyişər?",
+    options: ["Artar", "Azalar", "Dəyişməz"],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: 0,
+    optionExplanations: [
+      "Aşkardır. Ştuser bağlandıqda onun öz təzyiqi də artır. Çünki ştuserin bağlanması axını məhdudlaşdırır və bu da təzyiqin artmasına səbəb olur.",
+      "Səhvdir. Ştuser bağlandıqda ştuserin təzyiqi azalmaz.",
+      "Səhvdir. Ştuser bağlandıqda ştuserin təzyiqi dəyişməz qalmaz.",
+    ],
+  },
+  {
+    question:
+      "QB-da yeyilmə getməkdədir. Bununla əlaqədar olaraq ştuseri bağlayırlar. Bunun QT-yə təsiri necə olacaqdır?",
+    options: ["QT artacaq", "QT azalacaq", "QT dəyişməyəcək"],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: 0,
+    optionExplanations: [
+      "QB-nun yeyilməsi zamanı quyudibi təzyiqin sabit qalması üçün nasosun təzyiqi düşməlidir (nəzərdə tutulur ki, onun sürəti sabitdir). Əgər operator ştuseri bağlayırsa, deməli o, nasosun təzyiqini sabit saxlamağa çalışır və eyni zamanda quyudibi təzyiqi artırır.",
+      "Cavabdan aydındır.",
+      "Cavabdan aydındır.",
+    ],
+  },
+  {
+    question: "Ştuserin yeyilməsini hansı əlamətə görə müəyyən etmək olar?",
+    options: [
+      "QB-nun təzyiqi qalxır, HF-nın təzyiqi dəyişmir.",
+      "HF-nın təzyiqi qalxır, QB-nun təzyiqi dəyişmir.",
+      "QB-nun və HF-nın təzyiqlərini sabit saxlamaq üçün ştuseri bağlamaq lazım gəlir.",
+      "QB-nun və HF-nın təzyiqlərini sabit saxlamaq üçün ştuseri açmaq lazım gəlir.",
+    ],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: 2,
+    optionExplanations: [
+      "HF-nin təzyiqinin sabit qalması ilə QB-nin təzyiqinin artması müşahidə edildikdə bu, quyunun içində məhlulun yolunun tutulmasına (məsələn, baltanın gözünün tutulması və ya HF-nin uçmuş suxurlarla tutulması) dəlalət edə bilər.",
+      "HF-nin təzyiqinin artması ilə QB-nin təzyiqinin sabit qalması ştuserin yeyilməsinə heç cür dəlalət edə bilməz. Boğmanın bəzi mərhələlərində bu ümumiyyətlə normal haldır. Məsələn, qaz paçkası qazmaçı metodu ilə yuyulursa, onda birinci dövr zamanı QB-nin təzyiqi sabit saxlanılır, HF-nin təzyiqi isə qazın genişlənməsi nəticəsində artır.",
+      "Ştuser yeyildikdə həm QB-nun, həm HF-nın təzyiqləri, və nəticə olaraq quyudibi təzyiq düşür. Ona görə də quyudibi təzyiqi bərpa etmək üçün onu bir qədər bağlamaq lazım gəlir.",
+      "Ştuseri açmaqla QB və HF-nin təzyiqlərinin sabitliyinin əldə edilməsi onun yeyilməsinin yox, tutulmasının əlamətidir.",
+    ],
+  },
+  {
+    question:
+      "Boğma zamanı nasosun sürəti artırılarsa, quyudibi təzyiqi sabit saxlamaq üçün nə etmək lazımdır?",
+    options: [
+      "HF-nın təzyiqinin artmasına imkan vermək lazımdır.",
+      "HF-nın təzyiqinin azalmasına imkan vermək lazımdır.",
+      "HF-nın təzyiqini sabit saxlamaq lazımdır.",
+    ],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: 2,
+    optionExplanations: [
+      "Cavabdan aydındır.",
+      "Cavabdan aydındır.",
+      "Qəbul olunmuşdur ki, yerüstü quyuların/quru quyularının boğulması zamanı HF-da hidrodinamik müqavimət yoxdur (sıfra bərabərdir). Ona görə də nasosun sürətinin qısa zaman ərzində dəyişməsi zamanı HF-nın təzyiqinin sabit saxlanması quyudibi təzyiqin sabit saxlanmasını təmin edəcəkdir. QB-nun təzyiqi isə nasosun sürəti artdıqda artmalı, azaldıqda isə azalmalıdır.",
+    ],
+  },
+  {
+    question:
+      "Ştuserin içərisinin tutulduğunu hansı əlamətə görə müəyyən etmək olar?",
+    options: [
+      "QB-nun təzyiqi düşür, HF-nın təzyiqi sabit qalır.",
+      "Dövran təzyiqlərini lazımi səviyyədə saxlamaq üçün ştuseri tədricən açmaq lazım gəlir.",
+      "HF-nın təzyiqi düşür, QB-nun təzyiqi dəyişmir.",
+      "Dövran təzyiqlərini lazımi səviyyədə saxlamaq üçün ştuseri tədricən bağlamaq lazım gəlir.",
+    ],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: 1,
+    optionExplanations: [
+      "Belə əlamət, məsələn QB-nun yeyilməsi zamanı görünə bilər.",
+      "Ştuser tutulduqda həm QB-nun təzyiqi, həm HF-nın təzyiqi, və nəticə olaraq quyudibi təzyiq artır. Ona görə də quyudibi təzyiqi bərpa etmək üçün onu bir qədər açmaq lazım gəlir.",
+      "QB-nun təzyiqinin sabit qalması ilə HF-nin təzyiqinin düşməsi müəyyən mərhələdə normal hal ola bilər. Məsələn, ağır məhlulun HF ilə yuxarı getdiyi zaman. Amma bu, ştuserin tutulmasına dəlalət edə bilməz.",
+      "Bu ştuserin yeyilməsinin əlamətidir.",
+    ],
+  },
+  {
+    question:
+      "QB-da yeyilmə getməkdədir. Ştuseri bağlayırlar ki, QB-nun təzyiqini sabit saxlasınlar. Bu zaman QT necə dəyişir?",
+    options: ["Azalır.", "Sabit qalır.", "Artır."],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: 2,
+    optionExplanations: [
+      "Düzgün cavabdan aydındır.",
+      "Düzgün cavabdan aydındır.",
+      "QB-nun yeyilməsi zamanı HF-nın təzyiqinə nəzarət etmək lazımdır. Bu zaman təbii ki, alətin təzyiqi düşəcəkdir. O, əvvəlki qiymətinə qaytarılıbsa, deməli ştuser lazım olandan artıq bağlanmışdır.",
+    ],
+  },
+  {
+    question: "QB-nun yeyilməsi aşağıdakılardan hansına təsir edir?",
+    options: [
+      "MQİT - ə.",
+      "Boğma sürətində nasosun təzyiqinə.",
+      "Layın yarılma təzyiqinə.",
+      "QT-ə.",
+    ],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: 1,
+    optionExplanations: [
+      "Yuxarıda qeyd edildiyi kimi, layın yarılma təzyiqi və maksimal quyuağzı izafi təzyiq (MQİT) mühafizə kəməri buraxıldıqdan sonra yarılma testi zamanı müəyyən edilir. Bu parametrlər ümumiyyətlə qazma işləri ilə deyil, təbii faktorlarla müəyyən edilir.",
+      "Yuxarıdakı tapşırıqlardan aydındır. QB-nun yeyilməsi boğma sürətində nasosun təzyiqinə təsir edir.",
+      "Yuxarıda qeyd edildiyi kimi, layın yarılma təzyiqi və maksimal quyuağzı izafi təzyiq (MQİT) mühafizə kəməri buraxıldıqdan sonra yarılma testi zamanı müəyyən edilir. Bu parametrlər ümumiyyətlə qazma işləri ilə deyil, təbii faktorlarla müəyyən edilir.",
+      "Əgər ştuserə toxunulmazsa, QB-nun yeyilməsi QT-ə təsir etməyəcəkdir.",
+    ],
+  },
+  {
+    question:
+      "Quyu aşağıdakı təzyiqlərlə bağlanmışdır: HFİT 0 psi, QBİT 435 psi. Ştuseri açaraq HF-nı yoxlamışlar. Oradan axın gəlmir. HFİT-in sıfır oxunmasının səbəbi aşağıdakılardan hansı ola bilər?",
+    options: [
+      "Svab baş vermişdir.",
+      "Suxurlar uçaraq HF-nı bağlamışdır.",
+      "Başmaqda lay cırılmışdır.",
+      "QB-su açılmışdır.",
+      "Ştuser təzyiqinin manometri düzgün işləmir.",
+    ],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: 1,
+    optionExplanations: [
+      "Svab qaldırma zamanı baş verə bilən hadisədir, amma məsələnin qoyuluşunda bu ifadə edilməyib. Digər tərəfdən, hətta quyu svab nəticəsində işləyərək bağlanmış olsa idi belə, bu iki təzyiq bərabər olmalı idi.",
+      "HF-nın təzyiqinin manometrinin sıfır göstərməsi o deməkdir ki, ya orada təzyiq həqiqətən yoxdur, ya da təzyiq var, amma manometrlər sıradan çıxıb. Sualda bunun aydın göstəricisi vardır: deyilir ki, ştuser açılmış və oradan axının olmaması müşahidə edilmişdir. Yəni HF-da təzyiqin olmaması müəyyənləşdirilmişdir. Belə olan halda verilən cavablardan ancaq b doğru olur.",
+      "Başmağın yarılması zamanı hər iki təzyiq müəyyən qədər düşməliydi.",
+      "Qazma alətində borular bir-birindən açılsaydı belə, HF-da təzyiq sıfra düşməməliydi.",
+      "Əgər HF-da təzyiq olsaydı, ştuserin (HF-nın) təzyiqinin manometri sıradan çıxmış olardı. Amma tapşırığın şərtində aşkar deyilir ki, ştuser açılaraq həlqəvi fəza yoxlanmış və orada təzyiqin olmadığı müəyyən edilmişdir.",
+    ],
+  },
+  {
+    question:
+      "Boğma zamanı müəyyən edilmişdir ki, yüngül/nisbi məhlul itkisi gedir. Laya olan təzyiqi azaltmaq üçün aşağıdakılardan hansını yerinə yetirmək lazımdır?",
+    options: [
+      "Ağır məhlulun özlülüyünü azaltmaq.",
+      "Nasosun sürətini azaltmaq və ya sement nasoslarından istifadə etməklə (onların məhsuldarlığı aşağıdır) quyudibi təzyiqi sabit və lay təzyiqindən böyük olmaqla, ona mümkün qədər yaxın saxlamaq.",
+      "Dövranı saxlayaraq quyunu bağlamaq. Volumetrik metodla quyudibi təzyiqə nəzarət etməklə fluidin miqrasiya yolu ilə səthə çıxmasına imkan yaratmaq.",
+    ],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: 1,
+    optionExplanations: [
+      "Doğrudur ki, hidrodinamik müqavimət məhlulun özlülüyündən (qatılığından) asılıdır. Amma sualın qoyuluşundan aydındır ki, boğma prosesi artıq getməkdədir. Bu momentdə məhlulun özlülüyünün azaldılması və onun quyuya vurulması çox vaxt aparacaq və o vaxta qədər əhəmiyyətli itkilər baş vermiş olacaqdır.",
+      "Yuxarıda deyilmişdi ki, yerüstü (quru) quyularda boğma zamanı HF-da hidrodinamik itkilərin sıfra bərabər olduğu qəbul edilmişdir. Amma həqiqətdə orada az da olsa təzyiq itkisi vardır. Bu təzyiq itkisi təxminən nasosun sürətinin kvadratı ilə düz mütənasibdir. Ona görə də başqa tədbirlər mümkün olmadıqda nasosun sürətini azaltmaqla, və ya daha az məhsuldar nasosdan istifadə etməklə laya göstərilən təzyiqi azaltmağa çalışmaq olar.",
+      "Burada da bir neçə aspektə baxmaq lazımdır. 1) Kontekstdən aydındır ki, boğma dövran tələb edən (məs., Qazmaçı və G/A) metodlardan biri ilə aparılır. Volumetrik metod yalnız lay fluidinin qaz olduğu hallarda tətbiq edilə bilər. Burada isə bunun heç bir göstəricisi yoxdur. 2) Məlumdur ki, ancaq qaz fraksiyası miqrasiya edə bilir. Burada isə fluidin qaz, maye və ya qarışıq olduğu məlum deyildir. Ona görə də ümumiyyətlə bu halda volumetrik metodun tətbiqindən danışmaq olmaz. 3) Boğma zamanı nisbi itkilər mümkündür və onlar kritik həddə çatmayınca dövranı tam saxlamağa lüzum yoxdur.",
+    ],
+  },
+  {
+    question:
+      "Boğma zamanı baltanın gözü tutulur. Heç bir tədbir görülməzsə QT necə dəyişər?",
+    options: ["Artar.", "Azalar.", "Dəyişməz."],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: 2,
+    optionExplanations: [
+      "Düzgün cavabdan aydındır.",
+      "Düzgün cavabdan aydındır.",
+      "Baltanın gözünün tutulması HF-dakı hidrodinamik itkilərə təsir etmir və ona görə də nə quyudibi təzyiqə, nə də ştuserin təzyiqinə təsir edir. Bu səbəbdən heç bir hərəkət edilməzsə (ştuserə toxunulmazsa) quyudibi təzyiq dəyişməz.",
+    ],
+  },
+  {
+    question: "Ştuserin yeyilməsini hansı əlamətə görə müəyyən etmək olar?",
+    options: [
+      "QB-nun və HF-nın təzyiqləri (hər ikisi) düşür.",
+      "HF-nın təzyiqi artır, QB-nun təzyiqi isə dəyişmir.",
+      "QB-nun və HF-nın təzyiqləri (hər ikisi) qalxır.",
+      "QB-nun təzyiqi artır, amma HF-nın təzyiqi dəyişmir.",
+    ],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: 0,
+    optionExplanations: [
+      "Ştuser yeyildikdə həm QB-nun, həm HF-nın təzyiqləri, və nəticə olaraq quyudibi təzyiq düşür. Ona görə də quyudibi təzyiqi bərpa etmək üçün onu bir qədər bağlamaq lazım gəlir.",
+      "HF-nin təzyiqinin artması ilə QB-nin təzyiqinin sabit qalması ştuserin yeyilməsinə heç cür dəlalət edə bilməz. Boğmanın bəzi mərhələlərində bu ümumiyyətlə normal haldır.",
+      "İzahlar üçün Sual 11-ə bax.",
+      "HF-nin təzyiqinin sabit qalması ilə QB-nin təzyiqinin artması müşahidə edildikdə bu, quyunun içində məhlulun yolunun tutulmasına (məsələn, baltanın gözünün tutulması və ya HF-nin uçmuş suxurlarla tutulması) dəlalət edə bilər.",
+    ],
+  },
+  {
+    question:
+      "Quyu 35 gediş/dəq sürətilə boğulur. Nasosun təzyiqi = 700 psi, HF-nın təzyiqi = 1000 psi. HF-nın bu təzyiqini sabit saxlamaqla nasosun sürəti 25 gediş/dəq-yə qədər azaldılır. Bunun quyudibi təzyiqə təsiri necə olacaqdır?",
+    options: [
+      "Quyudibi təzyiq azalacaqdır",
+      "Quyudibi təzyiq dəyişməyəcəkdir",
+      "Quyudibi təzyiq artacaqdır",
+    ],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: 1,
+    optionExplanations: [
+      "Düzgün cavabdan aydındır.",
+      "Əvvəllər qeyd olunmuşdu ki, HF-da hidrodinamik müqavimət nəzərə alınmazsa, nasosun sürətini dəyişərkən quyudibi təzyiqi sabit saxlamaq üçün onun (ştuserin) təzyiqini sabit saxlamaq lazımdır.",
+      "Düzgün cavabdan aydındır.",
+    ],
+  },
+  {
+    question:
+      "Boğma əməliyyatı zamanı, fluid paçkasının hələ də açıq lülədə olduğu vaxt HF-nın təzyiqi HFMİT-yə çatır. Nə etmək lazımdır?",
+    options: [
+      "Ştuseri açaraq HF-nın təzyiqinin HFMİT-ni aşmasına imkan verməmək.",
+      "Quyuda mənfi balans yaratmamaq şərtilə bütün əlavə təzyiqləri aradan qaldırmaq.",
+      "Alətin içərisinə mümkün qədər ağır məhlul vurmağa başlamaq.",
+    ],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: 1,
+    optionExplanations: [
+      "Ştuserin açılması HF-nın təzyiqinin azalması ilə bərabər quyudibi təzyiqin də düşməsinə və quyuya əlavə lay fluidinin düşməsinə səbəb olacaqdır. Bu isə az sonra orada təzyiqin daha da qalxmasına gətirib çıxaracaqdır. Beləliklə ştuserin açılması yekun hesabda HF-da təzyiqin azalmasına yox, artmasına səbəb olacaqdır.",
+      "Bu situasiyada HF-nın təzyiqinin mümkün qədər azaldılması bir zərurətdir. Amma bu ifadə ümumidir və konkret tədbirlər barədə məlumat vermir. Konkret tədbirlərə nümunə kimi nasosun sürətinin, və ya ehtiyat kimi saxlanılan müsbət balansın azaldılmasını göstərmək olar.",
+      "Lazımsız və təhlükəli hərəkətdir. Quyuya daha ağır məhlulun vurulması sonda onsuz da yarılmaqda olan laya daha artıq təzyiq verə bilər.",
+    ],
+  },
+  {
+    question:
+      "Quyunun boğulması zamanı aşağıdakı hərəkətlərin quyudibi təzyiqə təsiri necə olacaqdır? QB-nun təzyiqi sabit saxlanılmaqla nasosun sürəti 20 gediş/dəq-dən 30 gediş/dəq-yə qədər artırılmışdır:",
+    options: ["Artar", "Azalar", "Dəyişməz"],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhvdir. Bu halda QB-nun təzyiqi artmalıydı. Əgər buna imkan verməyiblərsə, deməli ştuseri lazım olandan daha çox açıblar və quyudibi təzyiqi azaldıblar.",
+      "Bu halda QB-nun təzyiqi artmalıydı. Əgər buna imkan verməyiblərsə, deməli ştuseri lazım olandan daha çox açıblar və quyudibi təzyiqi azaldıblar.",
+      "Səhvdir. Nasosun sürəti artdıqda QB-nun təzyiqi artmalıdır. Əgər sabit saxlanılıbsa, quyudibi təzyiq dəyişməz qalmaz.",
+    ],
+  },
+  {
+    question:
+      "Quyunun boğulması zamanı aşağıdakı hərəkətlərin quyudibi təzyiqə təsiri necə olacaqdır? Ağır məhlul alətin içərisilə aşağı vurularkən QB-nun təzyiqi sabit saxlanılmışdır:",
+    options: ["Artar", "Azalar", "Dəyişməz"],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: 0,
+    optionExplanations: [
+      "Ağır məhlul alətin içərisi ilə aşağı getdiyi zaman hidrostatika artdığı üçün nasosun təzyiqi azalmalı idi. Əgər buna imkan verməyiblərsə, deməli ştuseri lazım olandan çox bağlayıblar və quyudibi təzyiqi artırıblar.",
+      "Səhvdir. Ağır məhlul alətin içərisi ilə aşağı getdiyi zaman hidrostatika artdığı üçün nasosun təzyiqi azalmalı idi. Əgər buna imkan verməyiblərsə, deməli ştuseri lazım olandan çox bağlayıblar və quyudibi təzyiqi artırıblar.",
+      "Səhvdir. Ağır məhlul alətin içərisi ilə aşağı getdiyi zaman hidrostatika artır. Bu səbəbdən quyudibi təzyiq dəyişməz qalmaz.",
+    ],
+  },
+  {
+    question:
+      "Üfüqi quyu işləyir. Preventor bağlanır. HFİT = QBİT. Fluid quyudan qazmaçı metodu ilə yuyulur. Fluid paçkası üfüqi hissədən nisbətən şaquli hissəyə keçən zaman HF-nın təzyiqi qəflətən artır. Niyə?",
+    options: [
+      "Dövranın ekvivalent sıxlığı üfüqi hissədə şaquli hissəyə nisbətən dəfələrlə çoxdur.",
+      "Ona görə ki, ağır məhlul boğmanın başlanğıcından vurulmamışdır.",
+      "Qazmaçı metodundan istifadə olunduqda bu, bütün üfüqi və şaquli quyular üçün normal haldır.",
+      "Fluid şaquli hissəyə çıxdıqda HF-dakı hidrostatika qəflətən dəyişir.",
+    ],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: 3,
+    optionExplanations: [
+      "HF-da hidrodinamik itkilər quyunun üfüqi və ya şaquli olmasından asılı deyildir.",
+      "Məsələnin qoyuluşundan görünür ki, söhbət qazmaçı metodunun birinci dövründən gedir. Bu mərhələdə isə ağır məhlulun quyuya vurulması ümumiyyətlə nəzərdə tutulmur.",
+      "Qazmaçı metodunun birinci dövrü zamanı HF-da təzyiqin qalxması müşahidə edilə bilər, amma həmişə yox. Bu o vaxt olur ki, lay fluidində qaz fraksiyası mövcuddur. Əgər fluid mayedirsə artım müşahidə edilməməlidir.",
+      "Məlumdur ki, quyu bağlanan zaman (normal qazma əməliyyatları zamanı) QBİT və HFİT arasında fərq ona görə yaranır ki, lay fluidi HF-ya düşərək orada müəyyən hündürlüyü götürür. Bu hündürlük çox olduqca təzyiqlər arasındakı fərq də çox olur. Əgər söhbət üfüqi quyudan gedirsə və fluid üfüqi hissədədirsə onun tuta biləcəyi hündürlük həmin hissədə quyunun diametri ilə məhdudlaşır. Bu isə çox kiçik bir məsafədir və ona görə də ya təzyiqlər fərqində özünü heç büruzə vermir, ya da cüzi fərqə səbəb olur. Amma dövran zamanı fluid daha şaquli hissəyə keçdikcə tutduğu hündürlük sürətlə artır. Bu da HF-nın təzyiqinin sürətlə artmasına səbəb olur. Qəbul edirik ki, lay fluidinin sıxlığı məhlulun sıxlığından azdır.",
+    ],
+  },
+  {
+    question:
+      "Boğma zamanı nasosun sürəti quyudibi təzyiqi sabit saxlamaqla artırılmışdır. Bu zaman nasosun təzyiqi necə dəyişmişdir?",
+    options: ["Artmışdır.", "Dəyişməmişdir.", "Azalmışdır."],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: 0,
+    optionExplanations: [
+      "Nasosun sürəti artdıqda hidrodinamik itkilər artır. Quyudibi təzyiqi sabit saxlamaq üçün ştuser vasitəsilə tənzimləmə aparılır, lakin nasosun özü daha çox təzyiq yaratmalı olur. Buna görə də nasosun təzyiqi artmışdır.",
+      "Nasosun sürəti dəyişdikdə onun təzyiqi də dəyişir. Sürət artdıqda təzyiq artır, azaldıqda isə azalır. Buna görə də təzyiq dəyişməz qala bilməz.",
+      "Nasosun sürəti artdıqda onun təzyiqi azalmaz, əksinə artar. Çünki daha yüksək sürətdə mayenin hərəkətinə qarşı müqavimət daha çox olur.",
+    ],
+  },
+  {
+    question:
+      "Boğma zamanı supervayzer görür ki, həm QB-nun, həm də HF-nın təzyiqi tədricən azalır. O, ştuseri bağlamaqla, QB-nun təzyiqini əvvəlki qiymətinə qaytarır. Bu, quyudibi təzyiqə necə təsir edəcəkdir?",
+    options: ["Azalacaq.", "Əvvəlki qiymətinə qayıdacaq.", "Dəyişməyəcək."],
+    category: "Yerüstü quyular. Boğma zamanı problemlər",
+    correctIndex: 1,
+    optionExplanations: [
+      "Ştuser bağlanaraq QB-nun təzyiqi əvvəlki qiymətinə qaytarıldıqda quyudibi təzyiq əvvəlki qiymətinə qayıdacaqdır. Çünki QB-nun təzyiqi ilə quyudibi təzyiq arasında birbaşa əlaqə vardır.",
+      "Ştuser bağlanaraq QB-nun təzyiqi əvvəlki qiymətinə qaytarıldıqda quyudibi təzyiq də əvvəlki qiymətinə qayıdacaqdır. Çünki bu hərəkət əvvəlki təzyiq balansını bərpa edir.",
+      "Ştuserin bağlanması təzyiqlərə təsir edir, buna görə də quyudibi təzyiq dəyişməz qala bilməz.",
+    ],
+  },
+  {
+    question:
+      "Balonlarda hidravlik fluidin təzyiq altında saxlanmasının səbəbləri hansılardır? (İki cavab)",
+    options: [
+      "Preventorun bağlanma vaxtının tezləşdirilməsi (qısaldılması).",
+      "Enerji mənbəyinin sıradan çıxdığı hallarda preventorun bağlanmasının təmin edilməsi.",
+      "Hidravlik mayenin saxlanması.",
+      "Distansion drosselin (ştuserin) işlədilməsi.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: [0, 1],
+    optionExplanations: [
+      "Düzgün cavabdır. Əgər hidravlik maye akkumulyator balonlarında hazır saxlanmasaydı, lazım olduqda nasosların işə salınaraq təzyiq yığmaları bir qədər vaxt götürərdi ki, bu da quyunun bağlanmasını gecikdirərdi.",
+      "Düzgün cavabdır. Enerji mənbəyinin sıradan çıxdığı hallarda belə preventorun bağlanmasını təmin etmək üçün balonlarda təzyiq altında hidravlik fluid saxlanılır.",
+      "Hidravlik mayeni elə adi qablarda, təzyiqsiz də saxlamaq olardı.",
+      "Distansion ştuser bu təzyiqlə idarə olunmur.",
+    ],
+  },
+  {
+    question:
+      "Azot - akkumulyatorların ilkin doldurulması/yüklənməsi üçün istifadə olunan qazdır.",
+    options: ["Düzdür", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 0,
+    optionExplanations: [
+      "Düzgün cavab: Düzdür. Azot nisbətən inert qaz olduğuna (yanmadığına) görə akkumulyatorların ilkin yüklənməsi üçün istifadə edilir.",
+      "Səhvdir. Azot akkumulyatorların ilkin doldurulması üçün istifadə olunan qazdır, çünki o, inertdir və yanmır.",
+    ],
+  },
+  {
+    question:
+      "API (ANİ = Amerika Neft İnstitutu) RP53 normativlərinə görə ilkin yükləmə təzyiqi 1000 psi, minimum işçi təzyiq 1200 psi, maksimum işçi təzyiq isə 3000 psi – dır. Bir 10 qalonluq balondan neçə qalon faydalı maye götürmək olar?",
+    options: ["3,3 qalon", "5,0 qalon", "8,3 qalon", "10,0 qalon"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Bu, Boyl qanununa görə 3000 psi təzyiqdə qazın tutduğu həcmdir: 1000 × 10 / 3000 = 3,3 qalon.",
+      "Düzgün cavab: 5,0 qalon. Aşağıdakı şəklə baxaq (image9.png). Tutaq ki, balonun həcmi 10 qalondur. Azotla ilkin yükləmə zamanı balonda işçi (hidravlik) maye yoxdur və onun təzyiqi 1000 psi – dır. Fluidlə tam yükləndikdə onun təzyiqi 3000 psi-ya çatır. Boyl qanununa görə akkumulyator balonunda qazın hansı həcmi tutduğunu tapmaq olar: 1000 x 10 / 3000 = 3,3 qalon. API normativlərinə görə bu balondan mayeni onun təzyiqi 1200 psi-ya düşüncəyə qədər götürmək olar. Yenə də Boyl qanununa görə bu təzyiqdə balondakı qazın həcmini hesablamaq olar: 1000 x 10 / 1200 = 8,3 qalon. Buradan belə çıxır ki, təzyiq 3000 psi-dan 1200 psi-ya düşüncə qazın həcmi 5 qalon artmışdır. Bu isə o deməkdir ki, balondan 5 qalon maye götürülmüşdür. Buna faydalı maye deyilir. Yuxarıdakıları bir ifadə ilə yazsaq alarıq: 1000 x 10/1200 - 1000 x 10/3000 = 5 qalon.",
+      "Bu, Boyl qanununa görə 1200 psi təzyiqdə qazın tutduğu həcmdir: 1000 × 10 / 1200 = 8,3 qalon.",
+      "Bu, balonun tam həcmidir, faydalı maye deyil.",
+    ],
+    image: "images/image9.png",
+  },
+  {
+    question:
+      "API (ANİ = Amerika Neft İnstitutu) RP53 normativlərinə görə ilkin yükləmə təzyiqi 1000 psi, minimum işçi təzyiq 1200 psi, maksimum işçi təzyiq isə 3000 psi – dır. Balonun həcmi 25 qalon olarsa, neçə qalon faydalı maye götürmək olar?",
+    options: ["8,3 qalon", "12,5 qalon", "20,8 qalon", "25,0 qalon"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhv hesablamanın nəticəsidir.",
+      "Düzgün cavab: 12,5 qalon. Yuxarıdakı tapşırıqdakı qeydə nəzər salsaq, dərhal deyə bilərik ki, bu balondan 12,5 qalon faydalı maye götürmək olar. Hesablama yenə də oxşardır: 1000 x 25/1200 - 1000 x 25/3000 = 20,8 - 8,3 = 12,5 qalon. Burada onu yadda saxlamaq olar ki, hər hansı tutumlu balondan API normativlərinə görə ancaq onun həcminin yarısı qədər faydalı maye götürmək olar. 25 qalonluq balon üçün bu 12,5 qalon edir.",
+      "Bu, 1200 psi təzyiqdə qazın tutduğu həcmdir: 1000 × 25 / 1200 = 20,8 qalon.",
+      "Bu, balonun tam həcmidir, faydalı maye deyil.",
+    ],
+    image: "images/image9.png",
+  },
+  {
+    question:
+      "3000 psi-lıq sistemdə 24 ədəd 10 qalonluq balon vardır. API normativlərinə görə bu sistemdən nə qədər faydalı maye götürmək olar. (Maksimal təzyiq 3000 psi, minimal təzyiq isə 1200 psi –dır).",
+    options: ["240 qalon.", "480 qalon.", "120 qalon.", "100 qalon."],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 2,
+    optionExplanations: [
+      "Bu, balonların ümumi həcmidir (24 × 10 = 240), faydalı maye deyil.",
+      "Səhv hesablamanın nəticəsidir.",
+      "Tapşırıq 4-də hesabladıq ki, bir ədəd 10 qalonluq balondan götürülə bilən faydalı mayenin həcmi 5 qalondur. Ona görə 24 ədəd belə balondan götürülə bilən mayenin miqdarı 24 × 5 = 120 qalon olar.",
+      "Səhv hesablamanın nəticəsidir.",
+    ],
+  },
+  {
+    question:
+      "Qazma zamanı 3 vəziyyətli 4 yollu klapanlar hansı vəziyyətdə olmalıdır?",
+    options: ["Açıq", "Bağlı", "Açıq və ya bağlı"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 2,
+    optionExplanations: [
+      "Düzgün cavabdan aydındır. Qəbul olunmuş qaydalara görə qazma zamanı 3 vəziyyətli 4 yollu klapanlar onların aid olduğu avadanlıqdan asılı olaraq ya açıq, ya da bağlı olmalıdır. Onların heç biri neytral vəziyyətdə olmamalıdır.",
+      "Düzgün cavabdan aydındır. Qəbul olunmuş qaydalara görə qazma zamanı 3 vəziyyətli 4 yollu klapanlar onların aid olduğu avadanlıqdan asılı olaraq ya açıq, ya da bağlı olmalıdır. Onların heç biri neytral vəziyyətdə olmamalıdır.",
+      "Qəbul olunmuş qaydalara görə qazma zamanı 3 vəziyyətli 4 yollu klapanlar onların aid olduğu avadanlıqdan asılı olaraq ya açıq, ya da bağlı olmalıdır. Məsələn, əgər bu klapanlar preventorları açıb-bağlayırsa, onda onlar açıq vəziyyətdə, yan çıxış siyirtmələrini (əsas siyirtmələri) idarə edirsə, bağlı vəziyyətdə olmalıdır. Onların heç biri neytral vəziyyətdə olmamalıdır.",
+    ],
+  },
+  {
+    question:
+      "Distansion paneldəki (Yüksək/Aşağı) baypas klapan açıldıqda akkumulyatorun təzyiqini aşağıdakılardan hansına verir (yerüstü preventor).",
+    options: [
+      "Ancaq plaşkalara.",
+      "Ancaq universal preventora.",
+      "Bütün funksiyalara.",
+      "Plaşkalara və preventorun yan hidravlik siyirtmələrinə (HCR).",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 3,
+    optionExplanations: [
+      "Cavab tam deyildir: manifold təzyiqi ilə plaşkadan başqa, əsas hidravlik siyirtmələr də idarə olunur.",
+      "Universal preventor ümumiyyətlə başqa təzyiqlə (universal preventorun təzyiqi ilə) idarə olunur.",
+      "Yuxarıdakı cavablardan aydındır.",
+      "Preventor stansiyasının sxeminə görə baypas klapan açıldıqda akkumulyatorda olan təzyiqi manifolda verir. Plaşkalar və əsas hidravlik siyirtmələr (preventorun yan çıxış siyirtmələri) idarəetmə təzyiqlərini manifolddan götürür.",
+    ],
+  },
+  {
+    question:
+      "Akkumulyator stansiyasındakı 'Stansiya/Panel' (və ya 'Stansiya/Distansion') çeviricisi 'Stansiya' vəziyyətinə qoyulduqda aşağıdakılardan hansını yerinə yetirməyə imkan verir.",
+    options: [
+      "Universal preventorun təzyiqini distansion paneldən dəyişməyə.",
+      "Manifoldun təzyiqini stansiyadan dəyişməyə.",
+      "Manifoldun təzyiqini distansion paneldən dəyişməyə.",
+      "Universal preventorun təzyiqini stansiyadan dəyişməyə.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 3,
+    optionExplanations: [
+      "Cavab d-yə bax.",
+      "Bu çeviricinin manifold təzyiqinə ümumiyyətlə aidiyyəti yoxdur.",
+      "Bu çeviricinin manifold təzyiqinə ümumiyyətlə aidiyyəti yoxdur.",
+      "Bu çeviricinin ancaq universal preventora aidiyyatı vardır. 'Stansiya' vəziyyətində o, universal preventorun idarəetmə təzyiqini stansiyadan, 'Panel' vəziyyətində isə distansion panellərdən dəyişməyə imkan verir.",
+    ],
+  },
+  {
+    question:
+      "API RP 53 normativlərinə görə preventor stansiyasındakı hidravlik maye çəninin (rezervuarının) həcmi ən azı nə qədər olmalıdır?",
+    options: [
+      "Akkumulyator sistemindəki faydalı mayenin həcmi qədər.",
+      "Akkumulyator sistemindəki faydalı mayenin həcminin iki misli qədər.",
+      "Akkumulyator sistemindəki faydalı mayenin həcminin üç misli qədər.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Bu API normativi deyil.",
+      "Bu API normatividir. Preventor stansiyasındakı hidravlik maye çəninin (rezervuarının) həcmi ən azı akkumulyator sistemindəki faydalı mayenin həcminin iki misli qədər olmalıdır.",
+      "Bu API normativi deyil.",
+    ],
+  },
+  {
+    question:
+      "API RP 53 normativlərinə görə akkumulyator stansiyasının doldurucu (yükləyici) nasos sistemləri haqqında aşağıdakılardan hansı doğrudur?",
+    options: [
+      "Stansiyada ən azı bir nasos sistemi olmalıdır.",
+      "Stansiyada ən azı iki elektrik nasos sistemi olmalıdır.",
+      "Stansiyada iki pnevmatik nasos sistemi olmalıdır.",
+      "Stansiyada müxtəlif enerji mənbələrindən qidalanan ən azı iki müxtəlif nasos sistemi olmalıdır.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 3,
+    optionExplanations: [
+      "API tələb edir ki, ən azı iki müstəqil nasos sistemi olsun.",
+      "Hər iki nasos sisteminin elektrik olması zəruri deyil.",
+      "Hər iki nasos sisteminin pnevmatik olması tələb deyil.",
+      "Bu API standartıdır. Stansiyada müxtəlif enerji mənbələrindən qidalanan ən azı iki müxtəlif nasos sistemi olmalıdır.",
+    ],
+  },
+  {
+    question:
+      "API RP 53 normativlərinə görə doldurucu sistem (nasoslar) minimum hansı təzyiqdə işləməyə başlamalıdır?",
+    options: [
+      "Akkumulyatorların təzyiqi 50% düşəndə.",
+      "Akkumulyatorların təzyiqi 25% düşəndə.",
+      "Akkumulyatorların təzyiqi 10% düşəndə.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 2,
+    optionExplanations: [
+      "Bu API normativi deyil.",
+      "Bu API normativi deyil.",
+      "Bu API normatividir. Doldurucu sistem (nasoslar) akkumulyatorların təzyiqi 10% düşəndə işləməyə başlamalıdır.",
+    ],
+  },
+  {
+    question:
+      "API RP 53 normativlərinə görə akkumulyatorların ayrıldığı halda, doldurucu nasoslar aşağıdakı üç əməliyyatı nə qədər vaxta yerinə yetirməlidir: • Universal preventoru QB ətrafında bağlamaq; • Preventorun hidravlik yan çıxış siyirtmələrindən (əsas siyirtmələrindən) birini açmaq; • Sistemin təzyiqini ilkin yükləmə təzyiqindən 200 psi yuxarıya qədər qaldırmaq.",
+    options: [
+      "1 dəq və ya daha az.",
+      "2 dəq və ya daha az.",
+      "4 dəq və ya daha az.",
+      "8 dəq və ya daha az.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Bu API normativi deyil.",
+      "Bu API normatividir. Akkumulyatorların ayrıldığı halda, doldurucu nasoslar bu üç əməliyyatı 2 dəq və ya daha az vaxta yerinə yetirməlidir.",
+      "Bu API normativi deyil.",
+      "Bu API normativi deyil.",
+    ],
+  },
+  {
+    question:
+      "API RP 53 normativlərinə görə 3000 psi-lıq akkumulyator stansiyası ilə preventorlar bloku arasındakı xəttlər üzərindəki siyirtmə, klapan və fitinqlərin nominal təzyiqi minimum nə qədər olmalıdır. (Preventor bloku 10000 psi-lıqdır).",
+    options: ["1500 psi", "3000 psi", "10000 psi"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Bu API normativi deyil.",
+      "Bu API normatividir. 3000 psi-lıq akkumulyator stansiyası ilə preventorlar bloku arasındakı xəttlər üzərindəki siyirtmə, klapan və fitinqlərin nominal təzyiqi minimum 3000 psi olmalıdır.",
+      "Bu API normativi deyil. Preventor bloku 10000 psi-lıq olsa da, xəttlər sistemin işçi təzyiqinə uyğun olmalıdır.",
+    ],
+  },
+  {
+    question:
+      "Aşağıdakılardan hansı distansion preventor panelindəki 'master' (əsas) düymənin/klapanın işlədilməsini düzgün təsvir edir?",
+    options: [
+      "'Master' (əsas) düyməni basdıqda, o, üçvəziyyətli klapanı bağlı vəziyyətə gətirir.",
+      "'Master' (əsas) düyməni basdıqda, o, paneldəki işıqların işlədiyini yoxlayır.",
+      "Hər hansı bir preventorun işçi funksiyasını (açma, bağlama) yerinə yetirərkən əsas düymə basılı olmalıdır.",
+      "Əgər bu düymə basılaraq 5 saniyədən sonra buraxılarsa, bu, bütün funksiyaların yerinə yetirilməsinə imkan verir.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 2,
+    optionExplanations: [
+      "Əsas klapan açılarkən birbaşa 3 vəziyyətli 4 yollu klapanı idarə etmir. Bu, müvafiq funksiyanın (açma və ya bağlama) düyməsinin basılması ilə edilir. Əsas klapanın açılması dolayı yolla 4 yollu klapanın təkcə açılması üçün yox, həm də bağlanması üçün istifadə olunur.",
+      "Panelin işıqlarının yoxlanması üçün tamamilə başqa bir düymə vardır.",
+      "Əsas (master) klapan açılarkən pnevmatik panellərdə funksiyaların idarəetmə xəttlərinə buruğun hava sistemində olan təzyiqi verir. Bu, həmin klapanın düyməsi basılarkən baş verir. Həmin düymə buraxılan kimi idarəetmə xəttlərinə verilən havanın yolu bağlanır. Buna görə də hər hansı bir preventorun işçi funksiyasını (açma, bağlama) yerinə yetirərkən əsas düymə basılı olmalıdır.",
+      "Əsas klapanın istifadə qaydası belədir ki, açma/bağlama düyməsini basmazdan əvvəl bu klapanın düyməsini basır və onu 5 saniyə bu vəziyyətdə saxlayırlar. Bu, bütün idarəetmə xəttlərində təzyiqin bərpa olunmasını təmin etmək üçündür. 5 saniyədən sonra açma və ya bağlama düyməsi basılır. Bu zaman əsas klapanın düyməsi basılı vəziyyətdə qalmalıdır. Əgər həmin vaxt əsas klapanın düyməsi buraxılarsa, funksiya işləməz.",
+    ],
+  },
+  {
+    question:
+      "Distansion paneldəki əsas klapanın preventorun işçi funksiyasının düyməsinin basılmasından 5 saniyə əvvəl açılmasının məqsədi nədir?",
+    options: [
+      "Buruq sistemindəki havanın təzyiqinin normal olduğunu yoxlamaq.",
+      "Üçvəziyyətli klapanların pnevmatik idarəetmə yollarında hava təzyiqinin yığılmasını təmin etmək.",
+      "Sistemdəki havanı buraxmaq.",
+      "Operatora nə edəcəyini götür-qoy etmək üçün imkan vermək.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Pnevmatik panellərin üzərində buruğun hava sistemindəki təzyiqi göstərən manometr vardır. Bu manometrdən həmin təzyiqi həmişə bilmək olar. Əsas klapanın düyməsinin basılması həmin təzyiqi idarəetmə xəttlərinə verir. İdarəetmə xəttlərinin təzyiqlərini göstərən manometr isə yoxdur.",
+      "Distansion paneldəki əsas klapanın preventorun işçi funksiyasının düyməsinin basılmasından 5 saniyə əvvəl açılmasının məqsədi üçvəziyyətli klapanların pnevmatik idarəetmə yollarında hava təzyiqinin yığılmasını təmin etməkdir.",
+      "Yuxarıdakı cavablardan aydındır.",
+      "Mənasız cavabdır.",
+    ],
+  },
+  {
+    question:
+      "Qazmaçının distansion panelindən siz universal preventoru bağlayırsınız və bağlı vəziyyətin işığı yanır. Bu işığın yanması sizə nə deyir?",
+    options: [
+      "Akkumulyator stansiyasına hidravlik siqnal göndərilmişdir.",
+      "Universal preventor bağlanmışdır.",
+      "Stansiyadakı dörd yollu klapan bağlı vəziyyətə keçmişdir və hidravlik maye universal preventora getməlidir.",
+      "Qazmaçının distansion panelinin arxasındakı mikroaçar göstərir ki, siz əlcəyi axıra qədər onun 'bağlı' vəziyyətinə keçirmisiniz.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 2,
+    optionExplanations: [
+      "Qazmaçının distansion panelindən preventor stansiyasına hidravlik siqnal yox, panelin tipindən asılı olaraq ya pnevmatik, ya da elektrik siqnalı göndərilir.",
+      "Düzgün cavabdakı mülahizələrdən aydındır ki, bunu demək olmaz. İşığın yanması o demək deyil ki, preventor bağlanıb. Yalnız mayenin bağlama kamerasına getməyə başladığını göstərir.",
+      "Distansion paneldən müəyyən bir funksiya yerinə yetirilərkən, məsələn, universal preventor bağlanarkən, bir neçə əlamət hər şeyin normal olduğundan xəbər verir. Bunlardan ən birincisi paneldəki işığın dəyişməsidir (qırmızıdan yaşıla və ya yaşıldan qırmızıya). Bu əlamət ancaq onu təsdiqləyir ki, müvafiq 3-vəziyyətli 4-yollu klapan lazımi vəziyyəti (açıq və ya bağlı) almışdır. Amma bu hələ o demək deyildir ki, preventor bağlanır. Məsələn, əgər hidravlik mayenin yolunda (şlanqlarda) tutulma olarsa, klapanın açılmasına baxmayaraq maye preventorun bağlama kamerasına getməyəcəkdir.",
+      "İşıqların mikroaçarları panelin arxasında olmur. Onlar preventor stansiyasında, 3 yollu 4 vəziyyətli klapanların üzərində, və ya yaxınlığında yerləşir.",
+    ],
+  },
+  {
+    question:
+      "Preventorun distansion panelindəki işıqların açarları harada yerləşir?",
+    options: [
+      "Panelin arxasında.",
+      "Dördyollu klapanların üstündə və ya yaxınlığında.",
+      "Panelə gələn hava xəttinin üstündə.",
+      "Plaşkanın və ya universal preventorun üstündə.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Bu avadanlığın konstruksiyasına görə belə deyil.",
+      "Preventorun distansion panelindəki işıqların açarları dördyollu klapanların üstündə və ya yaxınlığında yerləşir. Bu avadanlığın konstruksiyasına görə belədir.",
+      "Bu avadanlığın konstruksiyasına görə belə deyil.",
+      "Bu avadanlığın konstruksiyasına görə belə deyil.",
+    ],
+  },
+  {
+    question:
+      "Qazmaçının distansion paneli barədə aşağıdakı ifadə doğru, yoxsa səhvdir: Master/Əsas klapan başqa klapanlara hava yolunu açır.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 0,
+    optionExplanations: [
+      "Doğrudur. Master/Əsas klapan başqa klapanlara hava yolunu açır. Əsas klapan açılarkən pnevmatik panellərdə funksiyaların idarəetmə xəttlərinə buruğun hava sistemində olan təzyiqi verir.",
+      "Səhvdir. Master/Əsas klapan başqa klapanlara hava yolunu açır.",
+    ],
+  },
+  {
+    question:
+      "Qazmaçının distansion paneli barədə aşağıdakı ifadə doğru, yoxsa səhvdir: Hər hansı bir preventor bağlanmalıdırsa, master (əsas) klapanın düyməsi basılmalıdır.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 0,
+    optionExplanations: [
+      "Doğrudur. Hər hansı bir preventor bağlanmalıdırsa, master (əsas) klapanın düyməsi basılmalıdır. Çünki əsas klapan təzyiqi idarəetmə xəttlərinə verir və bu olmadan funksiya işləməz.",
+      "Səhvdir. Hər hansı bir preventor bağlanmalıdırsa, master (əsas) klapanın düyməsi basılmalıdır.",
+    ],
+  },
+  {
+    question:
+      "Qazmaçının distansion paneli barədə aşağıdakı ifadə doğru, yoxsa səhvdir: Əgər bir funksiyanın düyməsini əsas düyməni basmadan bassanız, bu funksiya işləməyəcəkdir.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 0,
+    optionExplanations: [
+      "Doğrudur. Əgər bir funksiyanın düyməsini əsas düyməni basmadan bassanız, bu funksiya işləməyəcəkdir. Çünki əsas klapan olmadan idarəetmə xəttlərinə təzyiq verilmir və 3 vəziyyətli 4 yollu klapan işləmir.",
+      "Səhvdir. Əgər bir funksiyanın düyməsini əsas düyməni basmadan bassanız, bu funksiya işləməyəcəkdir.",
+    ],
+  },
+  {
+    question:
+      "Qazmaçının distansion paneli barədə aşağıdakı ifadə doğru, yoxsa səhvdir: Əgər əsas düyməni basdıqdan 5 saniyə sonra funksiyanın da düyməsi basılarsa, bu funksiya işləməyəcəkdir.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhvdir. 5 saniyə gözləmə düzgündür. Əsas klapanın istifadə qaydası belədir ki, açma/bağlama düyməsini basmazdan əvvəl bu klapanın düyməsini basır və onu 5 saniyə bu vəziyyətdə saxlayırlar. Bu, bütün idarəetmə xəttlərində təzyiqin bərpa olunmasını təmin etmək üçündür. 5 saniyədən sonra açma və ya bağlama düyməsi basılır. Bu zaman əsas klapanın düyməsi basılı vəziyyətdə qalmalıdır. Funksiya işləyəcəkdir.",
+      "Doğrudur. 5 saniyə gözləmə düzgündür və funksiya işləyəcəkdir.",
+    ],
+  },
+  {
+    question:
+      "Qazmaçının distansion paneli barədə aşağıdakı ifadə doğru, yoxsa səhvdir: Əgər plaşkanın 'bağlı' işığı yanırsa, deməli bu plaşka bağlanır.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhvdir. Bu əlamət ancaq onu təsdiqləyir ki, müvafiq 3-vəziyyətli 4-yollu klapan lazımi vəziyyəti (açıq və ya bağlı) almışdır. Amma bu hələ o demək deyildir ki, preventor bağlanır. Məsələn, əgər hidravlik mayenin yolunda (şlanqlarda) tutulma olarsa, klapanın açılmasına baxmayaraq maye preventorun bağlama kamerasına getməyəcəkdir.",
+      "Doğrudur. Bu əlamət ancaq onu təsdiqləyir ki, müvafiq 3-vəziyyətli 4-yollu klapan lazımi vəziyyəti (açıq və ya bağlı) almışdır. Amma bu hələ o demək deyildir ki, preventor bağlanır.",
+    ],
+  },
+  {
+    question:
+      "Qazmaçının distansion paneli barədə aşağıdakı ifadə doğru, yoxsa səhvdir: Paneldəki 'bağlı' işığı yanırsa, siz bilirsiniz ki üçvəziyyətli dördyollu klapan bağlı vəziyyətinə keçmişdir.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 0,
+    optionExplanations: [
+      "Doğrudur. Paneldəki işığın dəyişməsi (qırmızıdan yaşıla və ya yaşıldan qırmızıya) ancaq onu təsdiqləyir ki, müvafiq 3-vəziyyətli 4-yollu klapan lazımi vəziyyəti (açıq və ya bağlı) almışdır. Bu, işığın funksiyasıdır.",
+      "Səhvdir. Paneldəki 'bağlı' işığı yanırsa, bu, üçvəziyyətli dördyollu klapanın bağlı vəziyyətinə keçdiyini göstərir.",
+    ],
+  },
+  {
+    question:
+      "Qazmaçının distansion panelindən plaşka bağlanır. Bağlı işığı yanır, amma manifoldun təzyiqi düşmür. Problem nədir?",
+    options: [
+      "Panelə hava gəlmir.",
+      "Dördyollu klapan ilişərək vəziyyətini dəyişməmişdir.",
+      "Stansiya ilə preventor arasındakı xətt tutulmuşdur.",
+      "Siz əsas (master) düyməni basaraq 5 san saxlamağı unutmusunuz.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 2,
+    optionExplanations: [
+      "Əgər panelə gələn hava xəttində təzyiq olmasaydı, panelin üstündəki manometr bunu göstərməliydi. Bundan başqa, əgər təzyiq olmasaydı, onda müvafiq düymələr basılsaydı da 4-yollu klapan hərəkətə gəlməzdi.",
+      "Əgər 4-yollu klapan vəziyyətini dəyişməsəydi, onda bağlı işığı yanmazdı.",
+      "İşığın yanması göstərir ki, 4-yollu 3-vəziyyətli klapanın əlcəyi vəziyyətini dəyişmiş və hidravlik mayenin yolunu açmışdır. Amma təzyiqin düşməməsi onu göstərir ki, sistemdən maye sərf olunmur. Bunun mümkün səbəblərindən biri də xəttdə tutulma olmasıdır. Verilən cavablar arasında başqa uyğun variant yoxdur.",
+      "Əgər əsas düymə basılmasaydı, onda heç bir dəyişiklik baş verməzdi.",
+    ],
+  },
+  {
+    question:
+      "API-yə görə normal qazma əməliyyatları zamanı distansion paneldə yanan işıqların rəngi necə olmalıdır (yerüstü quyular)?",
+    options: [
+      "Yanan bütün işıqlar yaşıl rəngdə olmalıdır.",
+      "Açıq funksiyalar qırmızı, bağlılar - yaşıl.",
+      "Yanan bütün işıqların rəngi qırmızı olmalıdır.",
+      "Açıqlar yaşıl, bağlılar - qırmızı.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 0,
+    optionExplanations: [
+      "Bu API normatividir. Normal qazma əməliyyatları zamanı distansion paneldə yanan bütün işıqlar yaşıl rəngdə olmalıdır.",
+      "Bu API normativi deyil. Normal qazma əməliyyatları üçün bu düzgün deyil.",
+      "Bu API normativi deyil. Normal qazma əməliyyatları üçün bu düzgün deyil.",
+      "Bu API normativi deyil. Normal qazma əməliyyatları üçün bu düzgün deyil.",
+    ],
+  },
+  {
+    question:
+      "Qazma zamanı stansiyadakı manometrlərin göstəriciləri belədir (heç bir funksiya işlədilməmişdir): [image10.png] Düzgün cavabı seçin:",
+    options: [
+      "Hər şey qaydasındadır.",
+      "Hidravlik sistemdə sızma vardır.",
+      "Hidravlik tənzimləyicilər (requlyatorlar) düzgün işləmir.",
+      "Nasosların işə salma/qoşma releləri (kontakt manometrləri) və ya nasoslar özləri işləmir.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Təzyiqlərin dəyişməsi heç bir halda normal hesab oluna bilməz.",
+      "Akkumulyatorun və daha bir təzyiqin (bu halda universal preventorun) təzyiqinin düşməsi onu göstərir ki, sistemdən maye sızması vardır. Hətta demək olar ki, bu sızma universal preventor təzyiqinin tənzimləyicisindən (requlyatorundan) sonra gedir.",
+      "Problem ancaq tənzimləyicidə olsaydı başqa əlamətlər olmalıydı. Məsələn, akkumulyatorun təzyiqi azalardısa, amma universal preventorun təzyiqi artardısa, onda tənzimləyici buraxardı. Başqa nümunələr də gətirmək olar.",
+      "Normativlərə görə nasosların işə salma releləri onları akkumulyatorun təzyiqi 10% düşəndə işə salmalıdır. 3000 psi-lıq sistem üçün bu ədəd 2700 psi-ya bərabərdir. Amma sxemdən göründüyü kimi akkumulyatorun təzyiqi hələ 2900 psi-ya bərabərdir.",
+    ],
+    image: "images/image10.png",
+  },
+  {
+    question:
+      "Qazma zamanı stansiyadakı manometrlərin göstəriciləri belədir (heç bir funksiya işlədilməmişdir): [image11.png] Düzgün cavabı seçin:",
+    options: [
+      "Hər şey qaydasındadır.",
+      "Hidravlik sistemdə sızma vardır.",
+      "Hidravlik tənzimləyicilər (requlyatorlar) düzgün işləmir.",
+      "Nasosların işə salma/qoşma releləri (kontakt manometrləri) və ya nasoslar özləri işləmir.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 2,
+    optionExplanations: [
+      "Hər hansı bir təzyiqin dəyişməsi normal hal deyildir.",
+      "Əgər sistemdə sızma olsaydı, akkumulyatorun da təzyiqi azalardı.",
+      "Manifoldun təzyiqinin azalmasına baxmayaraq, nə akkumulyatorun, nə də universal preventorun təzyiqi azalmır. Problem ancaq manifoldun tənzimləyicisindədir.",
+      "Akkumulyatorun təzyiqi öz nominal qiymətindədir (3000 psi). Ona görə də kontakt manometrlər hələ ki nasosları qoşmamalıdır.",
+    ],
+    image: "images/image11.png",
+  },
+  {
+    question:
+      "Qazma zamanı stansiyadakı manometrlərin göstəriciləri belədir (heç bir funksiya işlədilməmişdir): [image12.png] Düzgün cavabı seçin:",
+    options: [
+      "Hər şey qaydasındadır.",
+      "Hidravlik sistemdə sızma vardır.",
+      "Hidravlik tənzimləyicilər (requlyatorlar) düzgün işləmir.",
+      "Nasosların işə salma/qoşma releləri (kontakt manometrləri) və ya nasoslar özləri işləmir.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 0,
+    optionExplanations: [
+      "Hər üç təzyiq norma daxilində və sabitdir. Manifold təzyiqi 3000 psi, universal preventorun təzyiqi 3000 psi, akkumulyatorun təzyiqi də 3000 psi-dir. Heç bir təzyiq düşməsi və ya qalxması yoxdur. Bütün göstəricilər normal iş rejimini əks etdirir. Heç bir problem görünmür.",
+      "Sızma olsaydı, təzyiqlərdən ən azı biri (ümumiyyətlə akkumulyator və ya manifold təzyiqi) davamlı olaraq düşərdi. Lakin bütün təzyiqlər sabitdir. Buna görə də sızma ehtimalı yoxdur.",
+      "Tənzimləyicilər düzgün işləməsəydi, təzyiqlər ya çox yüksək, ya da çox aşağı olardı. Burada isə bütün təzyiqlər normal həddədir (3000 psi). Tənzimləyicilər düzgün işləyir.",
+      "Nasoslar işləməsəydi, akkumulyator təzyiqi tədricən aşağı düşərdi, çünki sistemdəki təbii sızmalar (kiçik olsa da) akkumulyatoru boşaldar. Lakin akkumulyator təzyiqi 3000 psi-də sabitdir. Bu da nasosların normal işlədiyini göstərir.",
+    ],
+    image: "images/image12.png",
+  },
+  {
+    question:
+      "Quyu işləyərək universal preventorla bağlanmışdır. Universal preventorun təzyiqi düşərək yenidən qalxmışdır və indi manometrlər aşağıdakıları göstərir: [image13.png] Düzgün cavabı seçin:",
+    options: [
+      "Hər şey qaydasındadır.",
+      "Hidravlik sistemdə sızma vardır.",
+      "Hidravlik tənzimləyicilər (requlyatorlar) düzgün işləmir.",
+      "Nasosların işə salma/qoşma releləri (kontakt manometrləri) və ya nasoslar özləri işləmir.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 3,
+    optionExplanations: [
+      "Hər şey qaydasında deyil. Akkumulyatorun təzyiqi 2500 psi-ya düşmüşdür (normal 3000 psi olmalıdır). Manifold təzyiqi 3000 psi, universal preventorun təzyiqi isə 3000 psi olaraq qalır. Ancaq akkumulyator təzyiqinin bu qədər aşağı düşməsi normal deyil.",
+      "Sızma olsaydı, akkumulyatorun təzyiqi ilə yanaşı, manifold və ya universal preventorun təzyiqi də təsirlənərdi. Lakin burada yalnız akkumulyator təzyiqi aşağıdır, digər təzyiqlər normaldır. Buna görə də sızma ehtimalı azdır.",
+      "Tənzimləyicilər düzgün işləməsəydi, universal preventorun təzyiqi dəyişərdi (ya çox yüksək, ya da çox aşağı olardı). Lakin universal preventorun təzyiqi 3000 psi-də sabitdir. Buna görə də tənzimləyicilər düzgün işləyir.",
+      "Akkumulyatorun təzyiqinin 2500 psi-ya düşməsinə baxmayaraq nasoslar işləmir. API RP 53 normativlərinə görə akkumulyatorun təzyiqi 10% düşdükdə (3000 psi üçün 2700 psi) nasoslar avtomatik işə düşməlidir. Lakin təzyiq 2500 psi-ya düşdüyü halda nasoslar işləmirsə, deməli ya relelər (kontakt manometrlər), ya da nasoslar özləri işləmir.",
+    ],
+    image: "images/image13.png",
+  },
+  {
+    question:
+      "Preventor blokunda bir universal preventor, üç plaşka və boğma və drossel xətlərinin hər birində bir ədəd olmaqla cəmi iki əsas hidravlik siyirtmə vardır. Onların açılması və bağlanması üçün tələb olunan hidravlik mayenin miqdarı belədir: Universal preventor: bağlamaq 31,1 qalon, açmaq 31,1 qalon; Plaşka: bağlamaq 24,9 qalon, açmaq 23 qalon; Əsas siyirtmə (HCR): bağlamaq 2 qalon, açmaq 2 qalon. Bütün bu funksiyaları bağlamaq, açmaq və yenidən bağlamaq üçün nə qədər maye (hidravlik fluid) tələb olunur?",
+    options: ["280,5 qalon", "300,0 qalon", "323,7 qalon", "350,0 qalon"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 2,
+    optionExplanations: [
+      "Səhv hesablamanın nəticəsidir.",
+      "Səhv hesablamanın nəticəsidir.",
+      "Universal preventor: 31,1 × 2 + 31,1 = 93,3 qalon\nPlaşkalar: 3 × (24,9 × 2 + 23) = 3 × (49,8 + 23) = 3 × 72,8 = 218,4 qalon\nƏsas siyirtmələr (HCR): 2 × (2 × 2 + 2) = 2 × (4 + 2) = 2 × 6 = 12 qalon\nCəmi: 93,3 + 218,4 + 12 = 323,7 qalon",
+      "Səhv hesablamanın nəticəsidir.",
+    ],
+  },
+  {
+    question:
+      "Preventor blokunda bir universal preventor, üç plaşka və boğma və drossel xətlərinin hər birində bir ədəd olmaqla cəmi iki əsas hidravlik siyirtmə vardır. Bütün bu funksiyaları bağlamaq, açmaq və yenidən bağlamaq üçün 323,7 qalon maye tələb olunur. API RP53 normativlərinə görə bu qədər faydalı maye üçün neçə 10 qalonluq balon tələb olunur?",
+    options: ["55 balon", "60 balon", "65 balon", "70 balon"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 2,
+    optionExplanations: [
+      "Səhv hesablamanın nəticəsidir.",
+      "Səhv hesablamanın nəticəsidir.",
+      "API-nin şərtləri ilə bir 10 qalonluq balondan 5 qalon faydalı maye götürmək olar. Ona görə də alınmış ədədi 5-ə bölürük: 323,7 / 5 = 64,74 = 65 balon.",
+      "Səhv hesablamanın nəticəsidir.",
+    ],
+  },
+  {
+    question:
+      "Cameron 13 5/8', 10000 psi-lıq plaşkanın bağlama nisbəti 7:1-dir. Bu preventoru maksimal quyu təzyiqində bağlamaq üçün hansı bağlama təzyiqi tələb olunur?",
+    options: ["1000 psi", "1429 psi", "1439 psi", "1500 psi"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 2,
+    optionExplanations: [
+      "Səhv hesablamanın nəticəsidir.",
+      "Səhv hesablamanın nəticəsidir (10000 / 7 = 1428,6 ≈ 1429 psi).",
+      "10000 / 7 = 1428,6 ≈ 1439 psi. (Diqqət: 10000/7 = 1428,6; lakin verilən cavab 1439 psi-dir)",
+      "Səhv hesablamanın nəticəsidir.",
+    ],
+  },
+  {
+    question:
+      "Cameron 13 5/8', 10000 psi-lıq plaşkanın bağlama nisbəti 7:1-dir. Akkumulyator sistemindən verilə bilən təzyiq 3000 psi və preventorun açma nisbəti 2,3 : 1 olarsa, quyudakı hansı təzyiqdə bağlı preventorla aləti quyunun dibinə endirmək olar?",
+    options: ["6000 psi", "6900 psi", "7000 psi", "7500 psi"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhv hesablamanın nəticəsidir.",
+      "3000 × 2,3 = 6900 psi.",
+      "Səhv hesablamanın nəticəsidir.",
+      "Səhv hesablamanın nəticəsidir.",
+    ],
+  },
+  {
+    question:
+      "Cameron 13 5/8', 10000 psi-lıq plaşkanın bağlama nisbəti 7:1-dir. Bu preventor sisteminə lazım olan faydalı mayenin miqdarı 258 qalondursa, ona neçə ədəd 10 qalonluq akkumulyator balonu lazımdır? (Minimum təzyiq 1429 psi-dır)",
+    options: ["60 balon", "65 balon", "70 balon", "75 balon"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 2,
+    optionExplanations: [
+      "Səhv hesablamanın nəticəsidir.",
+      "Səhv hesablamanın nəticəsidir.",
+      "Bu misalda minimum təzyiq 1200 psi yox, 1429 psi-dır. Ona görə də hesablama fərqli olacaqdır: (1000 × 10) / 1429 - (1000 × 10) / 3000 = 10000/1429 - 10000/3000 = 7,0 - 3,3 = 3,7 qalon - bir balondan alınan faydalı maye. 258 / 3,7 = 69,7 ≈ 70 balon.",
+      "Səhv hesablamanın nəticəsidir.",
+    ],
+  },
+  {
+    question:
+      "Divertor sistemləri quyunu tam (hermetik) bağlamaq üçündür. Düzdür/Səhvdir",
+    options: ["Düzdür", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhvdir. Quyunu bağlamaq preventorun funksiyasıdır.",
+      "Quyunu bağlamaq preventorun funksiyasıdır. Divertor isə, quyunu preventorla bağlamaq mümkün olmadıqda, onun içərisindən yuxarı laylardan gələn axını buruqdan kənarlaşdırmaq üçündür.",
+    ],
+  },
+  {
+    question:
+      "Divertorun əsas məqsədi yuxarı laylardan gələn qazı kənarlaşdırmaqdır. Düzdür/Səhvdir",
+    options: ["Düzdür", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 0,
+    optionExplanations: [
+      "Divertorun əsas məqsədi yuxarı laylardan gələn qazı kənarlaşdırmaqdır.",
+      "Səhvdir. Divertorun əsas məqsədi yuxarı laylardan gələn qazı kənarlaşdırmaqdır. Sual 29-a bax.",
+    ],
+  },
+  {
+    question:
+      "Divertorların atqı xəttləri kiçik diametrli olmalıdır. Düzdür/Səhvdir",
+    options: ["Düzdür", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhvdir. Divertorun atqı xəttləri elə olmalıdır ki, onların içərisində hidrodinamik müqavimət mümkün qədər aşağı olsun. Bunu əldə etmək üçün onlara qarşı müəyyən tələblər qoyulur. Məsələn, onların diametri böyük (dəniz buruqları üçün bu 12 düymədən az olmamalıdır), içəri səthləri hamar olmalıdır; onların üzərində mümkün qədər az dirsək/döngə olmalıdır.",
+      "Düzdür. Divertorun atqı xəttləri böyük diametrli olmalıdır ki, hidrodinamik müqavimət aşağı olsun.",
+    ],
+  },
+  {
+    question:
+      "Divertor sistemində aşağı təzyiqə hesablanmış universal preventor və məhlul/qaz separatorundan keçən buraxıcı xətt (atqı xətti) olmalıdır. Düzdür/Səhvdir",
+    options: ["Düzdür", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhvdir. Bu cavabın birinci hissəsi düz, ikinci hissəsi səhvdir. Divertorun pakeri mahiyyət etibarilə aşağı təzyiqə hesablanmış (200-300 psi) universal preventordur. Amma divertorun atqı xətti MQS-dan keçmir. O, birbaşa atmosferə çıxır.",
+      "Düzdür. Divertorun pakeri aşağı təzyiqə hesablanmış universal preventordur, amma atqı xətti MQS-dan keçmir, birbaşa atmosferə çıxır.",
+    ],
+  },
+  {
+    question:
+      "Divertorun işə salınmasının düzgün ardıcıllığını göstərin. Külək sağdan soladır.",
+    options: [
+      "Sağ atqı xəttini aç, vibroələklərin siyirtməsini bağla, divertoru (pakeri) bağla.",
+      "Divertoru (pakeri) bağla, vibroələklərin siyirtməsini bağla, sağ atqı xəttini aç.",
+      "Divertoru (pakeri) bağla, sol atqı xəttini aç, vibroələklərin siyirtməsini bağla.",
+      "Sol atqı xəttini aç, vibroələklərin siyirtməsini bağla, divertoru (pakeri) bağla.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 3,
+    optionExplanations: [
+      "Sağ atqı xətti açılarsa külək xəttdən çıxan qazı qurğuya tərəf qaytarar və aşkar problemlər törədər. Ona görə də bu ardıcıllıq düzgün deyil.",
+      "Heç birində əməllərin ardıcıllığı düzgün deyil: divertorun (pakerin) bağlanması birinci yox, sonuncu addım olmalıdır.",
+      "Heç birində əməllərin ardıcıllığı düzgün deyil: divertorun (pakerin) bağlanması birinci yox, sonuncu addım olmalıdır.",
+      "Divertorun istifadə qaydası belədir ki, əvvəlcə atqı xəttləri açılır, sonra qalan xəttlər, daha sonra isə divertor (paker) bağlanır. Külək sağdan sola olduğu üçün sol atqı xətti açılmalıdır.",
+    ],
+  },
+  {
+    question:
+      "Universal preventorlar haqqında aşağıdakı ifadə doğru, yoxsa səhvdir: Universal preventorlar quyuda alət olmadığı halda onu bağlayır.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 0,
+    optionExplanations: [
+      "Doğrudur. Universal preventorlar quyuda alət olmadığı halda onu bağlayır.",
+      "Səhvdir. Universal preventorlar quyuda alət olmadığı halda onu bağlayır.",
+    ],
+  },
+  {
+    question:
+      "Universal preventorlar haqqında aşağıdakı ifadə doğru, yoxsa səhvdir: Universal preventorlar qazma alətinin hər bir elementi ətrafında bağlanır.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhvdir. Universal preventor məsələn, baltanın, stabilizatorların və spiral AşQB-nun ətrafında quyunu hermetik bağlaya bilməz.",
+      "Doğrudur. Universal preventor qazma alətinin hər bir elementi ətrafında bağlana bilməz, çünki bəzi elementlər (balta, stabilizatorlar, spiral AşQB) onun hermetik bağlanmasına imkan vermir.",
+    ],
+  },
+  {
+    question:
+      "Universal preventorlar haqqında aşağıdakı ifadə doğru, yoxsa səhvdir: Universal preventor bağlı halda içərisində aləti aşağı-yuxarı hərəkət etdirməyə (gəzdirməyə) imkan verir.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 0,
+    optionExplanations: [
+      "Doğrudur. Universal preventor bağlı halda içərisində aləti aşağı-yuxarı hərəkət etdirməyə (gəzdirməyə) imkan verir.",
+      "Səhvdir. Universal preventor bağlı halda içərisində aləti aşağı-yuxarı hərəkət etdirməyə imkan verir.",
+    ],
+  },
+  {
+    question:
+      "Universal preventorlar haqqında aşağıdakı ifadə doğru, yoxsa səhvdir: Universal preventorun bağlama/işçi təzyiqi situasiyadan asılı olaraq dəyişə bilir.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 0,
+    optionExplanations: [
+      "Doğrudur. Universal preventorun bağlama təzyiqi şəraitdən asılı olaraq dəyişə bilər. Məsələn, quyuya mühafizə kəməri buraxılan zaman bu təzyiq azaldılır, çünki preventor yüksək təzyiqlə bağlandıqda mühafizə borusu əzilə bilər.",
+      "Səhvdir. Universal preventorun bağlama/işçi təzyiqi situasiyadan asılı olaraq dəyişə bilir.",
+    ],
+  },
+  {
+    question:
+      "Universal preventorlar haqqında aşağıdakı ifadə doğru, yoxsa səhvdir: Bütün preventorların pakerlərində həmişə eyni tip rezindən/elastomerdən istifadə edilir.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhvdir. Preventorların rezin elementlərinin seçilməsi işlədilən məhlulun tipindən (su və ya sintetik əsaslı) və mühitin temperatur rejimindən asılıdır. Əgər quyuda işlədilən məhlul su əsaslıdırsa, onda həm yuxarı həm də aşağı temperatur rejimləri üçün təbii rezindən (izoprendən) istifadə olunması məsləhətdir. Əgər işlədilən məhlul sintetik (neft) əsaslıdırsa onda aşağı temperaturlar üçün neoprendən, yuxarı temperaturlar üçün isə nitrildən istifadə etmək məsləhət görülür. Beləliklə bütün hallarda eyni rezindən istifadə etmək məsləhət görülmür.",
+      "Doğrudur. Bütün preventorların pakerlərində həmişə eyni tip rezindən istifadə edilmir, bu, məhlulun tipindən və temperaturdan asılıdır.",
+    ],
+  },
+  {
+    question:
+      "Plaşkanın üzərindəki nəzarət dəliyinin əsas funksiyası nədir? (İki cavab)",
+    options: [
+      "Qapağın kipləşdiricisinin buraxdığını göstərmək.",
+      "Plaşkanın ştokunun əsas kipləşdiricisinin buraxdığını göstərmək.",
+      "Təzyiq sınağı zamanı artıq təzyiqi buraxmaq.",
+      "Açma kamerasının zədələnməsinin qarşısını almaq.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: [1, 3],
+    optionExplanations: [
+      "Bu düzgün cavab deyil. Qapağın kipləşdiricisinin buraxdığını göstərmək nəzarət dəliyinin funksiyası deyil.",
+      "Düzgün cavabdır. Aşağıdakı şəklə baxaq [image14.png]. Şəklin sağ tərəfi açma kamerası, sol tərəfi isə quyunun içərisidir. Aydındır ki, ştokun əsas kipləşdiricisi buraxarsa, nəzarət dəliyindən qazma məhlulu çıxacaqdır. Bu dəliyin köməyilə həm də açma kamerasının kipləşdiricisinin buraxdığını bilmək olar: əgər açma kamerasının kipgəcləri buraxarsa, onda dəlikdən hidravlik maye axacaqdır.",
+      "Bu düzgün cavab deyil. Nəzarət dəliyinin əlaqəli olduğu boşluq normal halda sınaq zamanı təzyiqə məruz qalmamalıdır.",
+      "Düzgün cavabdır. Əgər nəzarət dəliyi olmasaydı, onda əsas kipləşdirici buraxdığı hallarda təzyiq plaşkanın açma kamerasına keçə və onu zədələyə bilərdi. Beləliklə, nəzarət dəliyi açma kamerasının zədələnməsinin qarşısını alır.",
+    ],
+    image: "images/image14.png",
+  },
+  {
+    question:
+      "Əgər boğma zamanı yerüstü preventor blokunda plaşkanın əsas kipləşdiricisi buraxarsa, ikinci bir vasitə ilə kipləşmə yaratmaq olmaz. Düzdür/Səhvdir",
+    options: ["Düzdür", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhvdir. Qeyd edək ki, söhbət quru quyularından gedir. Əgər plaşkanın ştokunun əsas kipləşdiriciləri buraxarsa, onda ikinci (və ya köməkçi) kipləşdiricini aktivləşdirmək olar. Qeyd: Sualtı quyular üçün cavab 'səhv' olardı, çünki, sualtı quyularda belə bir element nəzərdə tutulmamışdır.",
+      "Doğrudur. Yerüstü quyularda plaşkanın əsas kipləşdiricisi buraxarsa, ikinci (köməkçi) kipləşdiricini aktivləşdirmək olar.",
+    ],
+  },
+  {
+    question:
+      "Həftəlik təzyiq sınağı zamanı plaşkanın nəzarət dəliyindən maye axdığı məlum olur. Aşağıdakılardan hansı yerinə yetirilməlidir?",
+    options: [
+      "Nəzarət dəliyi ancaq bağlama kamerasının buraxdığına dəlalət edir, ona görə də onun təmirini növbəti texniki xidmətə qədər saxlamaq.",
+      "İkinci (plastic/qəza) kipləşdiricisini aktivləşdirmək (yaratmaq). Əgər sızma dayanarsa, təmiri növbəti texniki xidmətə qədər saxlamaq.",
+      "Əsas kipləşdirici buraxdığından onu dərhal təmir etmək.",
+      "Plaşkanın kipləşdiricisi yeyildiyindən onu dəyişmək.",
+      "Bu hallarda sızma normaldır, çünki metal/metal kontakt sahələri kipləşmə yaratmaq üçün müəyyən qədər yağlanma tələb edir.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 2,
+    optionExplanations: [
+      "Nəzarət dəliyi, onun içərisindən gələn mayenin tipindən asılı olaraq, açma kamerasının və ya plaşkanın ştokunun kipləşdiricilərinin buraxdığını göstərə bilər. Əgər gələn maye hidravlik mayedirsə, onda plaşkanın açma kamerası, qazma məhluludursa - ştokun kipləşdiricisi buraxır. Onun bağlama kamerası ilə birbaşa əlaqəsi yoxdur. İkinci tərəfdən, hətta bu bağlama kamerası olsaydı belə, onun təmirini növbəti xidmətə qədər saxlamaq olmazdı - təzyiq sınağının məqsədi nasaz avadanlığın aşkar edilməsi və onların təmir edilməsidir.",
+      "Burada bir neçə qeyri-məntiqi mülahizə vardır. Cavab a-da deyildiyi kimi, əsas kipləşdirici bu şəraitdə dərhal təmir olunmalıdır. Əgər bu edilməzsə, onda əməliyyatlar ancaq statik vəziyyət üçün nəzərdə tutulmuş köməkçi plastik kipləşdiricinin ümidinə qalır. O, aktivləşdirildikdən sonra plaşka açılarsa və ya bağlanarsa, kipləşdirici hermetikliyini itirəcəkdir.",
+      "Vurğulayaq ki, kipləşdiricinin buraxması təzyiq testi zamanı məlum olmuşdur. Ona görə də o, dərhal təmir edilməlidir.",
+      "Nəzarət dəliyindən sızmanın plaşkanın kipləşdiricilərinin (ön və ya yuxarı) buraxması ilə əlaqəsi yoxdur. Plaşkanın öz kipləşdiriciləri (ön və ya yuxarı) buraxdıqda məhlul ştokun kipləşdiricilərindən nəzarət dəliyinə yox, onun özündən keçərək yuxarıya gedir. Bu isə, nizamlandığı halda, trip-tankın səviyyəsinin artmasında özünü büruzə verə bilər.",
+      "Sızma heç bir halda normal hesab edilə bilməz.",
+    ],
+  },
+  {
+    question:
+      "Plaşkalar haqqında aşağıdakı ifadə doğru, yoxsa səhvdir: Bütün plaşkaların kilid mexanizmi (fiksatoru) vardır.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 0,
+    optionExplanations: [
+      "Doğrudur. Konstruksiyasına görə bütün plaşkaların kilidləri olmalıdır.",
+      "Səhvdir. Bütün plaşkaların kilid mexanizmi vardır.",
+    ],
+  },
+  {
+    question:
+      "Plaşkalar haqqında aşağıdakı ifadə doğru, yoxsa səhvdir: Kilidlər plaşkalara düşən təzyiqi artırır.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhvdir. Kilidlərin funksiyası plaşkalar bağlandıqdan sonra onları bağlı vəziyyətdə kilidləməkdir. Plaşkaya düşən təzyiq dedikdə onun altındakı, yəni quyudakı təzyiq nəzərdə tutulur. Onun isə kilidlərlə heç bir əlaqəsi olmur.",
+      "Doğrudur. Kilidlər plaşkalara düşən təzyiqi artırmır.",
+    ],
+  },
+  {
+    question:
+      "Plaşkalar haqqında aşağıdakı ifadə doğru, yoxsa səhvdir: Əgər hidravlika sıradan çıxarsa kilidlər onları bağlı vəziyyətdə saxlayır.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 0,
+    optionExplanations: [
+      "Doğrudur. Cavab b-yə bax. Kilidlər plaşkalar bağlandıqdan sonra onları bağlı vəziyyətdə saxlayır. Hidravlika sıradan çıxsa belə, kilidlər sayəsində plaşkalar bağlı qalır.",
+      "Səhvdir. Kilidlər hidravlika sıradan çıxdıqda plaşkaları bağlı vəziyyətdə saxlayır.",
+    ],
+  },
+  {
+    question:
+      "Plaşkalar haqqında aşağıdakı ifadə doğru, yoxsa səhvdir: Bütün boru plaşkalarından aləti asmaq olur.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 0,
+    optionExplanations: [
+      "Doğrudur. Vurğulayaq ki, 'boru plaşkaları' termini kəsici və kor/kəsici plaşkaları əhatə etmir.",
+      "Səhvdir. Bütün boru plaşkalarından aləti asmaq olur.",
+    ],
+  },
+  {
+    question:
+      "Plaşkalar haqqında aşağıdakı ifadə doğru, yoxsa səhvdir: Plaşkalar konstruksiyasına görə təzyiqi həm aşağıdan, həm də yuxarıdan saxlamaq üçün nəzərdə tutulub.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhvdir. Plaşkalar konstruksiyasına görə təzyiqi ancaq aşağıdan saxlamalıdır.",
+      "Doğrudur. Plaşkalar konstruksiyasına görə təzyiqi ancaq aşağıdan saxlamaq üçün nəzərdə tutulub.",
+    ],
+  },
+  {
+    question: "Plaşkanın bağlama nisbətinin düzgün tərifini seçin.",
+    options: [
+      "Plaşkanın rezininin sahəsinin onun metal hissəsinin sahəsinə olan nisbəti.",
+      "Quyudakı hər hansı bir təzyiqin preventoru bu təzyiq üzərində bağlamaq üçün plaşkaya tələb olunan işçi (sistemdəki) təzyiqə nisbəti.",
+      "Quyudakı hər hansı bir təzyiq üzərində plaşkanı açmaq üçün tələb olunan işçi təzyiq.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Əlaqəsiz təsvirdir.",
+      "Bu, həmin terminin düzgün tərifidir. Bağlama nisbəti quyudakı təzyiqlə plaşkanı bağlamaq üçün tələb olunan işçi təzyiq arasındakı nisbətdir.",
+      "Bu, plaşkanın açma nisbətinin tərifidir.",
+    ],
+  },
+  {
+    question:
+      "Verilir: Preventor blokunun nominal təzyiqi 15000 psi, Plaşkanın bağlama nisbəti 7:1, Plaşkanın açma nisbəti 3:1, Akkumulyatorun təzyiqi 3000 psi. Maksimal quyuağzı təzyiqdə plaşkaları bağlamaq üçün tələb olunan minimal təzyiq nə qədərdir?",
+    options: ["1500 psi", "2000 psi", "2143 psi", "3000 psi"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 2,
+    optionExplanations: [
+      "Səhv hesablamanın nəticəsidir.",
+      "Səhv hesablamanın nəticəsidir.",
+      "Maksimal quyuağzı təzyiqdə plaşkaları bağlamaq üçün tələb olunan minimal təzyiq = 15000 / 7 = 2143 psi.",
+      "Səhv hesablamanın nəticəsidir.",
+    ],
+  },
+  {
+    question:
+      "Verilir: Preventor blokunun nominal təzyiqi 15000 psi, Plaşkanın bağlama nisbəti 7:1, Plaşkanın açma nisbəti 3:1, Akkumulyatorun təzyiqi 3000 psi. Bağlı quyudakı maksimal təzyiqdə plaşkaları açmaq olar?",
+    options: ["3000 psi", "6000 psi", "9000 psi", "15000 psi"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 2,
+    optionExplanations: [
+      "Bu, akkumulyatorun təzyiqidir, maksimal açma təzyiqi deyil.",
+      "Səhv hesablamanın nəticəsidir.",
+      "Bağlı quyudakı maksimal təzyiqdə plaşkaları açmaq üçün tələb olunan təzyiq = 3000 × 3 = 9000 psi.",
+      "Bu, preventor blokunun nominal təzyiqidir.",
+    ],
+  },
+  {
+    question:
+      "API RP 53 normativlərinə görə aşağıdakı komponentlərin bağlanması maksimum nə qədər vaxt götürməlidir? Yerüstü preventor:",
+    options: [
+      "13 5/8' 15K Plaşka - 30 saniyə, 21 1/4' 5K Universal preventor - 45 saniyə, 16 3/8' 5K Universal preventor - 30 saniyə, 11' 5K Plaşka - 30 saniyə",
+      "13 5/8' 15K Plaşka - 45 saniyə, 21 1/4' 5K Universal preventor - 30 saniyə, 16 3/8' 5K Universal preventor - 45 saniyə, 11' 5K Plaşka - 30 saniyə",
+      "13 5/8' 15K Plaşka - 30 saniyə, 21 1/4' 5K Universal preventor - 30 saniyə, 16 3/8' 5K Universal preventor - 45 saniyə, 11' 5K Plaşka - 45 saniyə",
+      "13 5/8' 15K Plaşka - 45 saniyə, 21 1/4' 5K Universal preventor - 45 saniyə, 16 3/8' 5K Universal preventor - 30 saniyə, 11' 5K Plaşka - 30 saniyə",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 0,
+    optionExplanations: [
+      "Yerüstü preventor: 13 5/8' 15K Plaşka - 30 saniyə; 21 1/4' 5K Universal preventor - 45 saniyə; 16 3/8' 5K Universal preventor - 30 saniyə; 11' 5K Plaşka - 30 saniyə. Bu API RP 53 normativlərinə uyğundur.",
+      "Səhvdir. 21 1/4' 5K Universal preventor 45 saniyə, 16 3/8' 5K Universal preventor isə 30 saniyə olmalıdır.",
+      "Səhvdir. 21 1/4' 5K Universal preventor 45 saniyə, 16 3/8' 5K Universal preventor isə 30 saniyə olmalıdır.",
+      "Səhvdir. 13 5/8' 15K Plaşka 30 saniyə, 21 1/4' 5K Universal preventor 45 saniyə olmalıdır.",
+    ],
+  },
+  {
+    question:
+      "Aşağıdakı 4 kipləşdiricinin hər birinin hansı flansla (API 6B və ya API 6BX) işlənə biləcəyini göstərin: Tip R Oktagonal, Tip R Oval, Tip RX, Tip BX. Bu kipgəclərdən hansı ikisi xəttdəki təzyiq hesabına kipləşmə yaradır?",
+    options: [
+      "R Oktagonal - 6B, R Oval - 6B, RX - 6B, BX - 6BX; Təzyiq hesabına kipləşən: RX və BX",
+      "R Oktagonal - 6BX, R Oval - 6BX, RX - 6B, BX - 6B; Təzyiq hesabına kipləşən: R Oktagonal və R Oval",
+      "R Oktagonal - 6B, R Oval - 6BX, RX - 6BX, BX - 6B; Təzyiq hesabına kipləşən: RX və BX",
+      "R Oktagonal - 6BX, R Oval - 6B, RX - 6B, BX - 6BX; Təzyiq hesabına kipləşən: R Oktagonal və R Oval",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 0,
+    optionExplanations: [
+      "a) Tip R Oktagonal - 6B; Tip R Oval - 6B; Tip RX - 6B; Tip BX - 6BX. b) Xəttdəki təzyiq hesabına kipləşmə yaradan kipgəclər: RX və BX.",
+      "Səhvdir. R Oktagonal və R Oval 6B, RX 6B, BX isə 6BX flansı ilə işlənir.",
+      "Səhvdir. R Oktagonal və R Oval 6B, RX 6B, BX isə 6BX flansı ilə işlənir.",
+      "Səhvdir. R Oktagonal və R Oval 6B, RX 6B, BX isə 6BX flansı ilə işlənir.",
+    ],
+  },
+  {
+    question:
+      "API kipləşdiriciləri və flansları barədə aşağıdakı ifadə doğru, yoxsa səhvdir: Təzyiqlə kipləşən kipgəclərdən təkrar istifadə oluna bilər.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhvdir. Təzyiqlə kipləşən kipləşdiricilər işlədilən zaman kipləşmə boltların sıxılma momenti hesabına yox, xəttdəki təzyiq hesabına yaranır. Xəttdə təzyiq yaranan kimi, kipləşdirici müəyyən dərəcədə deformasiyaya uğrayaraq oturduğu yuvaya sıxılır və kipləşmə yaradır. Ona görə də, onları ikinci dəfə başqa bir yuvada yerləşdirəndə yeni formanı tam almaya bilər.",
+      "Doğrudur. Təzyiqlə kipləşən kipgəclərdən təkrar istifadə oluna bilməz.",
+    ],
+  },
+  {
+    question:
+      "API kipləşdiriciləri və flansları barədə aşağıdakı ifadə doğru, yoxsa səhvdir: Flansın nominal ölçüsü onun üçün tələb olunan kipləşdiricinin diametridir.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhvdir. Flansın nominal diametri onun daxili diametridir.",
+      "Doğrudur. Flansın nominal ölçüsü onun daxili diametridir, kipləşdiricinin diametri deyil.",
+    ],
+  },
+  {
+    question:
+      "Preventor blokunun nominal təzyiqi barədə aşağıdakı ifadə doğru, yoxsa səhvdir: Preventor blokunun nominal təzyiqi onun konstruksiyasına görə içəridən saxlaya biləcəyi maksimal təzyiqdir.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 0,
+    optionExplanations: [
+      "Bu, preventorun nominal təzyiqinin tərifidir.",
+      "Səhvdir. Preventor blokunun nominal təzyiqi onun içəridən saxlaya biləcəyi maksimal təzyiqdir.",
+    ],
+  },
+  {
+    question:
+      "Preventor blokunun nominal təzyiqi barədə aşağıdakı ifadə doğru, yoxsa səhvdir: Qazılası quyular üçün preventorları seçərkən, onların nominal təzyiqinin müəyyən olunması üçün istifadə olunan meyar (şərt) quyu ağzında gözlənilən maksimal təzyiqdir.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 0,
+    optionExplanations: [
+      "Cavabı izah etmək üçün aşağıdakı nümunəyə baxaq: Tutaq ki, müəyyən yerdə quyu qazılmalıdır. Bu quyu üçün preventorun seçilməsi zamanı hökmən həmin nöqtədə gözlənilən maksimal quyuağzı təzyiq qiymətləndirilir. Tutaq ki, bu gözlənilən təzyiq 7000 psi – dır. Preventorların 2000 psi, 3000 psi, 5000 psi, 10000 psi, 15000 psi və s. təzyiqlərə hesablandığından bizim üçün ən əlverişli variant 10000 psi-lıq preventor olacaqdır. Beləliklə, biz bu preventoru seçərkən quyu ağzında gözlənilən maksimal təzyiqi əsas götürdük.",
+      "Səhvdir. Qazılası quyular üçün preventorları seçərkən quyu ağzında gözlənilən maksimal təzyiq əsas götürülür.",
+    ],
+  },
+  {
+    question:
+      "API normativlərinə görə preventorların təzyiq testi (sınağı) nə zaman keçirilməlidir? (Üç cavab)",
+    options: [
+      "Hər hansı texniki xidmətdən sonra.",
+      "Yüksək təzyiq zonasına girməzdən əvvəl.",
+      "Hər gün.",
+      "Hər dəfə baltanı dəyişdikdən, və ya quyudibi yığmaya (AşQB, AQB) dəyişiklik edildikdən sonra.",
+      "Hər dəfə mühafizə kəməri buraxıldıqdan sonra.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: [0, 1, 4],
+    optionExplanations: [
+      "Bunların hər üçü API-nın məsləhətidir. Hər hansı texniki xidmətdən sonra test keçirilməlidir.",
+      "Bunların hər üçü API-nın məsləhətidir. Yüksək təzyiq zonasına girməzdən əvvəl test keçirilməlidir.",
+      "Hər gün test keçirmək API tərəfindən tələb olunmur.",
+      "Hər dəfə baltanı dəyişdikdən, və ya quyudibi yığmaya dəyişiklik edildikdən sonra test keçirmək API tərəfindən tələb olunmur.",
+      "Bunların hər üçü API-nın məsləhətidir. Hər dəfə mühafizə kəməri buraxıldıqdan sonra test keçirilməlidir.",
+    ],
+  },
+  {
+    question:
+      "Test tıxacı ilə təzyiq testi keçirərkən ondan aşağıda olan yan çıxış siyirtmələri açıq qalmalıdır. Bunun səbəbləri hansılardır? (İki cavab)",
+    options: [
+      "Test zamanı tal-bloka düşən yük həddindən artıq çoxalır.",
+      "MB-nun və ya açıq lülənin zədələnməsinin qarşısını almaq üçün.",
+      "Əgər onlar bağlı qalarsa tıxacı azad etmək üçün tərs dövran lazım gələcəkdir.",
+      "Tıxacın buraxıb-buraxmadığını yoxlamaq üçün.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: [1, 3],
+    optionExplanations: [
+      "Test tıxacı mühafizə kəməri başlığının içərisinə oturulduqda tal-bloka düşən yük azalır. Buna görə də bu səbəb doğru deyil.",
+      "Təzyiq sınağı zamanı test tıxacından istifadə edilərkən o, quyuağzı avadanlığın içərisinə oturulmalı və həmin yerdə quyunu hermetik şəkildə iki hissəyə ayırmalıdır. Əgər bu zaman hermetiklik yaranmırsa (tıxac təzyiqi buraxırsa) onda yuxarıdan verilən təzyiq ondan aşağıya - mühafizə kəmərinin başlığına və açıq lüləyə keçəcəkdir. Bu isə, MB-nu və ya layı zədələyə bilər. Ona görə də, bu hallarda tıxacın yerləşdiyi nöqtədən aşağıdakı fəzadan atmosferə çıxış yaradılır. Verilmiş sualda bu çıxışın rolunu mühafizə kəməri başlığının yan siyirtmələri oynayır.",
+      "Test tıxacı ümumiyyətlə nə düz, nə də tərs dövrana imkan verir. Buna görə də bu səbəb doğru deyil.",
+      "Tıxacın buraxıb-buraxmadığını yoxlamaq üçün yan siyirtmələr açıq qalır. Əgər tıxac buraxarsa, yan siyirtmələrdən axın müşahidə olunar.",
+    ],
+  },
+  {
+    question:
+      "Hansı hallarda təzyiq testi zamanı tıxac tipli (TEST PLUG) sınaq alətinə nisbətən paker tipli ('CUP-TYPE') sınaq alətinə üstünlük verilir.",
+    options: [
+      "Heç bir fərqi yoxdur, onlar bir-birini tamamilə əvəz edir.",
+      "Mühafizə kəmərinin başlığını, onun çıxışlarını və MB-ları ilə quyuağzı avadanlıq arasında hermetikliyi yoxlamaq istədikdə.",
+      "Quyuağzı avadanlığa və ya mühafizə kəmərinə artıq təzyiq vermək istəmədikdə.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Düzgün cavabdan aydındır.",
+      "Yuxarıda deyildi ki, test tıxacı mühafizə kəməri başlığının aşağısı ilə preventorun arasını bağlayır, və ona görə də ancaq preventorları və onlardan yuxarıda yerləşən avadanlıqları yoxlamağa imkan verir. Paker tipli tester isə kəmər başlığından bir qədər aşağıda yerləşdirilir. Ona görə də bu alət kəmər başlığının özünü, onun çıxışlarını, başlıqla preventor arasındakı kipləşdiriciləri təzyiq sınağı vasitəsilə yoxlamağa imkan verir.",
+      "Yuxarıdakılardan aydındır.",
+    ],
+  },
+  {
+    question:
+      "Preventor blokunun açma və bağlama şlanqlarını yerinə bağladıqdan sonra aşağıdakılardan ən birinci hansı yerinə yetirilməlidir?",
+    options: [
+      "Yavaş yuma təzyiqini götürmək.",
+      "Akkumulyator balonlarını boşaltmaq və onların ilkin yükləmə təzyiqlərini yoxlamaq.",
+      "Preventor blokunun hər bir funksiyasının işləyib-işləmədiyini yoxlamaq.",
+      "Şlanqların dolması üçün bütün idarəetmə klapanlarını neytral (blok) vəziyyətinə qoymaq.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 2,
+    optionExplanations: [
+      "Aidiyyəti olmayan cavabdır.",
+      "Aidiyyəti olmayan cavabdır.",
+      "Şlanqlar indicə bağlandığı üçün onların buraxıb-buraxmamalarını və funksiyaların normal işləmələrini yoxlamaq təbiidir.",
+      "Aidiyyəti olmayan cavabdır.",
+    ],
+  },
+  {
+    question:
+      "API RP 53 normativlərinə görə alətə bağlanan təhlükəsizlik klapanları təzyiq testlərini keçməlidir: (İki cavab).",
+    options: [
+      "Preventor blokundan daha gec-gec.",
+      "Hər dəfə preventorlar təzyiq testi keçəndə.",
+      "Preventorlar sınanan təzyiqlə (maksimum 10000 psi).",
+      "Top drayvın/Kvadratın yoxlandığı təzyiqə.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: [1, 2],
+    optionExplanations: [
+      "Düzgün deyil.",
+      "Preventorlar HF-nı, təhlükəsizlik klapanları isə QB-nun içərisini bağlamaq üçündür. Bəzi hallarda təzahür zamanı alətin içərisində və çölündə təzyiqlər eyni ola bilər. Ona görə də onlar eyni rejimlə və eyni təzyiqlə yoxlanılmalıdır. Hər dəfə preventorlar təzyiq testi keçəndə təhlükəsizlik klapanları da testdən keçməlidir.",
+      "Preventorlar HF-nı, təhlükəsizlik klapanları isə QB-nun içərisini bağlamaq üçündür. Bəzi hallarda təzahür zamanı alətin içərisində və çölündə təzyiqlər eyni ola bilər. Ona görə də onlar eyni rejimlə və eyni təzyiqlə yoxlanılmalıdır. Preventorlar sınanan təzyiqlə (maksimum 10000 psi) təhlükəsizlik klapanları da testdən keçməlidir.",
+      "Top-drayv daha aşağı təzyiqə hesablana bilər.",
+    ],
+  },
+  {
+    question:
+      "Alətin içərisindən axın gəldiyi halda, kürəli klapanın ona birləşdirilməsi, birtərəfli klapanın birləşdirilməsindən asandır. Düzdür/Səhvdir",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 0,
+    optionExplanations: [
+      "Doğrudur. Birtərəfli klapanı aşağıdan yuxarıya axını buraxmadığından, axın olarsa onun alətə bağlanması çətinləşir. Təhlükəsizlik klapanı isə alətə açıq şəkildə bağlanır. Onun içərisini, bədənini alətə bağladıqdan sonra bağlayırlar.",
+      "Səhvdir. Alətin içərisindən axın gəldiyi halda, kürəli klapanın birləşdirilməsi birtərəfli klapana nisbətən daha asandır.",
+    ],
+  },
+  {
+    question:
+      "Birtərəfli klapanları bağlamaq üçün açar tələb olunur. Düzdür/Səhvdir",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhvdir. Birtərəfli klapanlar normal halda bağlı olurlar. Onları açmaq üçün isə açar yox, yuxarıdan aşağıya təzyiq verilir.",
+      "Doğrudur. Birtərəfli klapanları bağlamaq üçün açar tələb olunmur, onlar normal halda bağlıdır.",
+    ],
+  },
+  {
+    question:
+      "QBİT-i bilmək üçün kürəli klapanları nasosla məhlul vuraraq açmaq lazımdır. Düzdür/Səhvdir",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhvdir. Tam açılan klapanlar (təhlükəsizlik klapanları və ya kürəcikli klapanlar) açarın köməyi ilə açılır. Bağlı olduğu halda nasosları işlətməklə təzyiq yaradılması onları açmır.",
+      "Doğrudur. Kürəli klapanları nasosla məhlul vuraraq açmaq olmaz, onlar açar vasitəsilə açılır.",
+    ],
+  },
+  {
+    question:
+      "Kürəli klapan quyuya bağlı halda buraxılmamalıdır. Düzdür/Səhvdir",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 0,
+    optionExplanations: [
+      "Doğrudur. Əgər onlar quyuya bağlı halda buraxılarlarsa onda məhlul dövranı mümkün olmaz.",
+      "Səhvdir. Kürəli klapan quyuya bağlı halda buraxılmamalıdır.",
+    ],
+  },
+  {
+    question:
+      "Alətə bağlanan birtərəfli klapanlar (qapaqlı və ya yaylı) haqqında aşağıdakı ifadə doğru, yoxsa səhvdir: Birtərəfli klapanlar tərs dövrana imkan verir.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhvdir. Birtərəfli klapanlar ancaq yuxarıdan aşağıya axına imkan verir, tərs dövrana yox.",
+      "Doğrudur. Birtərəfli klapanlar tərs dövrana imkan vermir.",
+    ],
+  },
+  {
+    question:
+      "Alətə bağlanan birtərəfli klapanlar (qapaqlı və ya yaylı) haqqında aşağıdakı ifadə doğru, yoxsa səhvdir: Birtərəfli klapanlar endirmə zamanı laya təzyiqi artırır.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 0,
+    optionExplanations: [
+      "Doğrudur. Alətin endirilməsi zamanı birtərəfli klapan aşağıdan yuxarıya yolu bağladığı üçün laya olan təzyiqi artırır. Bu aşkardır. Bundan başqa qaldırma zamanı axının yolu açılsa da o, QB-nın daxili en kəsiyinin sahəsini azaltmaqla, az da olsa axına müqaviməti, və beləliklə də svab ehtimalını artırır.",
+      "Səhvdir. Birtərəfli klapanlar endirmə zamanı laya təzyiqi artırır.",
+    ],
+  },
+  {
+    question:
+      "Alətə bağlanan birtərəfli klapanlar (qapaqlı və ya yaylı) haqqında aşağıdakı ifadə doğru, yoxsa səhvdir: Birtərəfli klapanlar alətin içərisindən əks axının qarşısını alır.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 0,
+    optionExplanations: [
+      "Doğrudur - aşkardır.",
+      "Səhvdir. Birtərəfli klapanlar alətin içərisindən əks axının qarşısını alır.",
+    ],
+  },
+  {
+    question:
+      "Alətə bağlanan birtərəfli klapanlar (qapaqlı və ya yaylı) haqqında aşağıdakı ifadə doğru, yoxsa səhvdir: Birtərəfli klapanlar baltanın gözlərinin tutulmasının qarşısını alır.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 0,
+    optionExplanations: [
+      "Doğrudur. Birtərəfli klapanlar QB-nın içərisinə doğru əks axının qarşısını alır və oraya şlam, sement və ya başqa qırıntıların keçməsinə yol verməməklə baltanı tutulmaqdan qoruyur.",
+      "Səhvdir. Birtərəfli klapanlar baltanın gözlərinin tutulmasının qarşısını alır.",
+    ],
+  },
+  {
+    question:
+      "Alətə bağlanan birtərəfli klapanlar (qapaqlı və ya yaylı) haqqında aşağıdakı ifadə doğru, yoxsa səhvdir: Yuxarı laylardan qaz gözlənilirsə alətdə birtərəfli klapan olmalıdır.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 0,
+    optionExplanations: [
+      "Doğrudur. Yuxarı laylarda qaz olması ehtimalı vardırsa alətə əks klapanın qoyulması məsləhət görülür. Bu onun üçün edilir ki, quyu işləyərsə onun içərisindən qaz axını olmasın.",
+      "Səhvdir. Yuxarı laylardan qaz gözlənilirsə alətdə birtərəfli klapan olmalıdır.",
+    ],
+  },
+  {
+    question:
+      "Alətə bağlanan birtərəfli klapanlar (qapaqlı və ya yaylı) haqqında aşağıdakı ifadə doğru, yoxsa səhvdir: Birtərəfli klapanlar QBİT-ni əlavə tədbir görmədən manometrlərdən oxumağa imkan verir.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhvdir. Qazma alətində birtərəfli klapan varsa quyuda mənfi təzyiqlər balansı yaranan kimi o bağlanır. Bu zaman QBİT manometri ya sıfır ya da bir qalıq təzyiqi göstərir. Hər halda manometr həqiqi QBİT-i göstərmir. Bu halda QBİT-ni təyin etmək üçün alətin içərisilə quyuya çox aşağı sürətlə məhlul vururlar. QB-nin təzyiqi qalxmağa başlayır, amma HFİT əvvəlcə dəyişmir. Məhlulu vurmaqda davam edir və HFİT-ə nəzarət edirlər. Onun artmağa başladığı an QB-nin manometrinin göstərdiyi təzyiq QBİT-dir.",
+      "Doğrudur. Birtərəfli klapanlar QBİT-ni əlavə tədbir görmədən manometrlərdən oxumağa imkan vermir.",
+    ],
+  },
+  {
+    question:
+      "Endirmə zamanı alətdə birtərəfli klapan varsa, alətin içərisi müntəzəm surətdə yuxarıdan doldurulmalıdır. Əgər bu iş yerinə yetirilməzsə, nəticəsi nə olar? (İki cavab)",
+    options: [
+      "Alətin əzilməsi.",
+      "Hava qabarcığı nəticəsində quyudibi təzyiqin azalması.",
+      "Rayzerin əzilməsi.",
+      "Məhlul itkisi.",
+      "Alətin quyuda tutulması.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: [0, 1],
+    optionExplanations: [
+      "Aydındır ki, əgər QB uzun müddət doldurulmazsa, HF-dakı məhlulun hidrostatikası onu əzə bilər.",
+      "Belə situasiyada QB uzun fasilədən sonra doldurulduqda onun içərisində hava qabarcığı qala bilər. Endirməni qurtarıb məhlul dövranına başlayarkən həmin hava qabarcığı HF-ya düşdükdə QT-ni azaldar.",
+      "Söhbət quru quyularından gedir.",
+      "Söhbət quru quyularından gedir.",
+      "Söhbət quru quyularından gedir.",
+    ],
+  },
+  {
+    question:
+      "Drosselin/Ştuserin ümumiyyətlə preventor sistemindəki rolu nədən ibarətdir?",
+    options: [
+      "Fluidi məhlul çəninə yönəltməkdən.",
+      "Məhlula düşmüş qarışıqları yandırma çalasına və ya məşələ yönəltməkdən.",
+      "Quyunu yumşaq bağlamaqdan.",
+      "Fluidləri quyudan yuyan zaman (boğma zamanı) izafi (əlavə) təzyiq saxlamaqdan.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 3,
+    optionExplanations: [
+      "Ştuserdən çıxan məhlul qazla qarışıq olduqda həmin qarışıq məhlul çəninə yox, MQS-ə yönəldilir.",
+      "Cavab a-dan aydındır.",
+      "Ştuser hər bir bağlama metodu zamanı bağlanmalıdır, təkcə yumşaq bağlama zamanı yox.",
+      "Ştuser boğma zamanı dövran sistemində təzyiq altında olan ən sonuncu avadanlıqdır. Onun açılıb-bağlanması bütün sistemdə əlavə təzyiqin tənzimlənməsini təmin edir.",
+    ],
+  },
+  {
+    question:
+      "Drossel manifoldunda ən azı iki drosselin yerləşdirilməsinin əsas səbəbi nədir?",
+    options: [
+      "Əlavə (izafi) təzyiqi azaltmaq.",
+      "Məhlulla qazın ayrılmasını təmin etmək.",
+      "MQS-nun yükünü azaltmaq.",
+      "Əgər onlardan biri sıradan çıxarsa, digərindən istifadə etmək.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 3,
+    optionExplanations: [
+      "Yerüstü quyularda ikinci ştuserin bu məqsədlə istifadəsi elə bir fayda vermir.",
+      "Məhlulla qazın ayrılması əsasən MQS-də gedir. Az miqdarda qalan qaz məhluldan deqazatorda kənarlaşdırılır.",
+      "MQS-in yükünü azaltmaq üçün əlavə 'baypas' xətdən istifadə edilir. Ştuserlərin buna ümumiyyətlə aidiyyəti yoxdur.",
+      "Ştuser quyuya nəzarətdə ən mühüm avadanlıqlardan biridir və ona görə də sistemdə onun sıradan çıxması halları üçün hökmən ehtiyat ştuser olmalıdır.",
+    ],
+  },
+  {
+    question:
+      "API normativlərinə görə drosseldən sonrakı xəttlərin və ya 'baypas' xəttinin minimal diametri nə qədər olmalıdır?",
+    options: [
+      "2 düymə.",
+      "3 düymə.",
+      "14 düymə.",
+      "Drossel xəttinin diametri qədər.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 3,
+    optionExplanations: [
+      "Səhv cavabdır.",
+      "Səhv cavabdır.",
+      "Səhv cavabdır.",
+      "Bu API normatividir. Drosseldən sonrakı xətlərin və ya 'baypas' xəttinin minimal diametri drossel xəttinin diametri qədər olmalıdır.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyuların yuxarı hissəsi qazılan zaman əsas təhlükə nədir?",
+    options: [
+      "Yuxarı/Dayaz laylardan gələn qaz",
+      "QB-nun quyuda tutulması",
+      "Məhlulla problemlər",
+      "Təchizat problemləri",
+    ],
+    category:
+      "Sualtı quyular. Nəzəriyyə. Yuxarı hissənin qazılması (preventorsuz)",
+    correctIndex: 0,
+    optionExplanations: [
+      "Statistik məlumatlara görə yuxarı laylardan gələn qaz dəniz qurğuları üçün ən böyük təhlükə yaradan amildir. Əgər belə qaz quyuya daxil olarsa quyunu bağlamaq mümkün olmadığından onu divertorun köməyilə qurğudan kənarlaşdırırlar. Üzən qurğularda bu əməliyyatlar əksər hallarda müvəffəqiyyətsizliklə qurtarır. Bəzən qaz özünə quyunun çölü ilə səthə yol tapır. Bu hadisəyə qrifon deyilir. Qrifon quyunun içərisindən gələn axına nisbətən daha təhlükəlidir, çünki o tam nəzarətsiz baş verir. Əgər qazma qurğusu özüqalxandırsa, qaz onun ayaqlarının yanındakı suxurları dağıdaraq boşalda və həmin qurğunun aşmasına gətirib çıxara bilir. Əgər qurğu üzən qurğudursa suya düşən qaz onun xüsusi çəkisini azalda bilər və nəticədə Arximed qüvvəsi azaldığına görə üzən qurğu bata bilər. Yuxarıdakılardan əlavə, qurğunun tipindən asılı olmayaraq onlara üzən vasitələrlə (gəmi, qayıq və s.) yaxınlaşmaq təhlükəli olur. Belə halların sonu əksər hallarda yanğın və qurğunun itirilməsi ilə qurtarır.",
+      "Bunların heç biri yuxarı laylardan gələn qaz qədər təhlükəli deyil.",
+      "Bunların heç biri yuxarı laylardan gələn qaz qədər təhlükəli deyil.",
+      "Bunların heç biri yuxarı laylardan gələn qaz qədər təhlükəli deyil.",
+    ],
+  },
+  {
+    question:
+      "Əgər sualtı quyu qazılan yerdə yuxarı laylarda qazın təzahür ehtimalı varsa, aşağıdakılardan hansı nəzərdə tutulmalıdır? (Üç cavab)",
+    options: [
+      "Böyük diametrli quyunun qazılması",
+      "Kiçik diametrli quyunun qazılması (pilot quyusu)",
+      "Qaldırmanın nasosları işlədə-işlədə yerinə yetirilməsi",
+      "Məhlulun özlülüyünün yüksək olması",
+      "Alətə birtərəfli klapanın yerləşdirilməsi",
+    ],
+    category:
+      "Sualtı quyular. Nəzəriyyə. Yuxarı hissənin qazılması (preventorsuz)",
+    correctIndex: [1, 2, 4],
+    optionExplanations: [
+      "Böyük diametrli quyunun qazılması heç də yaxşı praktika deyil. Qazılmış suxurların həcmi böyük olduğundan HF-ə böyük miqdarda düşən şlam orada yolverilməz müsbət təzyiqlər balansına gətirib çıxara bilər. Digər tərəfdən əgər layda qaz vardırsa, HF-ə düşən qazın miqdarı həddindən artıq çox ola bilər ki, bu da orada hidrostatikanın azalmasına və quyunun işləməsinə başqa amillərlə birlikdə kömək edə bilər.",
+      "Pilot quyusu, yuxarı layların öyrənilməsi məqsədilə preventorun qoyulacağı dərinliyə qədər qazılan kiçik diametrli quyudur. Operatorun, və ya qazma şirkətinin siyasətindən asılı olaraq onu ya əsas quyunun yerində, ya da oraya yaxın bir yerdə qazırlar. Birinci halda sonra onu əsas quyunun ölçüsünə qədər genişləndirərək qazmanı davam etdirirlər. İkinci halda onu sementləyərək əsas quyunun yerinə keçir və əsas (böyük diametrli) quyunun qazılmasına başlayırlar. Pilot quyusunun diametrinin kiçik olmasının müəyyən üstünlükləri vardır. Məsələn, onun diametri kiçik olduğundan həlqəvi fəzada hidrodinamik itkilər daha böyük olur ki, bu da təzahürün qarşısını almağa kömək edir. İkinci üstünlük ondadır ki, əsas quyunun yerində qazıldığı zaman o, həm şlamın, həm də lay fluidinin bir hissəsini əvvəlcədən quyudan çıxarır.",
+      "Qaldırma zamanı nasoslar işlədilərsə bu həm qalxmaqda olan baltanın altını məhlulla doldurmaqla svabın qarşısını alar, həm də həlqəvi fəzada məhlulun hərəkəti nəticəsində müəyyən qədər sürtünmə yaratmaqla quyudibi təzyiqi artırar.",
+      "Məhlulun özlülüyünün yüksək olması həlqəvi fəzada yüksək təzyiq itkisi ilə, və nəticədə quyudibi təzyiqin artması ilə nəticələnəcəkdir. Deməli layın yarılma ehtimalı artacaqdır. Bundan sonra suyun vurulması isə quyudibi təzyiqin kəskin şəkildə azalması deməkdir. Bu isə quyunun işləmə ehtimalını artırır.",
+      "Belə hallarda alətə birtərəfli klapanın buraxılması da vacibdir. O, heç olmazsa alətin içərisindən axının gəlməsinin qarşısını alır.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda buruğun hərəkətinin təsiri zamanı aşağıdakılardan hansı ikisi təzahürün göstəricisidir? (İki cavab)",
+    options: [
+      "Aktiv çəndə səviyyənin düşməsi",
+      "Aktiv çəndə səviyyənin qalxması",
+      "Quyudan gələn axının artması",
+      "Qazmanın sürətinin artması",
+      "Qazmanın sürətinin azalması",
+    ],
+    category: "Sualtı quyular. Nəzəriyyə. Buruğun hərəkətinin təsiri",
+    correctIndex: [1, 2],
+    optionExplanations: [
+      "Məhlul çənində səviyyənin düşməsi təzahürün yox, məhlul itkisinin göstəricisidir.",
+      "Aktiv çəndə səviyyənin qalxması təzahürün göstəricisidir. Aydındır.",
+      "Quyudan gələn axının artması təzahürün göstəricisidir. Aydındır.",
+      "Qazmanın mexaniki sürətinin artması təzahürün göstəricisi yox, əlamətidir.",
+      "Qazmanın mexaniki sürətinin aşağı düşməsi nə təzahürün əlaməti, nə də göstəricisidir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda buruğun hərəkətinin təsiri zamanı aşağıdakılardan hansılar təzahürün aşkarlanmasını çətinləşdirə bilər? (Üç cavab)",
+    options: [
+      "Hava şəraiti",
+      "Kran əməliyyatları",
+      "Ballast əməliyyatları",
+      "Eyni zamanda üç qazma nasosunun işlədilməsi",
+      "Növbətçi gəmilərin çağrıla bilməsi",
+    ],
+    category: "Sualtı quyular. Nəzəriyyə. Buruğun hərəkətinin təsiri",
+    correctIndex: [0, 1, 2],
+    optionExplanations: [
+      "Hava şəraiti qurğunun vəziyyətini dəyişir və buna görə də quyudan gələn əks axının artıb-azaldığını və ya aktiv çəndə səviyyənin qalxdığını və ya düşdüyünü müəyyənləşdirmək bir qədər çətinləşir.",
+      "Kran əməliyyatları qurğunun vəziyyətini dəyişir və buna görə də quyudan gələn əks axının artıb-azaldığını və ya aktiv çəndə səviyyənin qalxdığını və ya düşdüyünü müəyyənləşdirmək bir qədər çətinləşir.",
+      "Ballast əməliyyatları qurğunun vəziyyətini dəyişir və buna görə də quyudan gələn əks axının artıb-azaldığını və ya aktiv çəndə səviyyənin qalxdığını və ya düşdüyünü müəyyənləşdirmək bir qədər çətinləşir.",
+      "Aidiyyəti olmayan cavabdır.",
+      "Aidiyyəti olmayan cavabdır.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda məhlulun dövran sistemi zamanı qazma zamanı aşağıdakılardan hansılar quyudibi təzyiqə təsir edir? (İki cavab)",
+    options: [
+      "Nasosdan rotora qədər olan xəttlərdə (Səth xəttlərində) təzyiq itkiləri",
+      "Preventordan aşağıdakı həlqəvi fəzada təzyiq itkiləri",
+      "Baltada təzyiq itkisi",
+      "Alətin içərisində təzyiq itkisi",
+      "Rayzerdəki təzyiq itkiləri",
+    ],
+    category: "Sualtı quyular. Nəzəriyyə. Məhlulun dövran sistemi",
+    correctIndex: [1, 4],
+    optionExplanations: [
+      "Bu təzyiq itkiləri baltaya qədər baş verdiyindən onlar quyudibi təzyiqə təsir etmir.",
+      "Məlumdur ki, HF-da quyunun dibindən joloba qədər baş verən hidrodinamik itkilər laya əlavə təzyiq verir.",
+      "Bu təzyiq itkiləri baltaya qədər baş verdiyindən onlar quyudibi təzyiqə təsir etmir.",
+      "Bu təzyiq itkiləri baltaya qədər baş verdiyindən onlar quyudibi təzyiqə təsir etmir.",
+      "Məlumdur ki, HF-da quyunun dibindən joloba qədər baş verən hidrodinamik itkilər laya əlavə təzyiq verir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda məhlulun dövran sistemi zamanı əgər boğma zamanı nasosun sürəti artırılarsa, amma başqa heç bir tədbir görülməzsə, onda quyudibi təzyiq necə dəyişər?",
+    options: ["Artar", "Azalar"],
+    category: "Sualtı quyular. Nəzəriyyə. Məhlulun dövran sistemi",
+    correctIndex: 0,
+    optionExplanations: [
+      "Boğma zamanı nasosun sürəti artırılarsa və heç bir tədbir görülməzsə, ştuserin təzyiqi artdığından quyudibi təzyiq artar. Onun sabitliyini təmin etmək üçün ştuseri açaraq HF-nın təzyiqini müəyyən qədər azaltmaq lazımdır.",
+      "Quyudibi təzyiqin azalması nasosun sürətinin analoji vəziyyətdə azaldılması zamanı baş verərdi.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda məhlulun dövran sistemi zamanı verilir: Alət üzrə/Şaquli dərinlik 12000 ft, Rayzerin uzunluğu 1000 ft, Məhlulun xüsusi çəkisi 13,6 ppg, Nasosun sürəti 100 spm. Təzyiq itkiləri: Səth xəttlərində 100 psi, Alətin içərisində 0,1 psi/ft, Baltada 1200 psi, Preventordan aşağıdakı HF-da 0,03 psi/ft, Rayzerdəki HF-da 0,02 psi/ft. Nasosun təzyiqini hesablayın.",
+    options: ["2500 psi", "2650 psi", "2750 psi", "2850 psi"],
+    category: "Sualtı quyular. Nəzəriyyə. Məhlulun dövran sistemi",
+    correctIndex: 3,
+    optionExplanations: [
+      "Səhv hesablamanın nəticəsidir.",
+      "Səhv hesablamanın nəticəsidir.",
+      "Səhv hesablamanın nəticəsidir.",
+      "Dövran zamanı nasosun təzyiqi xəttlər boyu hidrodinamik itkilərin cəminə bərabərdir. Ona görə də axtarılan təzyiq: 100 (səthdəki xəttlər) + 12000 × 0,1 (alətin içərisi) + 1200 (balta) + 11000 × 0,03 (rayzerdən aşağı HF) + 1000 × 0,02 (rayzerin içərisindəki HF) = 100 + 1200 + 1200 + 330 + 20 = 2850 psi.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda məhlulun dövran sistemi zamanı verilir: Alət üzrə/Şaquli dərinlik 12000 ft, Rayzerin uzunluğu 1000 ft, Məhlulun xüsusi çəkisi 13,6 ppg, Nasosun sürəti 100 spm. Təzyiq itkiləri: Səth xəttlərində 100 psi, Alətin içərisində 0,1 psi/ft, Baltada 1200 psi, Preventordan aşağıdakı HF-da 0,03 psi/ft, Rayzerdəki HF-da 0,02 psi/ft. Dövran zamanı quyudibi təzyiqi (Hidrodinamik quyudibi təzyiqi) hesablayın.",
+    options: ["8500 psi", "8700 psi", "8836 psi", "9000 psi"],
+    category: "Sualtı quyular. Nəzəriyyə. Məhlulun dövran sistemi",
+    correctIndex: 2,
+    optionExplanations: [
+      "Səhv hesablamanın nəticəsidir.",
+      "Səhv hesablamanın nəticəsidir.",
+      "Dövran zamanı (hidrodinamik) quyudibi təzyiq hidrostatik təzyiqlə HF-dakı hidrodinamik təzyiq itkilərinin cəminə bərabərdir. Hidrostatik təzyiq: 13,6 × 0,052 × 12000 = 8486 psi. Həlqəvi fəzada təzyiq itkisi: 11000 × 0,03 (rayzerdən aşağı) + 1000 × 0,02 (rayzer) = 330 + 20 = 350 psi. Buradan axtarılan təzyiq: 8486 + 350 = 8836 psi.",
+      "Səhv hesablamanın nəticəsidir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda məhlulun dövran sistemi zamanı verilir: Alət üzrə/Şaquli dərinlik 12000 ft, Rayzerin uzunluğu 1000 ft, Məhlulun xüsusi çəkisi 13,6 ppg, Nasosun sürəti 100 spm. Təzyiq itkiləri: Səth xəttlərində 100 psi, Alətin içərisində 0,1 psi/ft, Baltada 1200 psi, Preventordan aşağıdakı HF-da 0,03 psi/ft, Rayzerdəki HF-da 0,02 psi/ft. Ekvivalent dövran sıxlığını hesablayın.",
+    options: ["13,8 ppg", "14,0 ppg", "14,2 ppg", "14,4 ppg"],
+    category: "Sualtı quyular. Nəzəriyyə. Məhlulun dövran sistemi",
+    correctIndex: 2,
+    optionExplanations: [
+      "Səhv hesablamanın nəticəsidir.",
+      "Səhv hesablamanın nəticəsidir.",
+      "Ekvivalent dövran sıxlığı = 13,6 + 350 / (0,052 × 12000) = 13,6 + 350/624 = 13,6 + 0,56 = 14,2 ppg.",
+      "Səhv hesablamanın nəticəsidir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda məhlulun dövran sistemi zamanı ştuser xəttində sürtünmə (ŞXS) nasosların işə salınması zamanı quyudibi təzyiqə necə təsir edir?",
+    options: ["Təsir etmir", "Azaldır", "Artırır"],
+    category: "Sualtı quyular. Nəzəriyyə. Məhlulun dövran sistemi",
+    correctIndex: 2,
+    optionExplanations: [
+      "c-dən aydındır.",
+      "c-dən aydındır.",
+      "Nasosun işə salınması zamanı ştuser xəttində sürtünmə (hidrodinamik müqavimət) əmələ gəlir. Bu xətt HF-nin davamı olduğuna görə bu sürtünmə laya artıq təzyiq verir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda məhlulun dövran sistemi zamanı aşağıdakılardan hansı ŞXS-nin təyin edilməsinin düzgün yoludur? (Üç cavab)",
+    options: [
+      "Məhlul boğma və ya ştuser xətti ilə vurulur. Axın jolobdan qayıdır. Bu zaman nasosun təzyiqi ŞXS – dir.",
+      "Məhlul boğma xətti ilə quyuya vurulur. Qayıdan axın alətin içərisi ilə qalxır. Bu zaman nasosun təzyiqi ŞXS-dir.",
+      "Məhlul rayzerlə quyuya vurulur. Qayıdan axın boğma xətti ilə qalxır. Bu zaman nasosun təzyiqi ŞXS-nin yarısıdır.",
+      "YYT məhlulun normal dövran yolu ilə (axın joloba qayıtmaqla) götürülür. Sonra YYT, qayıdan axın ştuser xətti ilə qayıtmaqla götürülür. İkinci ilə birincinin fərqi ŞXS-dir.",
+      "Məhlul boğma xətti ilə quyuya vurulur. Qayıdan axın ştuserdən buraxılır. Bu zaman ŞXS nasosun təzyiqinin yarısına bərabərdir.",
+    ],
+    category: "Sualtı quyular. Nəzəriyyə. Məhlulun dövran sistemi",
+    correctIndex: [0, 3, 4],
+    optionExplanations: [
+      "Bu, müəyyən olunmuş prosedurlardan biridir. Məhlul boğma və ya ştuser xətti ilə vurulur. Axın jolobdan qayıdır. Bu zaman nasosun təzyiqi ŞXS-dir.",
+      "Bu faktiki olaraq tərs dövrandır və oraya alətin içərisindəki təzyiq itkiləri də daxil olacaqdır. Bizə isə ancaq ştuser xəttindəki təzyiq lazımdır.",
+      "Bu cür dövran ümumiyyətlə çətin ki, mümkün olsun.",
+      "Bu, müəyyən olunmuş prosedurlardan biridir. YYT məhlulun normal dövran yolu ilə (axın joloba qayıtmaqla) götürülür. Sonra YYT, qayıdan axın ştuser xətti ilə qayıtmaqla götürülür. İkinci ilə birincinin fərqi ŞXS-dir.",
+      "Bu, müəyyən olunmuş prosedurlardan biridir. Məhlul boğma xətti ilə quyuya vurulur. Qayıdan axın ştuserdən buraxılır. Bu zaman ŞXS nasosun təzyiqinin yarısına bərabərdir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda bağlama metodları zamanı aşağıdakılardan hansı üzən qazma qurğusunda sərt bağlamanı düzgün təsvir edir?",
+    options: ["A variantı", "B variantı", "C variantı"],
+    category: "Sualtı quyular. Nəzəriyyə. Bağlama metodları",
+    correctIndex: 2,
+    optionExplanations: [
+      "Burada ştuser açıq vəziyyətdə olmuşdur, ona görə də bu sərt metod deyil.",
+      "Burada əvvəlcə əsas siyirtmələr açılır, sonra preventor bağlanır. Ona görə də bu sərt metod deyildir.",
+      "Müəyyən edilmiş metoddur. C variantı: Aləti dibdən qaldıraraq onu preventorun bağlanması üçün uyğun vəziyyətə gətirin. Top drayvı və nasosları saxlayın. Universal preventoru bağlayın. Ştuser bağlı olduğu halda əsas yan siyirtməni açın. Universal preventorun təzyiqini stripinqə (alətin bağlı preventorun içərisilə hərəkətinə) imkan verəcək dərəcədə azaldın. Boruların birləşməsini (muftanı) alətin asılacağı plaşkadan bir qədər yuxarıda yerləşdirin. Plaşkanı bağlayın. Aləti aşağı buraxaraq muftanı plaşkanın üstünə oturdun. Kompensatorun təzyiqini alətin çəkisinin yarısını götürəcək dərəcədə azaldın. Təzyiqləri qeyd edin.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda bağlama metodları zamanı nə üçün qazmaçının qabarmalar və çəkilmələr barədə məlumatı olmalıdır?",
+    options: [
+      "Preventorların bağlama/açma təzyiqlərini nizamlamaq üçün",
+      "Alətin preventorların bağlanması üçün uyğun vəziyyətinin müəyyən edilməsi üçün",
+      "Buruğun hərəkətinin kompensasiyası məqsədilə baltaya düşən yükü və qazmanın mexaniki sürətinin müəyyən edilməsi üçün",
+    ],
+    category: "Sualtı quyular. Nəzəriyyə. Bağlama metodları",
+    correctIndex: 1,
+    optionExplanations: [
+      "Aidiyyəti olmayan cavabdır.",
+      "Quyunun bağlanması zamanı qazma borusu birləşmələrinin (muftaların) preventorlara uyğun vəziyyətə gətirilməsi üçün qazma meydançasından preventora qədər olan məsafə dəqiq məlum olmalıdır. Əgər dənizdə qabarma və ya çəkilmə olarsa suyun dərinliyi, və deməli rotordan preventora qədər olan məsafə, dəyişir. Ona görə də qazmaçı qabarma və çəkilmənin nə qədər olduğunu bilməsə, bu məsafəni hesablaya bilmir.",
+      "Aidiyyəti olmayan cavabdır.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda bağlama metodları zamanı quyu qaldırma-endirmə zamanı işləyir. Onu bağlamaq lazımdır. Aşağıdakılardan hansı ən birinci yerinə yetirilməlidir (hansı metod olursa-olsun)?",
+    options: [
+      "Alətə daxili preventor birləşdirmək. Sonra həmin daxili preventoru bağlamaq",
+      "Universal preventoru bağlamaq",
+      "Əsas siyirtmələri açmaq",
+      "Alətə təhlükəsizlik klapanı (kürəli klapan) bağlamaq və həmin klapanı bağlamaq",
+    ],
+    category: "Sualtı quyular. Nəzəriyyə. Bağlama metodları",
+    correctIndex: 3,
+    optionExplanations: [
+      "Daxili preventor mahiyyət etibarı ilə birtərəfli klapandır. Qaydalar tələb edir ki, onu alətə bağlamazdan əvvəl təhlükəsizlik klapanı bağlansın.",
+      "Bunlar quyunun bağlanması prosesinin hissələridir. Yuxarıda deyildiyi kimi quyunun bağlanmasından əvvəl alətə təhlükəsizlik klapanı və daha sonra birtərəfli klapan bağlanmalıdır.",
+      "Bunlar quyunun bağlanması prosesinin hissələridir. Yuxarıda deyildiyi kimi quyunun bağlanmasından əvvəl alətə təhlükəsizlik klapanı və daha sonra birtərəfli klapan bağlanmalıdır.",
+      "Bu metodun tələbidir. Qaldırma - endirmə zamanı alətə ən birinci təhlükəsizlik klapanı birləşdirilməli və sonra o, bağlanmalıdır. Daha sonra sərt və ya yumşaq metodla quyu özü bağlanmalıdır.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda bağlama metodları zamanı quyu bağlandıqdan sonra bağlanmış preventorun buraxdığını müəyyən etməyin normal yolu aşağıdakılardan hansıdır?",
+    options: [
+      "Trip-tankın köməyilə",
+      "Divertoru bağlayaraq onun atqı xəttinin müşahidə edilməsi yolu ilə",
+      "Jolobun müşahidə edilməsi yolu ilə",
+    ],
+    category: "Sualtı quyular. Nəzəriyyə. Bağlama metodları",
+    correctIndex: 0,
+    optionExplanations: [
+      "Qəbul olunmuş qaydadır ki, preventoru bağladıqdan sonra rayzer trip-tanka qoşulur. Əgər trip-tankın səviyyəsi artırsa deməli preventor buraxır.",
+      "Aidiyyəti olmayan bir cavabdır.",
+      "Preventor bağlanan kimi rayzer trip-tanka nizamlanır və nasos vasitəsilə rayzerin yuxarı hissəsində məhlul dövran etdirilir. Ona görə də jolobdan axın gəlir və onu müşahidə etmək olur. Amma preventordan sızaraq keçən məhlulun miqdarı trip-tankın nasosunun yaratdığı axına nisbətən çox az olduğundan, bu axında preventorun buraxıb-buraxmadığını təyin etmək praktiki olaraq mümkün olmur. Trip-tankın səviyyəsinin qalxması isə aydın müşahidə oluna bilən bir hadisədir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda boğma metodları zamanı üzən qurğularda ŞXS-ni bilmək nəyə görə zəruridir? (Üç cavab)",
+    options: [
+      "Nasosların işə salınması zamanı HFİT-nin nə qədər artırılmalı olduğunu müəyyən etmək üçün",
+      "Nasosların işə salınması zamanı HFİT-nin nə qədər azaldılmalı olduğunu müəyyən etmək üçün",
+      "Ağır məhlul səthə çatan zaman QB-nun təzyiqinin nə qədər artacağını bilmək üçün",
+      "ŞXS-nin HFİT-dən böyük olduğu hallarda YİT-i hesablamaq üçün",
+      "Boğma və ştuser xəttlərini qlikolla doldura bilmək üçün",
+    ],
+    category: "Sualtı quyular. Nəzəriyyə. Boğma metodları",
+    correctIndex: [1, 2, 3],
+    optionExplanations: [
+      "Bu, nasosların saxlanması zamanı doğrudur.",
+      "Sualtı quyuların boğulması zamanı nasoslar işə salınarkən ŞXS yaranır və həmin təzyiq avtomatik olaraq quyudibi təzyiqə əlavə olunur. Bu artımı kompensə etmək üçün həmin mərhələdə nasoslar boğma sürətini alıncaya qədər HF-nın təzyiqinin ŞXS qədər azalmasına imkan verirlər (ştuseri açmaqla).",
+      "Ağır məhlul ştuser xətti boyunca hərəkət etdikcə orada sürtünmə də artır (məhlulun sıxlığı artdığından). O, ştuserə çatdıqda bu artım maksimuma çatır. Bu arada QB-nun təzyiqini lazımi səviyyədə saxlamaq üçün ştuseri açmaq lazım gəlir, yoxsa birləşmiş qablar qanununa görə onun da təzyiqi ştuser xəttindəki təzyiq itkisi qədər artar. Ağır və işçi məhlulların sıxlıqları məlum olduğundan həmin artımı hesablamaq olur.",
+      "Tapşırıq 3-ə bax.",
+      "Aidiyyəti olmayan bir cavabdır.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda boğma metodları zamanı verilir: Alət üzrə/Şaquli dərinlik 13500 ft, Məhlulun xüsusi çəkisi 11,3 ppg, YYT (Rayzer) @ 40 gediş/dəq (spm) 600 psi, YYT (Ştuser) @ 40 gediş/dəq (spm) 900 psi. ŞXS-ni hesablayın.",
+    options: ["200 psi", "250 psi", "300 psi", "350 psi"],
+    category: "Sualtı quyular. Nəzəriyyə. Boğma metodları",
+    correctIndex: 2,
+    optionExplanations: [
+      "Səhv hesablamanın nəticəsidir.",
+      "Səhv hesablamanın nəticəsidir.",
+      "ŞXS = YYT(Ştuser) - YYT(Rayzer) = 900 - 600 = 300 psi.",
+      "Səhv hesablamanın nəticəsidir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda boğma metodları zamanı verilir: Alət üzrə/Şaquli dərinlik 13500 ft, Məhlulun xüsusi çəkisi 11,3 ppg, YYT (Rayzer) @ 40 gediş/dəq (spm) 600 psi, YYT (Ştuser) @ 40 gediş/dəq (spm) 900 psi. Əks axın ştuserdən qayıtdıqda işçi məhlulla dinamik quyudibi təzyiqi hesablayın.",
+    options: ["7933 psi", "8233 psi", "8533 psi", "8833 psi"],
+    category: "Sualtı quyular. Nəzəriyyə. Boğma metodları",
+    correctIndex: 1,
+    optionExplanations: [
+      "Bu, yalnız hidrostatik təzyiqdir: 13500 × 11,3 × 0,052 = 7933 psi.",
+      "Dinamik quyudibi təzyiq = Hidrostatik təzyiq + ŞXS = 7933 + 300 = 8233 psi.",
+      "Səhv hesablamanın nəticəsidir.",
+      "Səhv hesablamanın nəticəsidir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda boğma metodları zamanı verilir: Alət üzrə/Şaquli dərinlik 13500 ft, Məhlulun xüsusi çəkisi 11,3 ppg, YYT (Rayzer) @ 40 gediş/dəq (spm) 600 psi, YYT (Ştuser) @ 40 gediş/dəq (spm) 900 psi. Əks axın ştuserdən qayıtdıqda 12,5 ppg məhlulla dinamik quyudibi təzyiqi hesablayın.",
+    options: ["8500 psi", "8800 psi", "9107 psi", "9500 psi"],
+    category: "Sualtı quyular. Nəzəriyyə. Boğma metodları",
+    correctIndex: 2,
+    optionExplanations: [
+      "Səhv hesablamanın nəticəsidir.",
+      "Səhv hesablamanın nəticəsidir.",
+      "Yeni dinamik quyudibi təzyiq = (12,5/11,3) × 8233 = 9107 psi.",
+      "Səhv hesablamanın nəticəsidir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda boğma metodları zamanı verilir: Alət üzrə/Şaquli dərinlik 13500 ft, QBİT 100 psi, HFİT 200 psi, YYT (Rayzer) @ 30 gediş/dəq 500 psi, YYT (Ştuser xətti) @ 30 gediş/dəq 750 psi. 30 gediş/dəq sürətlə YİT-i tapın.",
+    options: ["600 psi", "625 psi", "650 psi", "700 psi"],
+    category: "Sualtı quyular. Nəzəriyyə. Boğma metodları",
+    correctIndex: 2,
+    optionExplanations: [
+      "Bu, ilk baxışda YİT = QBİT + YYT (rayzer) = 100 + 500 = 600 psi kimi görünür, lakin bu səhvdir.",
+      "Səhv hesablamanın nəticəsidir.",
+      "İlk baxışda burada hər şey aydındır: axtarılan təzyiq QBİT ilə YYT (rayzer) – nin cəminə bərabərdir ki, bu da 100 + 500 = 600 psi olmalıdır. Lakin bir fakta fikir vermək lazımdır ki, ştuser xəttində sürtünmə 750 - 500 = 250 psi-dır. HFİT-i isə ancaq 200 psi-dır. Ona görə də həlqəvi fəzanın dinamik təzyiqi 200 - 250 = -50 psi olur ki, bu da mümkün deyil. Ştuserdə biz təzyiqi ancaq sıfra qədər endirə bilərik. HF-təzyiqinin 0 psi qiymətində isə QB-nun təzyiqi 600 + 50 = 650 psi olacaqdır. Ona görə də belə hallarda HFİT və ŞXS – nin fərqini həm QBİT- nə, həm də HFİT-nə əlavə edir və hesablamaları bu yeni qiymətlərlə aparırlar. Bizim nümunədə yeni qiymətlər Yeni QBİT = 100 + 50 = 150 psi və Yeni HFİT = 200 + 50 = 250 psi olacaqdır. Bundan sonra yuxarıdakı hesablamanı apararaq YİT-nin 650 psi olacağını tapırlar: YİT (yeni) = YYT rayzer + QBİT (yeni) = 500 + 150 = 650 psi.",
+      "Səhv hesablamanın nəticəsidir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda boğma metodları zamanı quyunun boğulması zamanı ŞXS böyük olduqda onu azaltmaq üçün aşağıdakılardan hansıları etmək lazımdır? (İki cavab)",
+    options: [
+      "Qazmaçı metodundan istifadə etmək",
+      "Nasosları daha yüksək sürətlə işlətmək.",
+      "Nasosları daha aşağı sürətlə işlətmək",
+      "Əks axını eyni zamanda həm ştuser, həm də boğma xətti ilə götürmək",
+      "Quyudan qayıdan bütün məhlul axınını dənizə buraxmaq",
+    ],
+    category: "Sualtı quyular. Nəzəriyyə. Boğma metodları",
+    correctIndex: [2, 3],
+    optionExplanations: [
+      "ŞXS boğma metodundan deyil, məhlulun sıxlığından və nasosun sürətindən asılıdır.",
+      "Nasosun sürəti artırılarsa, sürtünmə artar.",
+      "ŞXS axının sürətindən asılı olduğundan, quyunu nasosun daha aşağı sürətilə yuduqda sürtünmə və quyudibi təzyiq nisbətən azalır.",
+      "Əks axını eyni zamanda həm ştuser xətti ilə, həm də boğma xətti ilə götürdükdə faktiki olaraq ştuser və boğma xəttlərinin hər birinin içərisi ilə qalxan axının sürəti iki dəfə azalır. Ona görə də onların hər birinin içərisində sürtünmə, yəni laya düşən əlavə təzyiq təxminən dörd dəfə azalır.",
+      "Bizim üçün ancaq quyunun daxilindəki sürtünmə rol oynayır. Ştuserdən çıxandan sonra axının hara getməsi heç nəyi dəyişmir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda boğma metodları zamanı boğma xəttinin manometrinin ən əsas funksiyası aşağıdakılardan hansıdır?",
+    options: [
+      "Quyuağzı təzyiqin ölçülməsi üçün ehtiyat manometr kimi istifadə",
+      "Nasosların işə salınması zamanı statik (sürtünmənin təsiri olmayan) manometr kimi istifadə",
+      "ŞXS-nin müəyyən edilməsi məqsədilə istifadə",
+      "Qazma alətinin təzyiqinin əlavə/ehtiyat manometri kimi istifadə",
+    ],
+    category: "Sualtı quyular. Nəzəriyyə. Boğma metodları",
+    correctIndex: 1,
+    optionExplanations: [
+      "Quyuağzı təzyiqi onsuz da bir neçə manometrdən götürmək olar.",
+      "Sualtı quyuları boğarkən nasosların işə salınması zamanı həlqəvi fəzanın təzyiqini ŞXS qədər aşağı salmaq lazımdır. Bu, ŞXS-nin laya verdiyi artıq təzyiqi kompensə etmək üçündür. Bu zaman supervayzer həm nasosun sürətinə, həm də HF-nın təzyiqinin dəyişməsinə nəzarət etməlidir. İki dəyişənə nəzarət etmək bir qədər çətin olur. Ştuser təzyiqini düşürmək əvəzində boğma xəttinin təzyiqini sabit saxlamaq olar, çünki boğma xəttinin içərisində məhlul hərəkətsizdir və orada ŞXS effekti yoxdur.",
+      "Düzdür ŞXS-in müəyyən edilməsi məqsədilə ondan istifadə etmək olar. Lakin bu, onun əsas funksiyası deyildir.",
+      "Qazma alətinin təzyiqini ölçmək üçün manometr nasosdan alətə gedən xəttin üzərində olmalıdır.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda boğma metodları zamanı sualtı quyu boğularkən qaz paçkası ştuser xəttinə girməyə başlayan zaman HF-nın təzyiqi necə dəyişəcək?",
+    options: ["Artacaq", "Azalacaq"],
+    category: "Sualtı quyular. Nəzəriyyə. Boğma metodları",
+    correctIndex: 0,
+    optionExplanations: [
+      "Ştuser xəttinin en kəsiyinin sahəsi mühafizə kəmərindəki HF-nın nisbətən daha az olduğuna görə, qaz oraya girməyə başlayarkən onun hündürlüyü çoxalacaq (və ya qaz daha sürətlə qalxacaq), və buna görə də HF-nın təzyiqi artacaqdır.",
+      "HF-da hidrostatika azaldığından (qazın hündürlüyü artır!) bu, alətin içərisi ilə çölünün yaratdığı birləşmiş qablardakı təzyiqlər balansını pozacaq və balansın bərpa edilməsi üçün QB-nun təzyiqi avtomatik olaraq düşəcəkdir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda boğma metodları zamanı sualtı quyu boğularkən qaz paçkası ştuser xəttinə girməyə başlayan zaman QB-nun təzyiqi necə dəyişəcək?",
+    options: ["Artacaq", "Azalacaq"],
+    category: "Sualtı quyular. Nəzəriyyə. Boğma metodları",
+    correctIndex: 1,
+    optionExplanations: [
+      "HF-da hidrostatika azaldığından (qazın hündürlüyü artır!) bu, alətin içərisi ilə çölünün yaratdığı birləşmiş qablardakı təzyiqlər balansını pozacaq və balansın bərpa edilməsi üçün QB-nun təzyiqi avtomatik olaraq düşəcəkdir.",
+      "Ştuser xəttinin en kəsiyinin sahəsi mühafizə kəmərindəki HF-nın nisbətən daha az olduğuna görə, qaz oraya girməyə başlayarkən onun hündürlüyü çoxalacaq (və ya qaz daha sürətlə qalxacaq), və buna görə də HF-nın təzyiqi artacaqdır.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda boğma metodları zamanı sualtı quyu boğularkən qaz paçkası ştuser xəttinə girməyə başlayan zaman aşağıdakılardan hansı düzgün hərəkət olardı?",
+    options: [
+      "Ştuseri bir qədər bağlamaq.",
+      "Ştuseri bir qədər açmaq.",
+      "Heç nə etmək lazım deyil.",
+    ],
+    category: "Sualtı quyular. Nəzəriyyə. Boğma metodları",
+    correctIndex: 0,
+    optionExplanations: [
+      "Dövran tələb edən iki metodun (Qazmaçı və Gözlə/Ağırlaşdır) hansından istifadə olunmasından asılı olmayaraq, qazın ştuser xəttinə girdiyi zaman QB-nun təzyiqini sabit saxlamaq lazım olur (qəbul edirik ki, QB-nun daxili tutumu həlqəvi fəzanın tutumundan kiçikdir). b-də deyilmişdi ki, QB-nun təzyiqi azalacaqdır. Ona görə də onu sabit saxlamaq üçün ştuseri bir qədər bağlamaq lazım gələcəkdir.",
+      "QB-nun təzyiqi azalacaqdır. Onu sabit saxlamaq üçün ştuseri açmaq yox, bağlamaq lazımdır.",
+      "Heç nə etmək lazım deyil. Çünki təzyiqlər dəyişir və müdaxilə tələb olunur.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda boğma metodları zamanı sualtı quyu boğularkən qaz paçkası ştuser xəttinə girməyə başlayan zaman əgər əvvəlki sualda düzgün hərəkət seçilməzsə, quyudibi təzyiq necə dəyişər?",
+    options: ["Artar", "Azalar"],
+    category: "Sualtı quyular. Nəzəriyyə. Boğma metodları",
+    correctIndex: 1,
+    optionExplanations: [
+      "Düzgün cavabdan aydındır.",
+      "Əgər ştuseri bir qədər bağlamaq əvəzinə açmaq və ya heç nə etməmək seçilsə, quyudibi təzyiq azalacaqdır.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda preventorda qalmış qaz zamanı verilir: Alət üzrə/Şaquli dərinlik 14100 ft, Suyun dərinliyi 4500 ft, Rayzerin uzunluğu 4570 ft, İşçi məhlulun sıxlığı 13,8 ppg, Ağır məhlulun sıxlığı 14,9 ppg, Atmosfer təzyiqi 14,7 psi. Quyunun boğulması indicə başa çatmışdır. Güman edilir ki, preventorun içərisində 5 barel (bbls) qaz qalmışdır. Rayzerin içərisindəki hələ də işçi məhluldur. Hal hazırda qazın təzyiqini hesablayın.",
+    options: ["3270 psi", "3541 psi", "3556 psi", "3800 psi"],
+    category: "Sualtı quyular. Nəzəriyyə. Preventorda qalmış qaz",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhv hesablamanın nəticəsidir.",
+      "Hal hazırda qazın təzyiqi ağır məhlulun onun yerləşdiyi dərinlikdəki hidrostatikasına bərabərdir: 4570 × 14,9 × 0,052 = 3541 psi. QEYD: Tez-tez rast gəlinən səhv odur ki, ağır məhlul əvəzinə işçi məhlulun sıxlığını götürürlər. Amma nəzərdə tutmaq lazımdır ki, ştuser xətti ağır məhlulla doludur (quyunun boğulması indicə başa çatmışdır!). İşçi məhlul rayzerdədir. Amma preventor hələ açılmamışdır.",
+      "Bu, atmosfer təzyiqinin əlavə edildiyi hesablamadır: 4570 × 14,9 × 0,052 + 14,7 = 3556 psi. Lakin bu halda qaz hələ açıq deyil.",
+      "Səhv hesablamanın nəticəsidir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda preventorda qalmış qaz zamanı verilir: Alət üzrə/Şaquli dərinlik 14100 ft, Suyun dərinliyi 4500 ft, Rayzerin uzunluğu 4570 ft, İşçi məhlulun sıxlığı 13,8 ppg, Ağır məhlulun sıxlığı 14,9 ppg, Atmosfer təzyiqi 14,7 psi. Quyunun boğulması indicə başa çatmışdır. Güman edilir ki, preventorun içərisində 5 barel (bbls) qaz qalmışdır. Rayzerin içərisindəki hələ də işçi məhluldur. Əgər bu qaz nəzarətsiz şəkildə atmosferə çıxarsa, onun tutacağı həcmi hesablayın.",
+    options: ["1204 bbls", "1210 bbls", "1220 bbls", "1250 bbls"],
+    category: "Sualtı quyular. Nəzəriyyə. Preventorda qalmış qaz",
+    correctIndex: 0,
+    optionExplanations: [
+      "Atmosfer təzyiqi də məlum olduğundan axtarılan həcmi Boyl qanununun köməyilə aşağıdakı kimi tapmaq olar: 3541 psi təzyiqdə qazın həcmi 5 bbls - dirsə 14,7 psi təzyiqdə onun həcmi (3541 × 5) / 14,7 = 1204 bbls olar.",
+      "Bu, atmosfer təzyiqinin əlavə edildiyi hesablamadır: (3556 × 5) / 14,7 = 1210 bbls. Lakin bu halda qaz hələ açıq deyil.",
+      "Səhv hesablamanın nəticəsidir.",
+      "Səhv hesablamanın nəticəsidir.",
+    ],
+    extraNote:
+      "QEYD: Bəzən qazın təzyiqini taparkən ağır məhlulun hidrostatikasına atmosfer təzyiqini də əlavə edirlər, çünki quyu artıq açıqdır. Bu yolla getsək hesablamanı belə aparmaq lazım gəlir: Qazın təzyiqi = 4570 × 14,9 × 0,052 + 14,7 = 3541 + 14,7 = 3556 psi. Qazın həcmi = (3556 × 5) / 14,7 = 1210 bbls. Testlərdə verilmiş cavablardan biri bu ədədlərə bərabər olacaqdır.",
+  },
+  {
+    question:
+      "Sualtı quyularda preventorda qalmış qaz zamanı aşağıda preventorda qalmış qazın çıxarılması üçün atılan addımlar səhv ardıcıllıqla sadalanmışdır. Onların düzgün ardıcıllığını göstərin.",
+    options: [
+      "c, d, f, a, e, b",
+      "c, f, d, a, e, b",
+      "d, c, f, a, e, b",
+      "c, d, f, a, b, e",
+    ],
+    category: "Sualtı quyular. Nəzəriyyə. Preventorda qalmış qaz",
+    correctIndex: 0,
+    optionExplanations: [
+      "Düzgün ardıcıllıq: c, d, f, a, e, b\n1. Aşağı plaşkanı bağlayın (c)\n2. Boğma xətti ilə su vuraraq qayıdan axını ştuser xəttinə götürməklə onları su ilə doldurun (d)\n3. Boğma xəttinin əsas siyirtməsini bağlayın və ştuser xəttindən təzyiqi buraxın (f)\n4. Xətti trip-tanka nizamlayaraq universal preventoru açın (a)\n5. Quyunun statik halında rayzeri ağır məhlulla doldurun (e)\n6. Aşağı plaşkanı açın (b)",
+      "Səhv ardıcıllıqdır.",
+      "Səhv ardıcıllıqdır.",
+      "Səhv ardıcıllıqdır.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda rayzer üçün ehtiyat təzyiq zamanı verilir: Alət üzrə/Şaquli dərinlik 16050 ft, Suyun dərinliyi 2000 ft, Rayzerin uzunluğu 2070 ft, Dəniz suyunun qradienti 0,45 psi/ft, İşçi məhlulun sıxlığı 11,7 ppg. Rayzer üçün ehtiyat təzyiqi də nəzərə almaqla qazma üçün lazım olan məhlulun sıxlığı nə qədər olmalıdır?",
+    options: ["11,7 ppg", "12,0 ppg", "12,2 ppg", "12,5 ppg"],
+    category: "Sualtı quyular. Nəzəriyyə. Rayzer üçün ehtiyat təzyiq",
+    correctIndex: 2,
+    optionExplanations: [
+      "Bu, işçi məhlulun sıxlığıdır, ehtiyat nəzərə alınmayıb.",
+      "Səhv hesablamanın nəticəsidir.",
+      "Rayzerdəki məhlulun hidrostatikası: 2070 × 11,7 × 0,052 = 1259 psi. Dəniz suyunun hidrostatikası: 2000 × 0,45 = 900 psi. Əgər rayzer itirilərsə hidrostatik təzyiqin azalması: 1259 - 900 = 359 psi. Quyunun dənizin dibindən aşağıdakı hissəsinin şaquli dərinliyi: 16050 - 2070 = 13980 ft. Təzyiq fərqini bu dərinlikdə sıxlığa çevirsək rayzer ehtiyatı üçün işçi məhlulun sıxlığının nə qədər artırmaq lazım olduğunu taparıq: 359 / 13980 / 0,052 = 0,5 ppg. Deməli lazımi məhlulun sıxlığı 11,7 + 0,5 = 12,2 ppg olmalıdır. Bu cavabı Düstur 28-dən istifadə etməklə də almaq olar.",
+      "Səhv hesablamanın nəticəsidir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda rayzer üçün ehtiyat təzyiq zamanı verilir: Alət üzrə/Şaquli dərinlik 9000 ft, Suyun dərinliyi 5000 ft, Rayzerin uzunluğu 5070 ft, Dəniz suyunun qradienti 0,45 psi/ft, İşçi məhlulun sıxlığı 10,3 ppg. Rayzer üçün ehtiyat təzyiqi də nəzərə almaqla qazma üçün lazım olan məhlulun sıxlığını hesablayın.",
+    options: ["10,3 ppg", "12,0 ppg", "12,6 ppg", "13,0 ppg"],
+    category: "Sualtı quyular. Nəzəriyyə. Rayzer üçün ehtiyat təzyiq",
+    correctIndex: 2,
+    optionExplanations: [
+      "Bu, işçi məhlulun sıxlığıdır, ehtiyat nəzərə alınmayıb.",
+      "Səhv hesablamanın nəticəsidir.",
+      "Rayzer itirilərsə təzyiqin azalması: 5070 × 10,3 × 0,052 - 5000 × 0,45 = 2715 - 2250 = 465 psi. Onda axtarılan sıxlıq: 10,3 + 465 / (9000-5070) / 0,052 = 10,3 + 465 / 3930 / 0,052 = 10,3 + 465 / 204,36 = 10,3 + 2,3 = 12,6 ppg.",
+      "Səhv hesablamanın nəticəsidir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda rayzer üçün ehtiyat təzyiq zamanı verilir: Alət üzrə/Şaquli dərinlik 9000 ft, Suyun dərinliyi 5000 ft, Rayzerin uzunluğu 5070 ft, Dəniz suyunun qradienti 0,45 psi/ft, İşçi məhlulun sıxlığı 10,3 ppg. Əgər 9000 fut dərinlikdə layın yarılma qradienti 0,63 psi/ft dursa, həmin məhlulla qazma aparmaq olarmı?",
+    options: ["Bəli", "Xeyr"],
+    category: "Sualtı quyular. Nəzəriyyə. Rayzer üçün ehtiyat təzyiq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Bəli deyil. Rayzer ehtiyatı da daxil olmaqla tələb olunan məhlulun sıxlığını qradiyentə çevirsək 12,6 × 0,052 = 0,6552 psi/ft olar ki, bu da layın yarılma qradiyentindən (0,63 psi/ft) artıqdır. Ona görə də həmin məhlulla qazma aparmaq olmaz.",
+      "Rayzer ehtiyatı da daxil olmaqla tələb olunan məhlulun sıxlığını qradiyentə çevirsək 12,6 × 0,052 = 0,6552 psi/ft olar ki, bu da layın yarılma qradiyentindən (0,63 psi/ft) artıqdır. Ona görə də həmin məhlulla qazma aparmaq olmaz.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda rayzerin əzilməsi zamanı verilir: Rotor stolu ilə dənizin səviyyəsi arasındakı məsafə 70 fut, Suyun dərinliyi 2050 fut, Suyun qradienti 0,452 psi/ft, Məhlulun xüsusi çəkisi 13 ppg, Rayzerin əzilmə təzyiqi 520 psi. Rayzerin içərisində məhlulun səviyyəsi nə qədər düşməlidir ki, o əzilsin (məsafə rotor stolundan hesablanır)?",
+    options: ["1150 fut", "1220 fut", "1300 fut", "1400 fut"],
+    category: "Sualtı quyular. Nəzəriyyə. Rayzerin əzilməsi",
+    correctIndex: 1,
+    optionExplanations: [
+      "Bu, yalnız dəniz suyunun əzilmə təzyiqi yaratdığı dərinlikdir: 520 / 0,452 = 1150 fut.",
+      "Rayzerin əzilməsi dəniz suyunun hidrostatikasının təsiri altında baş verəcəkdir. Əzilmə təzyiqi suyun 520 / 0,452 = 1150 fut dərinliyində yaranır. Jolobun səviyyəsi suyun səviyyəsindən 70 fut hündür olduğu üçün rayzerin əzilməsi üçün məhlulun səviyyəsi onun içərisində 1150 + 70 = 1220 fut düşməlidir.",
+      "Səhv hesablamanın nəticəsidir.",
+      "Səhv hesablamanın nəticəsidir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda rayzerin əzilməsi zamanı verilir: Rotor stolu ilə dənizin səviyyəsi arasındakı məsafə 70 fut, Suyun dərinliyi 2050 fut, Suyun qradienti 0,452 psi/ft, Məhlulun xüsusi çəkisi 13 ppg, Rayzerin əzilmə təzyiqi 520 psi. Əzilmənin qarşısını almaq üçün nə etmək lazımdır?",
+    options: [
+      "Rayzeri yuxarıdan doldurmaq lazımdır",
+      "Rayzeri boşaltmaq lazımdır",
+      "Heç nə etmək lazım deyil",
+      "Rayzeri dəniz suyu ilə doldurmaq lazımdır",
+    ],
+    category: "Sualtı quyular. Nəzəriyyə. Rayzerin əzilməsi",
+    correctIndex: 0,
+    optionExplanations: [
+      "Rayzerin əzilməsinin qarşısını almaq üçün rayzeri yuxarıdan doldurmaq lazımdır.",
+      "Rayzeri boşaltmaq əzilməni artırar.",
+      "Heç nə etmək olmaz, əzilmə baş verəcək.",
+      "Rayzeri dəniz suyu ilə doldurmaq əzilməni artırar.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda rayzerin əzilməsi zamanı verilir: Rotor stolu ilə dənizin səviyyəsi arasındakı məsafə 70 fut, Suyun dərinliyi 2050 fut, Suyun qradienti 0,452 psi/ft, Məhlulun xüsusi çəkisi 13 ppg, Rayzerin əzilmə təzyiqi 520 psi. Cavab b-yə alternativ kimi hansı avadanlıqdan istifadə etmək olar?",
+    options: [
+      "Rayzerlərin avtomatik doldurulması üçün diferensial təzyiqlə işləyən avtomatik klapanlar",
+      "Rayzerin içərisinə hava vurmaq üçün kompressor",
+      "Rayzeri xaricdən gücləndirmək üçün metal qarmaqlar",
+      "Rayzerin dibinə tıxac qoymaq",
+    ],
+    category: "Sualtı quyular. Nəzəriyyə. Rayzerin əzilməsi",
+    correctIndex: 0,
+    optionExplanations: [
+      "Rayzerlərin avtomatik doldurulması üçün onların üzərinə diferensial təzyiqlə işləyən avtomatik klapanların yerləşdirilməsi. Rayzerin içərisi ilə çölündə təzyiq fərqi 520 psi-ya (ümumi halda rayzerin əzilmə təzyiqinə) yaxınlaşdıqda həmin klapanlar açılır və rayzer dəniz suyu ilə dolur.",
+      "Bu üsul tətbiq edilmir.",
+      "Bu üsul tətbiq edilmir.",
+      "Bu üsul tətbiq edilmir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda hidratlar zamanı aşağıdakılardan hansı hidratların düzgün təsviridir?",
+    options: [
+      "Hidratlar neft və suyun donmuş qarışığıdır.",
+      "Hidratlar qaz və suyun donmuş qarışığıdır.",
+      "Hidratlar neft və qazın donmuş qarışığıdır.",
+    ],
+    category: "Sualtı quyular. Nəzəriyyə. Hidratlar",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhv cavabdır.",
+      "Bu onların fiziki-kimyəvi tərkibidir. Hidratlar qaz və suyun donmuş qarışığıdır.",
+      "Səhv cavabdır.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda hidratlar zamanı hidratların yaranmasının qarşısını almaq üçün qazma məhluluna hansı maddələri əlavə etmək olar? (İki cavab)",
+    options: ["Polimerlər.", "Duz.", "Qlikol.", "Barit.", "Kalsium karbonat."],
+    category: "Sualtı quyular. Nəzəriyyə. Hidratlar",
+    correctIndex: [1, 2],
+    optionExplanations: [
+      "Səhv cavabdır.",
+      "Hidratların yaranmasının qarşısını almaq üçün qazma məhluluna duz əlavə etmək olar.",
+      "Hidratların yaranmasının qarşısını almaq üçün qazma məhluluna qlikol əlavə etmək olar.",
+      "Səhv cavabdır.",
+      "Səhv cavabdır.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda hidratlar zamanı boğma zamanı hidratlar sualtı preventordan başqa daha harada əmələ gələ bilər?",
+    options: [
+      "Məhlul çənlərində.",
+      "Top-drayvda.",
+      "Məhlul manifoldunda/Çənlərarası borularda.",
+      "Ştuser manifoldunda.",
+    ],
+    category: "Sualtı quyular. Nəzəriyyə. Hidratlar",
+    correctIndex: 3,
+    optionExplanations: [
+      "Səhv cavabdır.",
+      "Səhv cavabdır.",
+      "Səhv cavabdır.",
+      "Məsələ burasındadır ki, qaz ştuserdən keçərək atmosferə keçən kimi genişlənir və soyuyur. Bu zaman ştuser manifoldunun içərisində temperaturla təzyiqin hidratların yaranması üçün əlverişli kombinasiyası yarana bilər.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda boğma və ştuser xəttlərinin içərisindəki maye zamanı nəyə görə bəzən boğma və ştuser xəttlərində məhlul əvəzinə su saxlayırlar?",
+    options: [
+      "Donmanın qarşısını almaq üçün.",
+      "Korroziyanı azaltmaq üçün.",
+      "HFMİT-i azaltmaq üçün.",
+      "Baritin çökməsi problemini aradan qaldırmaq üçün.",
+    ],
+    category:
+      "Sualtı quyular. Nəzəriyyə. Boğma və ştuser xəttlərinin içərisindəki maye",
+    correctIndex: 3,
+    optionExplanations: [
+      "Aidiyyəti olmayan cavabdır.",
+      "Məhlulun öz tərkibində də korroziyaya qarşı qarışıqlar vardır.",
+      "Su məhluldan yüngül olduğu üçün bu xəttlərdə suyun saxlanılması MQİT-i azaltmır, əksinə artırır.",
+      "Boğma və ştuser xəttlərindən gündəlik əməliyyatlar zamanı istifadə olunmadığından onların içərisindəki məhlul uzun zaman hərəkətsiz qalır. Bu zaman onun tərkibində olan bərk hissəciklər (bərk fraksiya) çöküntüyə bilir. Baritin çökməsi həm xəttlərin tutulmasına, həm də maye fraksiyanın sıxlığının azalmasına səbəb ola bilir. Təzahür zamanı onlar sistemə qoşulduqda bu iki amilin hər ikisi problemlər yarada bilir. Bu kimi halların qarşısını almaq üçün iki yoldan istifadə olunur. Birincisi həmin xəttlərdə heç olmazsa növbədə bir dəfə məhlulu dövran etdirməkdir. Belə olduqda baritə çökmək üçün kifayət qədər vaxt qalmır. İkinci yol isə həmin xəttlərdə məhlul əvəzinə müəyyən qarışıqları olan su saxlamaqdır. Bu zaman suyun tərkibində bərk fraksiya olmadığından çökmə qorxusu yoxdur. Amma bu, MQİT-i artırır və bunu nəzərə almaq lazımdır.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda boğma və ştuser xəttlərinin içərisindəki maye zamanı verilir: Quyunun alət üzrə/şaquli dərinliyi 12053 ft, Başmağın dərinliyi 9000 ft, Məhlulun maksimal sıxlığı 16,3 ppg, İşçi məhlulun sıxlığı 13,0 ppg, Qlikol/su qarışığının sıxlığı 8,5 ppg, Rayzerin uzunluğu 1530 fut. Ştuser xəttinin qlikol/su qarışığı ilə doldurulmuş olduğu halda HFMİT-ni tapın.",
+    options: ["1544 psi", "1700 psi", "1902 psi", "2000 psi"],
+    category:
+      "Sualtı quyular. Nəzəriyyə. Boğma və ştuser xəttlərinin içərisindəki maye",
+    correctIndex: 2,
+    optionExplanations: [
+      "Bu, ştuser xətti məhlulla doldurulmuş olduqda MQİT-dir: (16,3 - 13) × 9000 × 0,052 = 1544 psi.",
+      "Səhv hesablamanın nəticəsidir.",
+      "Ştuser xətti məhlulla doldurulmuş olduqda MQİT: (16,3-13) × 9000 × 0,052 = 1544 psi. Bu xətdə qlikol/su saxlandıqda orada hidrostatika fərqi: (13 - 8,5) × 1530 × 0,052 = 358 psi. Ona görə də xəttlərdə su saxlanıldıqda MQİT: 1544 + 358 = 1902 psi.",
+      "Səhv hesablamanın nəticəsidir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda yarılma qradiyenti zamanı üzən qurğudan rayzerlə 26' quyu qazılmaqdadır. Verilir: Qazma meydançasından suya qədər olan məsafə 70 ft, Dənizin dərinliyi 350 ft, 30' başmağın dərinliyi 800 ft, Dəniz suyunun qradienti 0,45 psi/ft, Dəniz dibindən aşağı layın möhkəmliyi/yarılma qradiyenti 0,7 psi/ft. Layı yarmamaq şərtilə istifadə oluna bilən qazma məhlulunun maksimal sıxlığı nə qədərdir? (Hesab edin ki, HF-da sürtünmə yoxdur.)",
+    options: ["9,5 ppg", "10,1 ppg", "10,5 ppg", "11,0 ppg"],
+    category: "Sualtı quyular. Nəzəriyyə. Sualtı quyularda yarılma qradiyenti",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhv hesablamanın nəticəsidir.",
+      "Aşağıdakı şəklə baxaq.[image15.png] Dənizin dərinliyi 350 fut, başmağın dənizin dibindən dərinliyi 800 - (70 + 350) = 380 fut olduğundan, başmağın yarılma təzyiqi: 350 × 0,45 + 380 × 0,7 = 157,5 + 266 = 423,5 psi = 423 psi (aşağı yuvarlaşdırırıq). İndi bu təzyiqi sıxlığa çevirsək: 423 / 800 / 0,052 = 10,1 ppg (aşağı yuvarlaşdırırıq).",
+      "Səhv hesablamanın nəticəsidir.",
+      "Səhv hesablamanın nəticəsidir.",
+    ],
+    image: "images/image15.png",
+  },
+  {
+    question:
+      "Sualtı quyularda yarılma qradiyenti zamanı üzən qurğudan rayzerlə 26' quyu qazılmaqdadır. Verilir: Qazma meydançasından suya qədər olan məsafə 80 ft, Dənizin dərinliyi 210 ft, 30' başmağın dərinliyi 650 ft, Dəniz suyunun qradienti 0,44 psi/ft, Dəniz dibindən aşağı layın möhkəmliyi 0,68 psi/ft. Əgər HF-da 10 psi təzyiq itkisi vardırsa layı yarmamaq şərtilə istifadə oluna bilən qazma məhlulunun maksimal sıxlığı nə qədərdir?",
+    options: ["9,0 ppg", "9,6 ppg", "10,0 ppg", "10,5 ppg"],
+    category: "Sualtı quyular. Nəzəriyyə. Sualtı quyularda yarılma qradiyenti",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhv hesablamanın nəticəsidir.",
+      "Tapşırıq 1-dəki yolla hesablama aparsaq taparıq ki, başmağı yaran təzyiq: 210 × 0,44 + (650 - (210 + 80)) × 0,68 = 92,4 + 244,8 = 337 psi. Lakin bu tapşırıqda HF-dakı sürtünməni (10 psi) bu təzyiqdən çıxmalı (337 - 10 = 327 psi) və qalan təzyiqi sıxlığa çevirməliyik: 327 / 650 / 0,052 = 9,6 ppg.",
+      "Səhv hesablamanın nəticəsidir.",
+      "Səhv hesablamanın nəticəsidir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda avadanlıq - divertor sistemləri zamanı yarımdalan qazma qurğusu rayzerlə quyunun yuxarı hissəsini qazır. Əgər bu laylardan qaz gələrsə və o, divertor vasitəsilə kənarlaşdırılarsa, bu zaman ən ehtimallı risk nədir?",
+    options: [
+      "Rayzerin partlaması.",
+      "Rayzerin əzilməsi.",
+      "Qurğunun çevrilməsi.",
+    ],
+    category: "Sualtı quyular. Avadanlıq. Divertor sistemləri",
+    correctIndex: 1,
+    optionExplanations: [
+      "Rayzerin içərisində təzyiq qalxsaydı, onda partlama ehtimalı ola bilərdi, hərçənd ki, verilmiş şəraitdə bu qeyri-mümkündür.",
+      "Yuxarı laylardan qaz gələrkən o, divertor vasitəsilə buruqdan kənarlaşdırılır. Bu zaman rayzerin içərisinə qaz düşməsi nəticəsində oradakı hidrostatika azalır. Bu təzyiq düşməsi nəticəsində rayzerin içərisindəki və çölündəki təzyiqlər fərqi onun əzilmə təzyiqinə çata bilir. Bu isə ən təhlükəli nəticələrə apara bilər.",
+      "Qazın kənarlaşdırılması zamanı qurğunun çevrilməsi dərhal yox, müəyyən hadisələr üzündən sonradan (məsələn yanğın baş verdikdən və qurğunun konstruksiyası zəiflədikdən sonra) baş verə bilər. Belə təhlükə qrifon zamanı daha çoxdur.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda avadanlıq - divertor sistemləri zamanı əgər yuxarı laylardan qaz gələrsə və o, divertor vasitəsilə kənarlaşdırılarsa, ən tez hansı avadanlıq sıradan çıxa bilər?",
+    options: [
+      "Kompensator.",
+      "Top drayv.",
+      "Şarnirli birləşmə.",
+      "Teleskopik birləşmə.",
+    ],
+    category: "Sualtı quyular. Avadanlıq. Divertor sistemləri",
+    correctIndex: 3,
+    optionExplanations: [
+      "Düzgün cavabdan aydındır.",
+      "Düzgün cavabdan aydındır.",
+      "Düzgün cavabdan aydındır.",
+      "Teleskopik birləşmənin kipləşdiricisi konstruksiyada ən zəif elementdir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda avadanlıq - universal preventorlar zamanı Hydril GL universal preventorunun əlavə kamerası bir neçə üsulla birləşdirilə bilər. Aşağıdakı üsullardan hansı ən aşağı bağlama təzyiqi tələb edər?",
+    options: [
+      "Əlavə kamera rayzerlə birləşdirilərsə.",
+      "Əlavə kamera bağlama kamerası ilə birləşdirildikdə.",
+      "Əlavə kamera açma kamerası ilə birləşdirildikdə.",
+    ],
+    category: "Sualtı quyular. Avadanlıq. Universal preventorlar",
+    correctIndex: 1,
+    optionExplanations: [
+      "Hər iki halda bağlama funksiyasını yerinə yetirən kameraların porşenlərinin sahəsi b-dəkindən az olacaqdır.",
+      "Bu zaman bağlama funksiyasını yerinə yetirən iki kameranın porşenlərinin ümumi sahəsi daha böyük olduğundan, bağlanma üçün daha az təzyiq tələb olunur (aşağıdakı şəklə bax - image16.png).",
+      "Hər iki halda bağlama funksiyasını yerinə yetirən kameraların porşenlərinin sahəsi b-dəkindən az olacaqdır.",
+    ],
+    image: "images/image16.png",
+  },
+  {
+    question:
+      "Sualtı quyularda avadanlıq - universal preventorlar zamanı universal preventorlar haqqında aşağıdakılardan hansı doğrudur? (İki cavab)",
+    options: [
+      "Bağlı halda onların içərisində aləti yuxarı-aşağı hərəkət etdirmək (gəzdirmək) olur.",
+      "Onlar HF-nı alətin hər bir elementi ətrafında hermetik bağlaya bilir.",
+      "Onlar bağlı halda aləti quyunun dibinə endirməyə (stripinq) imkan verir.",
+      "Quyunun daxilindəki təzyiq bütün universal preventorların bağlanmasına kömək edir.",
+    ],
+    category: "Sualtı quyular. Avadanlıq. Universal preventorlar",
+    correctIndex: [0, 2],
+    optionExplanations: [
+      "Konstruksiyalarına görə universal preventorlar bağlı halda onların içərisində aləti yuxarı-aşağı hərəkət etdirməyə (gəzdirməyə) imkan verir.",
+      "Universal preventorlar balta və stabilizator kimi bir neçə elementin ətrafında bağlana bilməz.",
+      "Konstruksiyalarına görə universal preventorlar bağlı halda aləti quyunun dibinə endirməyə (stripinq) imkan verir.",
+      "Quyunun təzyiqi heç də bütün universal preventorların bağlanmasına kömək etmir. Məsələn, Cameron D universal preventorları bağlanan zaman quyunun təzyiqinin ona köməyi olmur.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda avadanlıq - universal preventorlar zamanı yüksək temperatur şəraitində neft əsaslı məhlulla qazarkən universal preventorun pakeri üçün hansı rezindən (elastomerdən) istifadə edilməlidir?",
+    options: ["Təbii rezin.", "Neopren.", "Nitril."],
+    category: "Sualtı quyular. Avadanlıq. Universal preventorlar",
+    correctIndex: 2,
+    optionExplanations: [
+      "Təbii rezin (izopren) su əsaslı məhlullar üçün istifadə olunur.",
+      "Neopren sintetik (neft) əsaslı məhlullar üçün aşağı temperaturlarda istifadə olunur.",
+      "Prevetorların rezin elementlərinin (elastomer materiallarının) seçilməsi işlədilən məhlulun tipindən (su və ya sintetik əsaslı) və mühitin temperatur rejimindən asılıdır. Əgər işlədilən məhlul sintetik əsaslıdırsa onda aşağı temperaturlar üçün neoprendən, yuxarı temperaturlar üçün isə nitrildən istifadə etmək məsləhət görülür. Yüksək temperatur şəraitində neft əsaslı məhlulla qazarkən nitril istifadə edilməlidir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda avadanlıq - universal preventorlar zamanı API-yə görə sualtı universal preventorların maksimum bağlama vaxtı nə qədərdir? 16 3/4' 10000 psi nominal",
+    options: ["30 saniyə", "45 saniyə", "60 saniyə", "90 saniyə"],
+    category: "Sualtı quyular. Avadanlıq. Universal preventorlar",
+    correctIndex: 2,
+    optionExplanations: [
+      "Bu API normativi deyil.",
+      "Bu API normativi deyil.",
+      "16 3/4' 10000 psi nominal universal preventorun maksimum bağlama vaxtı 60 saniyədir.",
+      "Bu API normativi deyil.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda avadanlıq - universal preventorlar zamanı API-yə görə sualtı universal preventorların maksimum bağlama vaxtı nə qədərdir? 21 1/4' 5000 psi nominal",
+    options: ["30 saniyə", "45 saniyə", "60 saniyə", "90 saniyə"],
+    category: "Sualtı quyular. Avadanlıq. Universal preventorlar",
+    correctIndex: 2,
+    optionExplanations: [
+      "Bu API normativi deyil.",
+      "Bu API normativi deyil.",
+      "21 1/4' 5000 psi nominal universal preventorun maksimum bağlama vaxtı 60 saniyədir.",
+      "Bu API normativi deyil.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda avadanlıq - plaşkalı preventorlar zamanı 13 5/8' 15K (15000 psi) nominal təzyiqli (sualtı!) plaşkanın maksimum bağlanma vaxtı nə qədərdir?",
+    options: ["20 saniyə", "30 saniyə", "45 saniyə", "60 saniyə"],
+    category: "Sualtı quyular. Avadanlıq. Plaşkalı preventorlar",
+    correctIndex: 2,
+    optionExplanations: [
+      "Bu API normativi deyil.",
+      "Bu API normativi deyil.",
+      "13 5/8' 15K (15000 psi) nominal təzyiqli (sualtı!) plaşkanın maksimum bağlanma vaxtı 45 saniyədir. Bu API normatividir.",
+      "Bu API normativi deyil.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda avadanlıq - plaşkalı preventorlar zamanı plaşkalı preventorun bağlama nisbətinin düzgün tərifini seçin.",
+    options: [
+      "Pakerin sahəsinin porşenin ştokunun sahəsinə nisbəti.",
+      "Quyuağzı təzyiqin preventoru həmin təzyiqə qarşı bağlamaq üçün tələb olunan sistem təzyiqinə nisbəti.",
+      "Bağlama təzyiqinin kilidləmə təzyiqinə nisbəti.",
+    ],
+    category: "Sualtı quyular. Avadanlıq. Plaşkalı preventorlar",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhv cavabdır.",
+      "Bu, plaşkalı preventorun bağlama nisbətinin düzgün tərifidir. Quyuağzı təzyiqin preventoru həmin təzyiqə qarşı bağlamaq üçün tələb olunan sistem təzyiqinə nisbəti.",
+      "Səhv cavabdır.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda avadanlıq - plaşkalı preventorlar zamanı plaşkalı preventorlar haqqında aşağıdakı ifadə doğru, yoxsa səhvdir: Bütün plaşkaların kilidləri (fiksator) vardır.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Sualtı quyular. Avadanlıq. Plaşkalı preventorlar",
+    correctIndex: 0,
+    optionExplanations: [
+      "Konstruksiyasına görə bütün plaşkaların kilidləri (fiksatorları) olmalıdır.",
+      "Səhvdir. Bütün plaşkaların kilidləri vardır.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda avadanlıq - plaşkalı preventorlar zamanı plaşkalı preventorlar haqqında aşağıdakı ifadə doğru, yoxsa səhvdir: Kilidləmə mexanizmləri (kilidlər) plaşkaların bağlanma təzyiqini artırır.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Sualtı quyular. Avadanlıq. Plaşkalı preventorlar",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhvdir. Kilidlər ancaq plaşkaları hidravlikada problemlər olduğu halda bağlı vəziyyətdə saxlayır. Onlar bağlama təzyiqini artırmır.",
+      "Doğrudur. Kilidlər plaşkaların bağlanma təzyiqini artırmır.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda avadanlıq - plaşkalı preventorlar zamanı plaşkalı preventorlar haqqında aşağıdakı ifadə doğru, yoxsa səhvdir: Əgər hidravlika sıradan çıxarsa kilidlər plaşkanı bağlı vəziyyətdə saxlayır.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Sualtı quyular. Avadanlıq. Plaşkalı preventorlar",
+    correctIndex: 0,
+    optionExplanations: [
+      "Kilidlər ancaq plaşkaları hidravlikada problemlər olduğu halda bağlı vəziyyətdə saxlayır.",
+      "Səhvdir. Kilidlər hidravlika sıradan çıxarsa plaşkanı bağlı vəziyyətdə saxlayır.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda avadanlıq - plaşkalı preventorlar zamanı plaşkalı preventorlar haqqında aşağıdakı ifadə doğru, yoxsa səhvdir: Aləti bütün boru plaşkalarından asmaq olur.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Sualtı quyular. Avadanlıq. Plaşkalı preventorlar",
+    correctIndex: 0,
+    optionExplanations: [
+      "Aləti istər bir ölçüyə hesablanmış plaşkalardan, istərsə də universal plaşkalardan asmaq olar. Lakin bu zaman universal plaşkalardan daha az yük asmaq olur.",
+      "Səhvdir. Aləti bütün boru plaşkalarından asmaq olar.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda avadanlıq - plaşkalı preventorlar zamanı plaşkalı preventorlar haqqında aşağıdakı ifadə doğru, yoxsa səhvdir: Plaşkalar konstruksiyasına görə təzyiqi həm yuxarıdan, həm də aşağıdan saxlaya bilməlidir.",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Sualtı quyular. Avadanlıq. Plaşkalı preventorlar",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhvdir. Plaşkalar konstruksiyasına görə təzyiqi ancaq aşağıdan saxlaya bilməlidir.",
+      "Doğrudur. Plaşkalar konstruksiyasına görə təzyiqi ancaq aşağıdan saxlaya bilməlidir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda avadanlıq - boğma və ştuser xəttlərinin əsas (yan çıxış) siyirtmələri zamanı qazma zamanı boğma və ştuser xəttlərinin əsas siyirtmələri hansı vəziyyətdə olmalıdır?",
+    options: ["Açıq", "Bağlı"],
+    category:
+      "Sualtı quyular. Avadanlıq. Boğma və ştuser xəttlərinin əsas (yan çıxış) siyirtmələri",
+    correctIndex: 1,
+    optionExplanations: [
+      "Düzgün cavabdan aydındır. Qazma əməliyyatları gedərkən quyunun bağlanması zamanı qəbul edilmiş metoddan asılı olaraq (sərt və ya yumşaq) 3 əsas avadanlıq (preventorlar, əsas siyirtmələr və ştuserlər) müəyyən şəkildə nizamlanır. Preventorların açıq qalması hər bir metodun tələbidir. Çünki onlar bağlanarsa normal qazma əməliyyatları aparıla bilməz. Ştuserin vəziyyəti yumşaq bağlanan metodlar üçün açıq, sərt bağlanan metodu üçün bağlı olmalıdır. Yan çıxış siyirtmələrinin vəziyyəti hər bir metod üçün bağlı olmalıdır.",
+      "Qazma əməliyyatları gedərkən quyunun bağlanması zamanı qəbul edilmiş metoddan asılı olaraq (sərt və ya yumşaq) 3 əsas avadanlıq (preventorlar, əsas siyirtmələr və ştuserlər) müəyyən şəkildə nizamlanır. Preventorların açıq qalması hər bir metodun tələbidir. Çünki onlar bağlanarsa normal qazma əməliyyatları aparıla bilməz. Ştuserin vəziyyəti yumşaq bağlanan metodlar üçün açıq, sərt bağlanan metodu üçün bağlı olmalıdır. Yan çıxış siyirtmələrinin vəziyyəti hər bir metod üçün bağlı olmalıdır.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda avadanlıq - boğma və ştuser xəttlərinin əsas (yan çıxış) siyirtmələri zamanı Cameron AF tipli siyirtmələr nəyin köməyilə bağlanır?",
+    options: [
+      "Dəniz suyunun hidrostatikasının.",
+      "Ancaq hidravlik təzyiqin.",
+      "Mexaniki kilidlərin.",
+      "Yay və xəttlərdəki təzyiqin.",
+    ],
+    category:
+      "Sualtı quyular. Avadanlıq. Boğma və ştuser xəttlərinin əsas (yan çıxış) siyirtmələri",
+    correctIndex: 3,
+    optionExplanations: [
+      "Bunlar konstruksiyaya görə nəzərdə tutulmayıb.",
+      "Bunlar konstruksiyaya görə nəzərdə tutulmayıb.",
+      "Bunlar konstruksiyaya görə nəzərdə tutulmayıb.",
+      "Cameron AF tipli siyirtmələr yay və xəttlərdəki təzyiqin köməyilə bağlanır. Bu onun konstruktiv xüsusiyyətidir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda avadanlıq - idarəetmə sistemləri zamanı sualtı preventorların pilot idarəetmə sisteminin üç funksiyasını göstərin.",
+    options: [
+      "SPM klapanların açılması",
+      "Təzyiq tənzimləyicilərinin (requlyatorlarının) nizamlanması (müəyyən təzyiqə)",
+      "Plaşkaların bağlanması",
+      "Təzyiq tənzimləyicilərinin çıxışındakı həqiqi təzyiqin panellərə və stansiyaya verilməsi",
+    ],
+    category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
+    correctIndex: [0, 1, 3],
+    optionExplanations: [
+      "Pilot idarəetmə sistemindən istifadə edərkən seçilmiş kollektorda işçi təzyiq funksiyadan asılı olaraq (universal preventor üçün 600-1500 psi, qalan funksiyalar üçün 1500 psi-a qədər) endirilərək uyğun SPM-lərə ötürülür və onların içərisində saxlanılır. Hər bir funksiya üçün biri onu açmaq, digəri bağlamaq üçün olmaqla iki SPM vardır. Bağlama düyməsini basdıqda pilot sistemindən verilən təzyiq uyğun SPM-i açır və işçi maye müvafiq bağlama kamerasına gedərək onu bağlayır. Bu pilot idarəetmə sisteminin iş prinsipidir.",
+      "Yerüstü quyulardan fərqli olaraq sualtı quyularda təzyiq tənzimləyiciləri (requlyatorlar) kollektorlarda, dənizin dibindədir. Ona görə də onlara yaxınlaşaraq, manifoldun və ya universal preventorun bağlama təzyiqini dəyişmək olmur. Bunun üçün yenə də pilot sistemindən istifadə olunur (akkumulyator stansiyasındakı və ya distansion panellərdəki müvafiq düymə, əlcək və s. vasitəsilə təzyiqləri dəyişirlər).",
+      "Plaşkalı preventoru bağlamaq və ümumiyyətlə hər hansı funksiyanı yerinə yetirmək üçün ancaq işçi sistemdən istifadə olunur. Pilot sistemi bunun üçün deyil.",
+      "Bunu konkret misalla izah edək. Tutaq ki, əməliyyatlar universal preventorun bağlama təzyiqini 700 psi-ə düşməsini tələb edir. Biz qazma meydançasındakı paneldə tənzimləyicinin əlcəyini buraraq onu 700 psi ədədinin üzərinə qoyuruq. Bu zaman biz ancaq tənzimləyiciyə 'deyirik' ki, o universal preventorun təzyiqini 700 psi-ya qədər azaltsın. Amma bilmirik ki, o bunu yerinə yetirdi, yoxsa yox. Tənzimləyicinin verilmiş komandanı yerinə yetirib-yetirmədiyini bilmək üçün yenə də pilot sistemindən istifadə olunur. Tənzimləyicinin çıxış xətti üzərində təzyiq sensoru (ötürücüsü) quraşdırılır və bu xəttdəki həqiqi təzyiq pilot sisteminin köməyilə nəzarət üçün yuxarıya, preventor stansiyasına ötürülür.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda avadanlıq - idarəetmə sistemləri zamanı sualtı preventorun pilot sistemi səthə çıxışı olan qapalı sistemdir. Düzdür/Səhvdir",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
+    correctIndex: 0,
+    optionExplanations: [
+      "İstifadə zamanı pilot sistemindən maye itirilmir. İşlənmiş maye səthə yerləşdirilmiş rezervuara qayıdır.",
+      "Səhvdir. Pilot sistemi səthə çıxışı olan qapalı sistemdir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda avadanlıq - idarəetmə sistemləri zamanı normal halda sualtı preventorların idarəetmə sistemində hidravlik maye kimi aşağıdakılardan hansı işlədilir?",
+    options: [
+      "Neft",
+      "Duzlu su",
+      "Metanol",
+      "Qlikol və lubricator qarışıqlı şirin su",
+    ],
+    category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
+    correctIndex: 3,
+    optionExplanations: [
+      "Səhv cavabdır.",
+      "Səhv cavabdır.",
+      "Səhv cavabdır.",
+      "Normal halda sualtı preventorların idarəetmə sistemində hidravlik maye kimi qlikol və lubricator qarışıqlı şirin su işlədilir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda avadanlıq - idarəetmə sistemləri zamanı göndərilən pilot siqnalı/təzyiqi ancaq seçimli kollektora verilir. Düzdür/Səhvdir",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhvdir. Pilot sistemdən siqnal göndərilərkən o, hər iki kollektora göndərilir və onların hər birindəki uyğun SPM-i açır. Amma işçi maye təzyiq altında ancaq seçilmiş kollektorda olduğundan, funksiya da həmin kollektordakı təzyiqlə yerinə yetirilir.",
+      "Doğrudur. Pilot siqnalı hər iki kollektora göndərilir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda avadanlıq - idarəetmə sistemləri zamanı işçi təzyiq (siqnal) ancaq seçilmiş kollektora gedir. Düzdür/Səhvdir",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
+    correctIndex: 0,
+    optionExplanations: [
+      "Pilot idarəetmə sisteminin istifadə olunduğu preventorlarda işçi təzyiq ancaq bir kollektora verilir. Bu 'kollektor seçimi' keçiricisi vasitəsilə həyata keçirilir. Bu keçirici 'sarı' vəziyyətindədirsə təzyiq ancaq sarı kollektora, 'göy' vəziyyətindədirsə ancaq göy kollektora verilir.",
+      "Səhvdir. İşçi təzyiq ancaq seçilmiş kollektora gedir.",
+    ],
+  },
+  {
+    question:
+      "Sualtı quyularda avadanlıq - idarəetmə sistemləri zamanı məkik klapanlar (shuttle valves) işçi sistemi pilot sistemindən ayırmaq üçündür. Düzdür/Səhvdir",
+    options: ["Doğrudur", "Səhvdir"],
+    category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhvdir. Məkik klapanın vəzifəsi bir kollektoru o birindən ayırmaqdır (şəklə baxaq)[image17.png]. Burada məkik klapanın bir konstruksiyasının sxematik quruluşu göstərilmişdir. Təsəvvür edək ki, bu preventorlardan birinin bağlama xəttinin üstündəki klapandır. Sol və sağ tərəflərdə uyğun olaraq sarı və göy kollektorlardan gələn işçi xəttlər göstərilmişdir. Hal-hazırda sarı kollektor işləyir. Ona görə məkik sağ tərəfə hərəkət etmiş və göy kollektordan gələn girişi bağlamışdır. Sarı kollektordan gələn işçi maye aşağı, preventorun bağlama kamerasına gedərək onu bağlayır. Göründüyü kimi onun pilot sistemlə heç bir əlaqəsi yoxdur.",
+      "Doğrudur. Məkik klapanlar işçi sistemi pilot sistemindən ayırmaq üçün deyil, bir kollektoru digərindən ayırmaq üçündür.",
+    ],
+    image: "images/image17.png",
+  },
+  {
+    question:
+      "Sualtı quyularda avadanlıq - idarəetmə sistemləri zamanı universal preventor bağlı vəziyyətdən sonra neytral vəziyyətə qoyulmuşdur. Aşağıdakılardan hansı doğrudur? (İki cavab)",
+    options: [
+      "Preventoru nə açıq, nə də bağlı vəziyyətdə saxlayan işçi təzyiq yoxdur.",
+      "İşçi təzyiq hələ də onu bağlı vəziyyətdə saxlayır.",
+      "Paneldəki işıqların hamısı sönmüş olacaqdır.",
+      "'Yaddaş funksiyası' həm bağlı, həm də neytral vəziyyəti göstərən işıqları yana-yana saxlayacaqdır.",
+    ],
+    category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
+    correctIndex: [0, 3],
+    optionExplanations: [
+      "Sualtı preventor sistemlərində istifadə olunan 4-yollu 3-vəziyyətli klapanlar neytral vəziyyətə qoyulduqda bağlama və açma xətlərinin hər ikisi çıxış xətti ilə birləşir. Yəni onların heç birində təzyiq olmur. Ona görə də preventoru nə açıq, nə də bağlı vəziyyətdə saxlayan işçi təzyiq olmur.",
+      "Sualtı sistemlərin distansion panellərində 4-yollu 3-vəziyyətli klapanların vəziyyətini göstərən 3 işıq olur. Qırmızı və yaşıl işıqlar onun bağlı və açıq vəziyyətlərini göstərir. İstifadəçi şirkətin qaydalarından asılı olaraq yaşıl işıq açıq, qırmızı isə bağlı və ya əksinə göstərə bilər. Bunlardan başqa klapanın neytral vəziyyətini göstərən üçüncü, narıncı işıq da vardır. Bu işıqların bir xüsusiyyəti ondan ibarətdir ki, hər hansı preventoru, məsələn, 'qırmızı' vəziyyətindən 'narıncı' (neytral) vəziyyətə keçirərkən narıncı işıqla bərabər, qırmızı işıq yanmaqda davam edir. Bu onun üçündür ki, panelə baxan kimi preventorun neytraldan əvvəl hansı vəziyyətdə olduğu bilinsin.",
+      "Paneldəki işıqların hamısı sönməz. Çünki 'yaddaş funksiyası' sayəsində əvvəlki vəziyyətin işığı (bu halda bağlı vəziyyətin işığı) yanmaqda davam edir. Yalnız neytral vəziyyəti göstərən narıncı işıq da yanır.",
+      "'Yaddaş funksiyası' həm bağlı, həm də neytral vəziyyəti göstərən işıqları yana-yana saxlayacaqdır. Bu, panelə baxan kimi preventorun neytraldan əvvəl hansı vəziyyətdə olduğunu göstərir.",
+    ],
+  },
+  {
+    question:
+      "API normativlərinə görə qazma əməliyyatı zamanı universal preventor hansı rəngdə işıqla göstərilməlidir?",
+    options: ["Narıncı", "Yaşıl", "Göy", "Sarı", "Qırmızı"],
+    category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
+    correctIndex: 1,
+    optionExplanations: [
+      "Bu, API normativi deyil. Universal preventor üçün bu rəng düzgün deyil.",
+      "Universal preventor - Yaşıl. Bu, API-nin normatividir.",
+      "Bu, API normativi deyil. Universal preventor üçün bu rəng düzgün deyil.",
+      "Bu, API normativi deyil. Universal preventor üçün bu rəng düzgün deyil.",
+      "Bu, API normativi deyil. Universal preventor üçün bu rəng düzgün deyil.",
+    ],
+  },
+  {
+    question:
+      "API normativlərinə görə qazma əməliyyatı zamanı plaşkalar hansı rəngdə işıqla göstərilməlidir?",
+    options: ["Narıncı", "Yaşıl", "Göy", "Sarı", "Qırmızı"],
+    category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
+    correctIndex: 1,
+    optionExplanations: [
+      "Bu, API normativi deyil. Plaşkalar üçün bu rəng düzgün deyil.",
+      "Plaşkalar - Yaşıl. Bu, API-nin normatividir.",
+      "Bu, API normativi deyil. Plaşkalar üçün bu rəng düzgün deyil.",
+      "Bu, API normativi deyil. Plaşkalar üçün bu rəng düzgün deyil.",
+      "Bu, API normativi deyil. Plaşkalar üçün bu rəng düzgün deyil.",
+    ],
+  },
+  {
+    question:
+      "API normativlərinə görə qazma əməliyyatı zamanı hidromuftalar hansı rəngdə işıqla göstərilməlidir?",
+    options: ["Narıncı", "Yaşıl", "Göy", "Sarı", "Qırmızı"],
+    category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
+    correctIndex: 1,
+    optionExplanations: [
+      "Bu, API normativi deyil. Hidromuftalar üçün bu rəng düzgün deyil.",
+      "Hidromuftalar - Yaşıl. Bu, API-nin normatividir.",
+      "Bu, API normativi deyil. Hidromuftalar üçün bu rəng düzgün deyil.",
+      "Bu, API normativi deyil. Hidromuftalar üçün bu rəng düzgün deyil.",
+      "Bu, API normativi deyil. Hidromuftalar üçün bu rəng düzgün deyil.",
+    ],
+  },
+  {
+    question:
+      "API normativlərinə görə qazma əməliyyatı zamanı kollektorların kilidləri hansı rəngdə işıqla göstərilməlidir?",
+    options: ["Narıncı", "Yaşıl", "Göy", "Sarı", "Qırmızı"],
+    category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
+    correctIndex: 1,
+    optionExplanations: [
+      "Bu, API normativi deyil. Kollektorların kilidləri üçün bu rəng düzgün deyil.",
+      "Kollektorların kilidləri - Yaşıl. Bu, API-nin normatividir.",
+      "Bu, API normativi deyil. Kollektorların kilidləri üçün bu rəng düzgün deyil.",
+      "Bu, API normativi deyil. Kollektorların kilidləri üçün bu rəng düzgün deyil.",
+      "Bu, API normativi deyil. Kollektorların kilidləri üçün bu rəng düzgün deyil.",
+    ],
+  },
+  {
+    question:
+      "API normativlərinə görə qazma əməliyyatı zamanı boğma və ştuser xəttlərinin əsas siyirtmələri hansı rəngdə işıqla göstərilməlidir?",
+    options: ["Narıncı", "Yaşıl", "Göy", "Sarı", "Qırmızı"],
+    category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
+    correctIndex: 1,
+    optionExplanations: [
+      "Bu, API normativi deyil. Boğma və ştuser xəttlərinin əsas siyirtmələri üçün bu rəng düzgün deyil.",
+      "Boğma və ştuser xəttlərinin əsas siyirtmələri - Yaşıl. Bu, API-nin normatividir.",
+      "Bu, API normativi deyil. Boğma və ştuser xəttlərinin əsas siyirtmələri üçün bu rəng düzgün deyil.",
+      "Bu, API normativi deyil. Boğma və ştuser xəttlərinin əsas siyirtmələri üçün bu rəng düzgün deyil.",
+      "Bu, API normativi deyil. Boğma və ştuser xəttlərinin əsas siyirtmələri üçün bu rəng düzgün deyil.",
+    ],
+  },
+  {
+    question:
+      "API normativlərinə görə qazma əməliyyatı zamanı seçilmiş kollektor hansı rəngdə işıqla göstərilməlidir?",
+    options: ["Narıncı", "Yaşıl", "Göy", "Sarı", "Qırmızı"],
+    category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
+    correctIndex: 2,
+    optionExplanations: [
+      "Bu, API normativi deyil. Seçilmiş kollektor üçün bu rəng düzgün deyil.",
+      "Bu, API normativi deyil. Seçilmiş kollektor üçün bu rəng düzgün deyil.",
+      "Seçilmiş kollektor - Göy/Sarı. Bu, API-nin normatividir.",
+      "Bu, API normativi deyil. Seçilmiş kollektor üçün bu rəng düzgün deyil.",
+      "Bu, API normativi deyil. Seçilmiş kollektor üçün bu rəng düzgün deyil.",
+    ],
+    extraNote:
+      "Seçilmiş kollektorun rəngi Göy/Sarıdır. Bu, istifadə olunan kollektorun rəngindən asılıdır (göy və ya sarı kollektor).",
+  },
+  {
+    question:
+      "Sualtı quyularda avadanlıq - idarəetmə sistemləri zamanı sualtı preventorlarda plaşkaların 3-vəziyyətli 4-yollu klapanları hansı tipə aiddir?",
+    options: [
+      "Blok vəziyyətində (Neytral vəziyyətdə) təzyiqi buraxan selector tipli klapan.",
+      "Blok vəziyyətində (Neytral vəziyyətdə) təzyiqi buraxan manipulyator tipli klapan.",
+      "Blok vəziyyətində (Neytral vəziyyətdə) təzyiqi saxlayan selector tipli klapan.",
+      "Blok vəziyyətində (Neytral vəziyyətdə) təzyiqi saxlayan manipulyator tipli klapan.",
+    ],
+    category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhv cavabdır. Selector tipli klapanlar yerüstü quyularda istifadə olunur və blok vəziyyətində təzyiqi saxlayır.",
+      "Preventorların idarəetmə sistemlərində istifadə olunan 4-yollu 3-vəziyyətli klapanlar, selector və manipulyator tipli olurlar. Selektor tipli klapanlar yerüstü quyularda, manipulyator tiplilər isə sualtı quyularda işlənir. Hər iki tipin iş prinsipini izah edək. Aşağıdakı şəkillərə baxaq. Şəkil A-da selector klapanın iş prinsipi göstərilmişdir (YERÜSTÜ SİSTEMLƏR!). [image18.png]. Bu klapan bağlı vəziyyətə qoyularkən işçi maye təzyiq altında girişdən bağlama xəttinə gedir. Bu zaman klapanın açma xətti çıxış xətti ilə birləşir və açma xəttindəki maye bu yolla rezervuara qayıdır. Klapan açıq vəziyyətə qoyularkən təzyiq açma xəttinə verilir. Bu zaman bağlama xətti çıxışla birləşir və oradakı maye rezervuara qayıdır. Blok vəziyyətinə qoyulduqda isə giriş, açma və bağlama xəttləri bağlanır. Yalnız çıxış xətti rezervuara açıq qalır. Şəkil B-də manipulyator klapanın iş prinsipi göstərilmişdir (SUALTI SİSTEMLƏR!). [image19.png]. Bu klapanlar açıq və bağlı vəziyyətə qoyulduqda yollar selector klapanlardakı kimi birləşir. Blok vəziyyətinə qoyulduqda isə fərqli vəziyyət alınır: açma və bağlama xəttləri çıxış xətti ilə birləşir və onlardan qayıdan maye SPM klapanlardan çıxaraq dənizə tökülür. Giriş xətti isə bağlanır. Göründüyü kimi burada təzyiq ancaq giriş xəttində qalır.",
+      "Səhv cavabdır. Selector tipli klapanlar yerüstü quyularda istifadə olunur, sualtı quyularda isə manipulyator tipli klapanlar istifadə olunur.",
+      "Səhv cavabdır. Sualtı quyularda manipulyator tipli klapanlar blok vəziyyətində təzyiqi saxlamır, buraxır.",
+    ],
+    images: ["images/image18.png", "images/image19.png"],
+  },
+  {
+    question:
+      "Sualtı quyularda avadanlıq - sualtı akkumulyatorlar zamanı preventor stansiyasındakı akkumulyatorların normal ilkin yükləmə təzyiqi 1000 psi-dır. Əgər rayzerin uzunluğu 2000 fut, dəniz suyunun qradienti 0,45 psi/fut – dursa, preventorun üzərində yerləşdirilmiş akkumulyator balonlarının ilkin yükləmə təzyiqi nə qədər olmalıdır?",
+    options: ["1000 psi", "1450 psi", "1900 psi", "2000 psi"],
+    category: "Sualtı quyular. Avadanlıq. Sualtı akkumulyatorlar",
+    correctIndex: 2,
+    optionExplanations: [
+      "Bu, yalnız normal ilkin yükləmə təzyiqidir, dəniz suyunun hidrostatikası nəzərə alınmayıb.",
+      "Səhv hesablamanın nəticəsidir.",
+      "Preventorun üzərinə yerləşdirilmiş (avtonom) akkumulyatorların ilkin yükləmə təzyiqi dəniz suyunun hidrostatikası qədər çox olmalıdır. Ona görə də axtarılan təzyiq: 1000 + 2000 × 0,45 = 1000 + 900 = 1900 psi.",
+      "Səhv hesablamanın nəticəsidir.",
+    ],
+  },
+  {
+    question:
+      "Preventor stansiyasının verilmiş sxeminə görə avadanlıqların nömrələrini qeyd edin:",
+    category: "Yerüstü quyular. Avadanlıq",
+    questionType: "diagram-labeling",
+    image: "images/image20.png",
+    items: [
+      { id: 1, label: "Elektrik nasosu", correctAnswer: "10" },
+      { id: 2, label: "Akkumulyatorun buraxıcı klapanı", correctAnswer: "18" },
+      {
+        id: 3,
+        label: "Elektrik nasosunun birtərəfli klapanı",
+        correctAnswer: "15",
+      },
+      {
+        id: 4,
+        label: "Manifold təzyiqinin tənzimləyicisi (requlyatoru)",
+        correctAnswer: "20",
+      },
+      {
+        id: 5,
+        label: "Akkumulyatorların ayırıcı siyirtməsi",
+        correctAnswer: "16",
+      },
+      {
+        id: 6,
+        label: "Təzyiq sensorları (ötürücüləri)",
+        correctAnswer: "31, 32, 33",
+      },
+      { id: 7, label: "Akkumulyatorlar (balonlar)", correctAnswer: "17" },
+      {
+        id: 8,
+        label: "Universal preventorun təzyiqinin tənzimləyicisi",
+        correctAnswer: "27",
+      },
+      { id: 9, label: "3 vəziyyətli 4 yollu klapanlar", correctAnswer: "22" },
+      { id: 10, label: "Pnevmatik nasos", correctAnswer: "6" },
+      {
+        id: 11,
+        label: "Akkumulyatorun təzyiqinin manometri",
+        correctAnswer: "28",
+      },
+      {
+        id: 12,
+        label: "Universal preventorun təzyiqinin manometri",
+        correctAnswer: "30",
+      },
+      { id: 13, label: "Manifold təzyiqinin manometri", correctAnswer: "29" },
+      {
+        id: 14,
+        label: "Elektrik nasosunun qoşma/ayırma relesi (kontakt manometri)",
+        correctAnswer: "11",
+      },
+      {
+        id: 15,
+        label: "Pnevmatik nasosun qoşma/ayırma relesi (kontakt manometri)",
+        correctAnswer: "4",
+      },
+      { id: 16, label: "Baypas klapan", correctAnswer: "23" },
+      { id: 17, label: "Stansiya/Panel çeviricisi", correctAnswer: "26" },
     ],
   },
 ];
