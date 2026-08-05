@@ -239,7 +239,7 @@ button {
   min-width: 0;
   max-width: 1000px;
   padding: 10px 8px;
-  background: var(--accent);
+  background: rgb(94, 190, 70);
   border-radius: 15px;
 }
 .topbar {
