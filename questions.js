@@ -274,7 +274,7 @@ const questions = [
   },
   {
     question:
-      "Qaldırma zamanı: Ağır paçkanın həcmi = 20 bbls, Ağır paçkanın sıxlığı = 12 ppg, Məhlulun sıxlığı = 10 ppg. Əgər ağır paçka vurularkən alətin içində məhlulun səviyyəsi 200 fut düşürsə, onda bu quyudibi təzyiqə necə təsir edər?",
+      "Qaldırma zamanı: \nAğır paçkanın həcmi = 20 bbls, \nAğır paçkanın sıxlığı = 12 ppg, \nMəhlulun sıxlığı = 10 ppg. \nƏgər ağır paçka vurularkən alətin içində məhlulun səviyyəsi 200 fut düşürsə, onda bu quyudibi təzyiqə necə təsir edər?",
     options: [
       "Quyudibi təzyiq 21 psi azalar.",
       "Quyudibi təzyiq 1000 psi artar.",
@@ -2463,6 +2463,115 @@ const questions = [
   },
   {
     question:
+      "Preventor stansiyasının verilmiş sxeminə görə avadanlıqların nömrələrini qeyd edin:",
+    category: "Yerüstü quyular. Avadanlıq",
+    questionType: "diagram-labeling",
+    image: "images/image20.png",
+    items: [
+      { id: 1, label: "Elektrik nasosu", correctAnswer: "10" },
+      { id: 2, label: "Akkumulyatorun buraxıcı klapanı", correctAnswer: "18" },
+      {
+        id: 3,
+        label: "Elektrik nasosunun birtərəfli klapanı",
+        correctAnswer: "15",
+      },
+      {
+        id: 4,
+        label: "Manifold təzyiqinin tənzimləyicisi (requlyatoru)",
+        correctAnswer: "20",
+      },
+      {
+        id: 5,
+        label: "Akkumulyatorların ayırıcı siyirtməsi",
+        correctAnswer: "16",
+      },
+      {
+        id: 6,
+        label: "Təzyiq sensorları (ötürücüləri)",
+        correctAnswer: "31, 32, 33",
+      },
+      { id: 7, label: "Akkumulyatorlar (balonlar)", correctAnswer: "17" },
+      {
+        id: 8,
+        label: "Universal preventorun təzyiqinin tənzimləyicisi",
+        correctAnswer: "27",
+      },
+      { id: 9, label: "3 vəziyyətli 4 yollu klapanlar", correctAnswer: "22" },
+      { id: 10, label: "Pnevmatik nasos", correctAnswer: "6" },
+      {
+        id: 11,
+        label: "Akkumulyatorun təzyiqinin manometri",
+        correctAnswer: "28",
+      },
+      {
+        id: 12,
+        label: "Universal preventorun təzyiqinin manometri",
+        correctAnswer: "30",
+      },
+      { id: 13, label: "Manifold təzyiqinin manometri", correctAnswer: "29" },
+      {
+        id: 14,
+        label: "Elektrik nasosunun qoşma/ayırma relesi (kontakt manometri)",
+        correctAnswer: "11",
+      },
+      {
+        id: 15,
+        label: "Pnevmatik nasosun qoşma/ayırma relesi (kontakt manometri)",
+        correctAnswer: "4",
+      },
+      { id: 16, label: "Baypas klapan", correctAnswer: "23" },
+      { id: 17, label: "Stansiya/Panel çeviricisi", correctAnswer: "26" },
+    ],
+  },
+  {
+    question:
+      "Qazmaçının distansion panelinin verilmiş sxemi əsasında: Dörd manometrdə normal təzyiq nə qədər olmalıdır?",
+    category: "Yerüstü quyular. Avadanlıq",
+    questionType: "diagram-labeling",
+    image: "images/image21.png",
+    items: [
+      { id: 1, label: "No 1 (akkumulyator(psi))", correctAnswer: "3000" },
+      { id: 2, label: "No 2 (hava(psi))", correctAnswer: "90-130" },
+      { id: 3, label: "No 3 (manifold(psi))", correctAnswer: "1500" },
+      { id: 4, label: "No 4 (universal(psi))", correctAnswer: "600-1500" },
+    ],
+  },
+  {
+    question:
+      "Qazmaçının distansion panelinin verilmiş sxemi əsasında: Əgər No 2 sıfır göstərirsə, onda aşağıdakılardan hansı doğrudur?",
+    category: "Yerüstü quyular. Avadanlıq",
+    image: "images/image21.png",
+    options: [
+      "Universal preventoru bu paneldən bağlamaq olar.",
+      "Bu paneldən drossel və boğma xəttlərinin hidravlik əsas siyirtmələrini (HCR) açıb-bağlamaq olar.",
+      "Preventorun heç bir funksiyası bu paneldən yerinə yetirilə bilməz.",
+      "Bu paneldən preventorun bütün funksiyalarını açıb-bağlamaq olar.",
+    ],
+    correctIndex: 2,
+    optionExplanations: [
+      "Səhvdir — panel pnevmatikdir, hava təzyiqi (No 2) sıfırdırsa, heç bir funksiya işləməz.",
+      "Səhvdir — panel pnevmatikdir, hava təzyiqi (No 2) sıfırdırsa, heç bir funksiya işləməz.",
+      "Düzgün cavabdır. Bu, pnevmatik distansion panel olduğu üçün bütün funksiyalar ancaq buruğun hava sistemində təzyiq olduqda işləyə bilir. İki nömrəli manometr həmin təzyiqi göstərir. Burada təzyiq yoxdursa, bu paneldən heç bir funksiyanı yerinə yetirmək olmaz.",
+      "Səhvdir — panel pnevmatikdir, hava təzyiqi (No 2) sıfırdırsa, heç bir funksiya işləməz.",
+    ],
+  },
+  {
+    question:
+      "Qazmaçının distansion panelinin verilmiş sxemi əsasında: Universal preventor bağlandıqda hansı iki manometrdə təzyiqlərin düşməsi gözlənilir?",
+    category: "Yerüstü quyular. Avadanlıq",
+    image: "images/image21.png",
+    options: ["1 & 2", "2 & 4", "3 & 4", "1 & 4", "3 & 2"],
+    correctIndex: 3,
+    optionExplanations: [
+      "1 nömrəli manometrdə təzyiq düşməlidir, amma 2 nömrəli manometrdə (qurğunun hava sistemində) təzyiq düşməməlidir. Buna səbəb odur ki, paneldən istifadə zamanı sərf olunan hava buruq sistemindəki havanın həcminin olduqca az bir hissəsini təşkil edir.",
+      "Yenə də 2 nömrəli manometrdə təzyiq düşməməlidir.",
+      "3 nömrəli manometrdə təzyiq düşməməlidir.",
+      "Hər hansı funksiya yerinə yetirilərsə maye sərf olunur və bu maye akkumulyatordan götürülür. Ona görə də akkumulyatorun təzyiqi düşməlidir (manometr nömrə 1). Bu sualda universal preventor bağlandığı üçün universal preventorun xəttində də təzyiq düşməlidir (manometr nömrə 4).",
+      "Nə 3, nə də 2 nömrəli manometrdə təzyiq düşməməlidir.",
+    ],
+  },
+  {
+    question:
       "Balonlarda hidravlik fluidin təzyiq altında saxlanmasının səbəbləri hansılardır? (İki cavab)",
     options: [
       "Preventorun bağlanma vaxtının tezləşdirilməsi (qısaldılması).",
@@ -3031,6 +3140,23 @@ const questions = [
     ],
   },
   {
+    question: "Divertorun hissələrinin nömrələrini yazın.\n[image22.png]",
+    category: "Yerüstü quyular. Avadanlıq",
+    questionType: "diagram-labeling",
+
+    items: [
+      { id: 1, label: "Xarici korpus", correctAnswer: "9" },
+      { id: 2, label: "Divertorun kilidləri", correctAnswer: "5" },
+      { id: 3, label: "Axın xətti (quyudan)", correctAnswer: "6" },
+      { id: 4, label: "İdarəetmə bloku (Operating block)", correctAnswer: "1" },
+      { id: 5, label: "Axın xəttinin kipgəcləri", correctAnswer: "7" },
+      { id: 6, label: "Daxili pakerin kilidləri", correctAnswer: "2" },
+      { id: 7, label: "Aktiv/Xarici paker", correctAnswer: "4" },
+      { id: 8, label: "Daxili paker", correctAnswer: "3" },
+      { id: 9, label: "Divertor (daxili korpus)", correctAnswer: "8" },
+    ],
+  },
+  {
     question:
       "Universal preventorlar haqqında aşağıdakı ifadə doğru, yoxsa səhvdir: Universal preventorlar quyuda alət olmadığı halda onu bağlayır.",
     options: ["Doğrudur", "Səhvdir"],
@@ -3083,6 +3209,143 @@ const questions = [
     optionExplanations: [
       "Səhvdir. Preventorların rezin elementlərinin seçilməsi işlədilən məhlulun tipindən (su və ya sintetik əsaslı) və mühitin temperatur rejimindən asılıdır. Əgər quyuda işlədilən məhlul su əsaslıdırsa, onda həm yuxarı həm də aşağı temperatur rejimləri üçün təbii rezindən (izoprendən) istifadə olunması məsləhətdir. Əgər işlədilən məhlul sintetik (neft) əsaslıdırsa onda aşağı temperaturlar üçün neoprendən, yuxarı temperaturlar üçün isə nitrildən istifadə etmək məsləhət görülür. Beləliklə bütün hallarda eyni rezindən istifadə etmək məsləhət görülmür.",
       "Doğrudur. Bütün preventorların pakerlərində həmişə eyni tip rezindən istifadə edilmir, bu, məhlulun tipindən və temperaturdan asılıdır.",
+    ],
+  },
+  {
+    question:
+      "Hydril GK universal preventorunun hissələrini müəyyən edin.\n[image23.png]",
+    category: "Yerüstü quyular. Avadanlıq",
+    questionType: "diagram-labeling",
+    items: [
+      { id: 1, label: "Açma kamerası", correctAnswer: "4" },
+      { id: 2, label: "Paker", correctAnswer: "2" },
+      { id: 3, label: "Bağlama kamerası", correctAnswer: "5" },
+      { id: 4, label: "Başlıq (yivli)", correctAnswer: "1" },
+      { id: 5, label: "Porşen", correctAnswer: "3" },
+    ],
+  },
+  {
+    question:
+      "Shaffer universal preventorunun hissələrini müəyyən edin.\n[image24.png]",
+    category: "Yerüstü quyular. Avadanlıq",
+    questionType: "diagram-labeling",
+    items: [
+      { id: 1, label: "Açma kamerası", correctAnswer: "3" },
+      { id: 2, label: "Bağlama kamerası", correctAnswer: "5" },
+      { id: 3, label: "Paker", correctAnswer: "2" },
+      { id: 4, label: "Porşen", correctAnswer: "4" },
+      { id: 5, label: "Başlıq (kilidli)", correctAnswer: "1" },
+    ],
+  },
+  {
+    question: "Cameron 'D' nin hissələrinin nömrələrini yazın.\n[image25.png]",
+    category: "Yerüstü quyular. Avadanlıq",
+    questionType: "diagram-labeling",
+    items: [
+      { id: 1, label: "Açma kamerası", correctAnswer: "5" },
+      { id: 2, label: "Bağlama kamerası", correctAnswer: "7" },
+      { id: 3, label: "(Xarici) Paker (donut)", correctAnswer: "4" },
+      { id: 4, label: "Daxili paker", correctAnswer: "3" },
+      { id: 5, label: "Porşen", correctAnswer: "6" },
+      { id: 6, label: "Başlıq (kilid)", correctAnswer: "2" },
+      { id: 7, label: "Kipgəc üçün yataq", correctAnswer: "1" },
+    ],
+  },
+  {
+    question:
+      "Hydril GL universal preventorunun hissələrini göstərin.\n[image26.png]",
+    category: "Yerüstü quyular. Avadanlıq",
+    questionType: "diagram-labeling",
+    items: [
+      { id: 1, label: "Açma kamerası", correctAnswer: "4" },
+      { id: 2, label: "Bağlama kamerası", correctAnswer: "6" },
+      { id: 3, label: "Əlavə kamera", correctAnswer: "8" },
+      { id: 4, label: "Açma kamerasının başlığı (tavanı)", correctAnswer: "3" },
+      { id: 5, label: "Paker", correctAnswer: "2" },
+      { id: 6, label: "Porşen", correctAnswer: "5" },
+      { id: 7, label: "Porşenin kipləşdiriciləri", correctAnswer: "7" },
+    ],
+  },
+  {
+    question:
+      "Cameron 'U' plaşkasının hissələrini müəyyənləşdirin.\n[image27.png]",
+    category: "Yerüstü quyular. Avadanlıq",
+    questionType: "diagram-labeling",
+    items: [
+      { id: 1, label: "Korpus", correctAnswer: "1" },
+      { id: 2, label: "İşçi silindr", correctAnswer: "6" },
+      { id: 3, label: "Qapaq", correctAnswer: "3" },
+      { id: 4, label: "Plaşka yığması", correctAnswer: "4" },
+      { id: 5, label: "Qapağın kipləşdiricisi", correctAnswer: "22" },
+      { id: 6, label: "Plaşkanı dəyişmə porşeni", correctAnswer: "9,1" },
+      { id: 7, label: "Kilidləmə boltu", correctAnswer: "8" },
+      { id: 8, label: "Aralıq flans", correctAnswer: "2" },
+      { id: 9, label: "Ştokun kipləşdiriciləri", correctAnswer: "18-21" },
+      { id: 10, label: "İşçi porşen", correctAnswer: "5" },
+      { id: 11, label: "Plaşkanı dəyişmə silindri", correctAnswer: "11" },
+    ],
+  },
+  {
+    question:
+      "Cameron kor/kəsici plaşkasının hissələrini müəyyən edin.\n[image28.png]",
+    category: "Yerüstü quyular. Avadanlıq",
+    questionType: "diagram-labeling",
+    items: [
+      { id: 1, label: "Yan pakerlər (kipləşdiricilər)", correctAnswer: "4" },
+      { id: 2, label: "Bıçağın pakeri (kipləşdiricisi)", correctAnswer: "2" },
+      { id: 3, label: "Üst/Yuxarı kipləşdirici", correctAnswer: "1" },
+      { id: 4, label: "Yuxarı plaşkanın korpusu", correctAnswer: "3" },
+      { id: 5, label: "Aşağı plaşkanın korpusu", correctAnswer: "5" },
+    ],
+  },
+  {
+    question:
+      "Cameron boru plaşkasının hissələrini müəyyən edin.\n[image29.png]",
+    category: "Yerüstü quyular. Avadanlıq",
+    questionType: "diagram-labeling",
+    items: [
+      { id: 1, label: "Ön kipləşdirici (paker, rezin)", correctAnswer: "4" },
+      { id: 2, label: "Üst/Yuxarı kipləşdirici", correctAnswer: "2" },
+      { id: 3, label: "Plaşkanın korpusu", correctAnswer: "3" },
+      {
+        id: 4,
+        label: "Kipləşdiricinin metal üzlük lövhələri",
+        correctAnswer: "1",
+      },
+    ],
+  },
+  {
+    question:
+      "Kor/kəsici Shaffer plaşkasının hissələrini müəyyən edin.\n[image30.png]",
+    category: "Yerüstü quyular. Avadanlıq",
+    questionType: "diagram-labeling",
+    items: [
+      { id: 1, label: "Yuxarı plaşkanın korpusu", correctAnswer: "1" },
+      { id: 2, label: "Aşağı plaşkanın korpusu", correctAnswer: "3" },
+      {
+        id: 3,
+        label: "Yuxarı plaşkanın kipləşdiricisi (rezini)",
+        correctAnswer: "7",
+      },
+      {
+        id: 4,
+        label: "Aşağı plaşkanın kipləşdiricisi (rezini)",
+        correctAnswer: "2",
+      },
+      { id: 5, label: "Yuxarı plaşkanın yatağı", correctAnswer: "6" },
+      { id: 6, label: "Aşağı plaşkanın yatağı", correctAnswer: "4" },
+      { id: 7, label: "Aşağı plaşkanın bıcağı", correctAnswer: "5" },
+    ],
+  },
+  {
+    question:
+      "Shaffer boru plaşkasının hissələrini müəyyən edin.\n[image31.png]",
+    category: "Yerüstü quyular. Avadanlıq",
+    questionType: "diagram-labeling",
+    items: [
+      { id: 1, label: "Yataq", correctAnswer: "3" },
+      { id: 2, label: "Plaşkanın korpusu", correctAnswer: "1" },
+      { id: 3, label: "Kipləşdirici (rezin)", correctAnswer: "2" },
     ],
   },
   {
@@ -3402,6 +3665,35 @@ const questions = [
   },
   {
     question:
+      "Şəkildə daxili preventor (birtərəfli klapan) verilmişdir. Onun hissələrini müəyyənləşdirin.\n[image32.png]",
+    category: "Yerüstü quyular. Avadanlıq",
+    questionType: "diagram-labeling",
+    items: [
+      { id: 1, label: "Klapanın yayı", correctAnswer: "8" },
+      { id: 2, label: "Klapanın ucluğu", correctAnswer: "6" },
+      { id: 3, label: "Azadedici mexanizm", correctAnswer: "3" },
+      { id: 4, label: "Klapan", correctAnswer: "7" },
+      { id: 5, label: "Klapanın yuvası", correctAnswer: "5" },
+      { id: 6, label: "Daxili preventorun aşağı korpusu", correctAnswer: "9" },
+      { id: 7, label: "Azadedici mexanizmin ştoku", correctAnswer: "2" },
+      { id: 8, label: "Daxili preventorun yuxarı korpusu", correctAnswer: "4" },
+      { id: 9, label: "Azadedici ştokun saxlayıcı bolt", correctAnswer: "1" },
+    ],
+  },
+  {
+    question: "Kürəli klapanın hissələrini müəyyənləşdirin.\n[image33.png]",
+    category: "Yerüstü quyular. Avadanlıq",
+    questionType: "diagram-labeling",
+    items: [
+      { id: 1, label: "Kürə", correctAnswer: "5" },
+      { id: 2, label: "Aşağı yuva", correctAnswer: "3" },
+      { id: 3, label: "Yuxarı yuva", correctAnswer: "4" },
+      { id: 4, label: "Korpus", correctAnswer: "1" },
+      { id: 5, label: "Açar yeri", correctAnswer: "2" },
+    ],
+  },
+  {
+    question:
       "Alətin içərisindən axın gəldiyi halda, kürəli klapanın ona birləşdirilməsi, birtərəfli klapanın birləşdirilməsindən asandır. Düzdür/Səhvdir",
     options: ["Doğrudur", "Səhvdir"],
     category: "Yerüstü quyular. Avadanlıq",
@@ -3532,6 +3824,37 @@ const questions = [
   },
   {
     question:
+      "Separatorun U- formalı borusunun içərisindəki məhlulun sıxlığı 11.3 ppg-dir.\n[image34.png]\n\nQazın vibroələklərə keçməməsi şərtilə MQS-nın içərisindəki təzyiq maksimum hansı qiyməti ala bilər (maksimal təhlükəsiz işçi təzyiq)?",
+    options: ["4,2 psi", "5,8 psi", "6,4 psi", "7,1 psi"],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 1,
+    optionExplanations: [
+      "Səhv hesablamanın nəticəsidir.",
+      "10 x 11,3 x 0,052 = 5,8 psi. Qazın vibroələklərə keçməməsi şərtilə MQS-nın içərisindəki təzyiq maksimum 5,8 psi qiymətini ala bilər.",
+      "Səhv hesablamanın nəticəsidir.",
+      "Səhv hesablamanın nəticəsidir.",
+    ],
+  },
+  {
+    question:
+      "Boğmanın verilmiş sürətində MQS-nun içərisindəki faktiki təzyiqi təyin edən aşağıdakılardan hansıdır?\n[image34.png]",
+    options: [
+      "MQS-nun diametri və hündürlüyü.",
+      "Maye tıxacın (U-şəkilli borunun) hündürlüyü və diametri.",
+      "MQS-nun quyudan gələn axın xəttindən nə qədər hündürlükdə yerləşməsi.",
+      "Çıxış xəttinin uzunluğu və diametri.",
+    ],
+    category: "Yerüstü quyular. Avadanlıq",
+    correctIndex: 3,
+    optionExplanations: [
+      "Səhv cavabdır. MQS-nun diametri və hündürlüyü onun daxilindəki təzyiqə birbaşa təsir etmir.",
+      "Səhv cavabdır. Maye tıxacın hündürlüyü və diametri deyil, çıxış xəttinin parametrləri təzyiqi müəyyən edir.",
+      "Səhv cavabdır. MQS-nun quyudan gələn axın xəttindən hündürlüyü faktiki təzyiqə təsir etmir.",
+      "Düzgün cavabdır. Çıxış xəttinin diametri və uzunluğu onun içərisində yaranan hidrodinamik müqaviməti, və beləliklə də MQS-in daxilində faktiki təzyiqi müəyyən edir.",
+    ],
+  },
+  {
+    question:
       "Drosselin/Ştuserin ümumiyyətlə preventor sistemindəki rolu nədən ibarətdir?",
     options: [
       "Fluidi məhlul çəninə yönəltməkdən.",
@@ -3582,6 +3905,100 @@ const questions = [
       "Səhv cavabdır.",
       "Səhv cavabdır.",
       "Bu API normatividir. Drosseldən sonrakı xətlərin və ya 'baypas' xəttinin minimal diametri drossel xəttinin diametri qədər olmalıdır.",
+    ],
+  },
+  {
+    question:
+      "Dövran qazma nasosu ilə aparılır. Alətin içərisi ilə quyuya vurulan məhlul qayıdarkən hidravlik (distansion) drosseldən və MQS-dan keçir. Şəklə əsasən hansı siyirtmələr açıq olmalıdır?\n[image69.png]",
+    category: "Yerüstü quyular. Avadanlıq",
+    questionType: "diagram-labeling",
+    items: [
+      { id: 1, label: "Siyirtmə nömrəsi", correctAnswer: "1" },
+      { id: 2, label: "Siyirtmə nömrəsi", correctAnswer: "3" },
+      { id: 3, label: "Siyirtmə nömrəsi", correctAnswer: "6" },
+      { id: 4, label: "Siyirtmə nömrəsi", correctAnswer: "7" },
+      { id: 5, label: "Siyirtmə nömrəsi", correctAnswer: "8" },
+      { id: 6, label: "Siyirtmə nömrəsi", correctAnswer: "9" },
+      { id: 7, label: "Siyirtmə nömrəsi", correctAnswer: "10" },
+      { id: 8, label: "Siyirtmə nömrəsi", correctAnswer: "16" },
+    ],
+  },
+  {
+    question:
+      "Dövran sement nasosu ilə aparılır. Boğma xətti ilə quyuya vurulan məhlul qayıdarkən manual drosseldən və MQS-dan keçir. Şəklə əsasən hansı siyirtmələr açıq olmalıdır?\n[image70.png]",
+    category: "Yerüstü quyular. Avadanlıq",
+    questionType: "diagram-labeling",
+    items: [
+      { id: 1, label: "Siyirtmə nömrəsi", correctAnswer: "2" },
+      { id: 2, label: "Siyirtmə nömrəsi", correctAnswer: "4" },
+      { id: 3, label: "Siyirtmə nömrəsi", correctAnswer: "5" },
+      { id: 4, label: "Siyirtmə nömrəsi", correctAnswer: "6" },
+      { id: 5, label: "Siyirtmə nömrəsi", correctAnswer: "7" },
+      { id: 6, label: "Siyirtmə nömrəsi", correctAnswer: "13" },
+      { id: 7, label: "Siyirtmə nömrəsi", correctAnswer: "14" },
+      { id: 8, label: "Siyirtmə nömrəsi", correctAnswer: "15" },
+      { id: 9, label: "Siyirtmə nömrəsi", correctAnswer: "16" },
+    ],
+  },
+
+  {
+    question: "Aşağıdakı suallara cavab verin.\n[image71.png]",
+    category: "Yerüstü quyular. Avadanlıq",
+    questionType: "diagram-labeling",
+    items: [
+      {
+        id: 1,
+        label: "a) Universal preventoru təmir etmək olarmı? (b/x)",
+        correctAnswer: "b",
+        explanation:
+          "Boğma və ştuser xəttlərinin çıxışları yuxarı plaşkalardan aşağıdır. Quyu yuxarı plaşkalarla bağlandığına və alət quyuda olduğuna görə normal dövran (yəni alətin içərisilə aşağı və ştuser xətti ilə yuxarı) mümkündür.",
+      },
+      {
+        id: 2,
+        label: 'b) 5" plaşkalar 3½" plaşkaya dəyişdirilə bilərmi? (b/x)',
+        correctAnswer: "x",
+        explanation:
+          'Alət quyuda olmadığına görə onu ancaq kor/kəsici plaşka və ya universal preventorla bağlamaq olar. Bu zaman hər iki 5" plaşka olan yer təzyiq altında qalacaqdır. Ona görə də onların heç birini açıb dəyişmək olmaz.',
+      },
+      {
+        id: 3,
+        label:
+          "c) Mühafizə kəməri başlığının çıxış siyirtmələri təmir oluna bilərmi? (b/x)",
+        correctAnswer: "x",
+        explanation:
+          "Əgər quyu universal preventorla bağlanarsa mühafizə kəməri başlığının çıxış siyirtmələri təzyiq altında qalacaqdır. Ona görə də onları təmir etmək olmayacaqdır.",
+      },
+    ],
+  },
+  {
+    question: "Aşağıdakı suallara cavab verin.\n[image72.png]",
+    category: "Yerüstü quyular. Avadanlıq",
+    questionType: "diagram-labeling",
+    items: [
+      {
+        id: 1,
+        label:
+          'a) Alət quyudadır və o, 5" plaşka ilə bağlanmışdır. Əsas hidravlik siyirtmələri (HCR) təmir etmək olarmı? (b/x)',
+        correctAnswer: "b",
+        explanation:
+          "Quyunun hansı preventorla bağlanmasından asılı olmayaraq manual siyirtmələri bağlayaraq hidravlik siyirtmələri təmir etmək olar.",
+      },
+      {
+        id: 2,
+        label:
+          "b) Quyu kor/kəsici plaşka ilə bağlanmışsa, hidravlik siyirtmələri (HCR) təmir etmək olarmı? (b/x)",
+        correctAnswer: "b",
+        explanation:
+          "Quyunun hansı preventorla bağlanmasından asılı olmayaraq manual siyirtmələri bağlayaraq hidravlik siyirtmələri təmir etmək olar.",
+      },
+      {
+        id: 3,
+        label:
+          'c) Alət quyudadır və o, 5" plaşka ilə bağlanmışdır. Preventor blokuna daha bir cüt 5" plaşka əlavə oluna bilərmi? (b/x)',
+        correctAnswer: "b",
+        explanation:
+          'Əgər alət quyudadırsa və o 5" plaşka ilə bağlanmışsa, onda kor/kəsici plaşka olan yer təzyiq altında olmaz və onu açaraq 5" plaşka ilə əvəz etmək və beləliklə preventor blokuna daha bir 5" plaşka əlavə etmək olar.',
+      },
     ],
   },
   {
@@ -4228,6 +4645,32 @@ const questions = [
   },
   {
     question:
+      "Aşağıdakı preventorun hissələrinin nömrələrini yazın.\n[sqa1.png]",
+    category: "Sualtı quyular. Avadanlıq",
+    questionType: "diagram-labeling",
+    items: [
+      { id: 1, label: "Yuxarı universal preventor", correctAnswer: "3" },
+      { id: 2, label: "Quyuağzı (aşağı) hidromufta", correctAnswer: "9" },
+      {
+        id: 3,
+        label: "Boğma/Ştuser xəttlərinin elastik hissələri",
+        correctAnswer: "2",
+      },
+      { id: 4, label: "Plaşkalar", correctAnswer: "8" },
+      {
+        id: 5,
+        label: "Şarnirli birləşmə (bucaq kompensatoru)",
+        correctAnswer: "1",
+      },
+      {
+        id: 6,
+        label: "Rayzerin hidromuftası (Yuxarı hidromufta)",
+        correctAnswer: "4",
+      },
+    ],
+  },
+  {
+    question:
       "Sualtı quyularda avadanlıq - divertor sistemləri zamanı yarımdalan qazma qurğusu rayzerlə quyunun yuxarı hissəsini qazır. Əgər bu laylardan qaz gələrsə və o, divertor vasitəsilə kənarlaşdırılarsa, bu zaman ən ehtimallı risk nədir?",
     options: [
       "Rayzerin partlaması.",
@@ -4258,6 +4701,25 @@ const questions = [
       "Düzgün cavabdan aydındır.",
       "Düzgün cavabdan aydındır.",
       "Teleskopik birləşmənin kipləşdiricisi konstruksiyada ən zəif elementdir.",
+    ],
+  },
+  {
+    question:
+      "Hydril GL universal preventorunun hissələrinin nömrələrini yazın.\n[uniprevent.png]",
+    category: "Sualtı quyular. Avadanlıq",
+    questionType: "diagram-labeling",
+    items: [
+      { id: 1, label: "Açma kamerası", correctAnswer: "4" },
+      { id: 2, label: "Bağlama kamerası", correctAnswer: "6" },
+      { id: 3, label: "Əlavə kamera", correctAnswer: "8" },
+      {
+        id: 4,
+        label: "Açma kamerasının başlığı (yuxarısı)",
+        correctAnswer: "3",
+      },
+      { id: 5, label: "Paker", correctAnswer: "2" },
+      { id: 6, label: "Porşen", correctAnswer: "5" },
+      { id: 7, label: "Porşenin kipləşdiriciləri", correctAnswer: "7" },
     ],
   },
   {
@@ -4417,8 +4879,76 @@ const questions = [
     ],
   },
   {
+    question: "Aşağıdakı hissələrin nömrələrini yazın.\n[hidromuftalar.png]",
+    category: "Sualtı quyular. Avadanlıq. Hidromuftalar",
+    questionType: "diagram-labeling",
+    items: [
+      { id: 1, label: "Aşağı (quyuağzı) hidromufta", correctAnswer: "9" },
+      { id: 2, label: "Şarnirli birləşmə", correctAnswer: "1" },
+      {
+        id: 3,
+        label: "Rayzerin hidromuftası (Yuxarı hidromufta)",
+        correctAnswer: "4",
+      },
+    ],
+  },
+  {
     question:
-      "Sualtı quyularda avadanlıq - boğma və ştuser xəttlərinin əsas (yan çıxış) siyirtmələri zamanı qazma zamanı boğma və ştuser xəttlərinin əsas siyirtmələri hansı vəziyyətdə olmalıdır?",
+      "[hidromuftalar.png]\nŞəkildə 9 nömrə ilə göstərilən aşağı (quyuağzı) hidromuftanın minimal nominal təzyiqi (minimal dözə biləcəyi təzyiq) nəyə bərabər olmalıdır?",
+    options: [
+      "Rayzerin dözə biləcəyi (nominal) təzyiqə.",
+      "Yuxarı universal preventorun nominal təzyiqinə.",
+      "Aşağı universal preventorun nominal təzyiqinə.",
+      "Plaşkaların nominal təzyiqinə.",
+    ],
+    category: "Sualtı quyular. Avadanlıq. Hidromuftalar",
+    correctIndex: 3,
+    optionExplanations: [
+      "Rayzer quyu bağlandıqdan sonra ümumiyyətlə təzyiq altında olmur. Ona görə müqayisə yersizdir.",
+      "Aşağı hidromufta preventor blokunun altında yerləşir və quyu hər hansı preventorla bağlanarkən təzyiq altında qalır. Ona görə də o, ondan yuxarıdakı preventorların dözə biləcəyi ən yüksək təzyiqə dözməlidir. Yuxarı universal preventorun nominal təzyiqi aşağı hidromufta üçün kifayət deyil.",
+      "Aşağı universal preventorun nominal təzyiqi aşağı hidromufta üçün kifayət deyil.",
+      "Aşağı hidromufta preventor blokunun altında yerləşir və quyu hər hansı preventorla bağlanarkən təzyiq altında qalır. Plaşkaların nominal təzyiqi universal preventorlara nisbətən daha böyük olduğundan bu cavab düzgündür.",
+    ],
+  },
+  {
+    question:
+      "[hidromuftalar.png]\nŞəkildə 4 nömrə ilə göstərilən yuxarı (rayzer) hidromuftanın minimal nominal təzyiqi (minimal dözə biləcəyi təzyiq) nəyə bərabər olmalıdır?",
+    options: [
+      "Rayzerin dözə biləcəyi (nominal) təzyiqə.",
+      "Yuxarı universal preventorun nominal təzyiqinə.",
+      "Aşağı universal preventorun nominal təzyiqinə.",
+      "Plaşkaların nominal təzyiqinə.",
+    ],
+    category: "Sualtı quyular. Avadanlıq. Hidromuftalar",
+    correctIndex: 1,
+    optionExplanations: [
+      "Rayzer quyu bağlandıqdan sonra ümumiyyətlə təzyiq altında olmur.",
+      "Sxemdən görünür ki, yuxarı hidromuftadan yuxarıda ancaq yuxarı universal preventor yerləşir. Ondan aşağıdakı preventorlar bağlanan zaman yuxarı hidromufta təzyiq altında olmur. Ona görə də onun minimal nominal təzyiqi yuxarı universal preventorun nominal təzyiqinə bərabər olmalıdır.",
+      "Aşağı universal preventor yuxarı hidromuftadan aşağıda yerləşir.",
+      "Plaşkalar yuxarı hidromuftadan aşağıda yerləşir.",
+    ],
+  },
+  {
+    question:
+      "Hidromuftanın konstruksiyasının hansı xüsusiyyəti onun açılmasını asanlaşdırır?",
+    options: [
+      "Yayın enerjisi.",
+      "Dəniz suyunun hidrostatikası.",
+      "Açma kamerasının porşeninin sahəsinin daha böyük olması.",
+      "Hidromuftanın açılması üçün həmişə daha yüksək təzyiq tələb olunur.",
+    ],
+    category: "Sualtı quyular. Avadanlıq",
+    correctIndex: 2,
+    optionExplanations: [
+      "Yayın enerjisi hidromuftanın açılmasını asanlaşdırmır, əksinə bağlı saxlayır.",
+      "Dəniz suyunun hidrostatikası hidromuftanın açılmasına kömək etmir, çünki o, hər iki tərəfdən eyni təzyiqə məruz qalır.",
+      "Açma kamerasının porşeninin sahəsinin daha böyük olması hidromuftanın açılması üçün tələb olunan təzyiqi azaldır və bu, onun konstruksiyasının xüsusiyyətidir.",
+      "Hidromuftanın açılması üçün həmişə daha yüksək təzyiq tələb olunmur. Bu ifadə səhvdir.",
+    ],
+  },
+  {
+    question:
+      "Qazma zamanı boğma və ştuser xəttlərinin əsas siyirtmələri hansı vəziyyətdə olmalıdır?",
     options: ["Açıq", "Bağlı"],
     category:
       "Sualtı quyular. Avadanlıq. Boğma və ştuser xəttlərinin əsas (yan çıxış) siyirtmələri",
@@ -4429,8 +4959,7 @@ const questions = [
     ],
   },
   {
-    question:
-      "Sualtı quyularda avadanlıq - boğma və ştuser xəttlərinin əsas (yan çıxış) siyirtmələri zamanı Cameron AF tipli siyirtmələr nəyin köməyilə bağlanır?",
+    question: "Cameron AF tipli siyirtmələr nəyin köməyilə bağlanır?",
     options: [
       "Dəniz suyunun hidrostatikasının.",
       "Ancaq hidravlik təzyiqin.",
@@ -4448,8 +4977,60 @@ const questions = [
     ],
   },
   {
+    question: "Aşağıdakı hissələrin nömrələrini yazın.\n[idaresystm1.png]",
+    category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
+    questionType: "diagram-labeling",
+    items: [
+      {
+        id: 1,
+        label: "Preventorun üstündə yerləşdirilən akkumulyatorlar",
+        correctAnswer: "6",
+      },
+      { id: 2, label: "Qazmaçının paneli", correctAnswer: "14" },
+      { id: 3, label: "Mini panel", correctAnswer: "16" },
+      { id: 4, label: "Enerji mənbəyi", correctAnswer: "8" },
+      { id: 5, label: "Stansiyadakı akkumulyatorlar", correctAnswer: "1" },
+      { id: 6, label: "Birləşdirici şlanq", correctAnswer: "2" },
+      {
+        id: 7,
+        label: "Hidravlik idarəetmə manifoldu (stansiya)",
+        correctAnswer: "11",
+      },
+      { id: 8, label: "Şlanq makarası", correctAnswer: "3" },
+      { id: 9, label: "Çoxkanallı şlanqlar", correctAnswer: "4" },
+      { id: 10, label: "Kollektor", correctAnswer: "5" },
+    ],
+  },
+  {
     question:
-      "Sualtı quyularda avadanlıq - idarəetmə sistemləri zamanı sualtı preventorların pilot idarəetmə sisteminin üç funksiyasını göstərin.",
+      "Sualtı preventorların idarəetmə sistemində aşağıdakı dörd təzyiqdən istifadə edilir:\n1. Universal preventorun təzyiqi.\n2. Manifoldun təzyiqi.\n3. Pilot sisteminin təzyiqi.\n4. Akkumulyatorun tənzimlənməmiş təzyiqi.\n\nAşağıdakı funksiyaların hər biri bu təzyiqlərin hansı ilə idarə olunur?\nCavabınızı müvafiq rəqəmlə (1, 2, 3 və ya 4) qeyd edin.",
+    category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
+    questionType: "diagram-labeling",
+    items: [
+      { id: 1, label: "a) Plaşkalar", correctAnswer: "2" },
+      { id: 2, label: "b) Yuxarı universal preventor", correctAnswer: "1" },
+      { id: 3, label: "c) Aşağı universal preventor", correctAnswer: "1" },
+      { id: 4, label: "d) Kor/kəsici plaşka", correctAnswer: "4" },
+      { id: 5, label: "e) Plaşkaların kilidləri", correctAnswer: "2" },
+      { id: 6, label: "f) Rayzerin hidromuftası", correctAnswer: "2" },
+      { id: 7, label: "g) SPM klapanlar", correctAnswer: "3" },
+      { id: 8, label: "h) Sualtı təzyiq tənzimləyiciləri", correctAnswer: "3" },
+      {
+        id: 9,
+        label: "i) Boğma və ştuser xəttlərinin əsas siyirtmələri",
+        correctAnswer: "2",
+      },
+      {
+        id: 10,
+        label: "j) Sualtı (preventorun üzərinə qoyulmuş) akkumulyatorlar",
+        correctAnswer: "4",
+      },
+    ],
+  },
+
+  {
+    question:
+      "Sualtı preventorların pilot idarəetmə sisteminin üç funksiyasını göstərin.",
     options: [
       "SPM klapanların açılması",
       "Təzyiq tənzimləyicilərinin (requlyatorlarının) nizamlanması (müəyyən təzyiqə)",
@@ -4467,7 +5048,7 @@ const questions = [
   },
   {
     question:
-      "Sualtı quyularda avadanlıq - idarəetmə sistemləri zamanı sualtı preventorun pilot sistemi səthə çıxışı olan qapalı sistemdir. Düzdür/Səhvdir",
+      "Sualtı preventorun pilot sistemi səthə çıxışı olan qapalı sistemdir.",
     options: ["Doğrudur", "Səhvdir"],
     category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
     correctIndex: 0,
@@ -4478,7 +5059,7 @@ const questions = [
   },
   {
     question:
-      "Sualtı quyularda avadanlıq - idarəetmə sistemləri zamanı normal halda sualtı preventorların idarəetmə sistemində hidravlik maye kimi aşağıdakılardan hansı işlədilir?",
+      "Normal halda sualtı preventorların idarəetmə sistemində hidravlik maye kimi aşağıdakılardan hansı işlədilir?",
     options: [
       "Neft",
       "Duzlu su",
@@ -4496,7 +5077,7 @@ const questions = [
   },
   {
     question:
-      "Sualtı quyularda avadanlıq - idarəetmə sistemləri zamanı göndərilən pilot siqnalı/təzyiqi ancaq seçimli kollektora verilir. Düzdür/Səhvdir",
+      "Göndərilən pilot siqnalı/təzyiqi ancaq seçimli kollektora verilir.",
     options: ["Doğrudur", "Səhvdir"],
     category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
     correctIndex: 1,
@@ -4506,8 +5087,7 @@ const questions = [
     ],
   },
   {
-    question:
-      "Sualtı quyularda avadanlıq - idarəetmə sistemləri zamanı işçi təzyiq (siqnal) ancaq seçilmiş kollektora gedir. Düzdür/Səhvdir",
+    question: "Işçi təzyiq (siqnal) ancaq seçilmiş kollektora gedir.",
     options: ["Doğrudur", "Səhvdir"],
     category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
     correctIndex: 0,
@@ -4518,7 +5098,7 @@ const questions = [
   },
   {
     question:
-      "Sualtı quyularda avadanlıq - idarəetmə sistemləri zamanı məkik klapanlar (shuttle valves) işçi sistemi pilot sistemindən ayırmaq üçündür. Düzdür/Səhvdir",
+      "Məkik klapanlar (shuttle valves) işçi sistemi pilot sistemindən ayırmaq üçündür.",
     options: ["Doğrudur", "Səhvdir"],
     category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
     correctIndex: 1,
@@ -4529,7 +5109,7 @@ const questions = [
   },
   {
     question:
-      "Sualtı quyularda avadanlıq - idarəetmə sistemləri zamanı universal preventor bağlı vəziyyətdən sonra neytral vəziyyətə qoyulmuşdur. Aşağıdakılardan hansı doğrudur? (İki cavab)",
+      "Universal preventor bağlı vəziyyətdən sonra neytral vəziyyətə qoyulmuşdur. Aşağıdakılardan hansı doğrudur? (İki cavab)",
     options: [
       "Preventoru nə açıq, nə də bağlı vəziyyətdə saxlayan işçi təzyiq yoxdur.",
       "İşçi təzyiq hələ də onu bağlı vəziyyətdə saxlayır.",
@@ -4547,7 +5127,7 @@ const questions = [
   },
   {
     question:
-      "API normativlərinə görə qazma əməliyyatı zamanı universal preventor hansı rəngdə işıqla göstərilməlidir?",
+      "API (ANI) normativlərinə görə qazma əməliyyatı zamanı universal preventor hansı rəngdə işıqla göstərilməlidir?",
     options: ["Narıncı", "Yaşıl", "Göy", "Sarı", "Qırmızı"],
     category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
     correctIndex: 1,
@@ -4561,7 +5141,7 @@ const questions = [
   },
   {
     question:
-      "API normativlərinə görə qazma əməliyyatı zamanı plaşkalar hansı rəngdə işıqla göstərilməlidir?",
+      "API (ANI) normativlərinə görə qazma əməliyyatı zamanı plaşkalar hansı rəngdə işıqla göstərilməlidir?",
     options: ["Narıncı", "Yaşıl", "Göy", "Sarı", "Qırmızı"],
     category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
     correctIndex: 1,
@@ -4575,7 +5155,7 @@ const questions = [
   },
   {
     question:
-      "API normativlərinə görə qazma əməliyyatı zamanı hidromuftalar hansı rəngdə işıqla göstərilməlidir?",
+      "API (ANI) normativlərinə görə qazma əməliyyatı zamanı hidromuftalar hansı rəngdə işıqla göstərilməlidir?",
     options: ["Narıncı", "Yaşıl", "Göy", "Sarı", "Qırmızı"],
     category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
     correctIndex: 1,
@@ -4589,7 +5169,7 @@ const questions = [
   },
   {
     question:
-      "API normativlərinə görə qazma əməliyyatı zamanı kollektorların kilidləri hansı rəngdə işıqla göstərilməlidir?",
+      "API (ANI) normativlərinə görə qazma əməliyyatı zamanı kollektorların kilidləri hansı rəngdə işıqla göstərilməlidir?",
     options: ["Narıncı", "Yaşıl", "Göy", "Sarı", "Qırmızı"],
     category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
     correctIndex: 1,
@@ -4603,7 +5183,7 @@ const questions = [
   },
   {
     question:
-      "API normativlərinə görə qazma əməliyyatı zamanı boğma və ştuser xəttlərinin əsas siyirtmələri hansı rəngdə işıqla göstərilməlidir?",
+      "API (ANI) normativlərinə görə qazma əməliyyatı zamanı boğma və ştuser xəttlərinin əsas siyirtmələri hansı rəngdə işıqla göstərilməlidir?",
     options: ["Narıncı", "Yaşıl", "Göy", "Sarı", "Qırmızı"],
     category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
     correctIndex: 1,
@@ -4617,7 +5197,7 @@ const questions = [
   },
   {
     question:
-      "API normativlərinə görə qazma əməliyyatı zamanı seçilmiş kollektor hansı rəngdə işıqla göstərilməlidir?",
+      "API (ANI) normativlərinə görə qazma əməliyyatı zamanı seçilmiş kollektor hansı rəngdə işıqla göstərilməlidir?",
     options: ["Narıncı", "Yaşıl", "Göy", "Sarı", "Qırmızı"],
     category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
     correctIndex: 2,
@@ -4633,7 +5213,7 @@ const questions = [
   },
   {
     question:
-      "Sualtı quyularda avadanlıq - idarəetmə sistemləri zamanı sualtı preventorlarda plaşkaların 3-vəziyyətli 4-yollu klapanları hansı tipə aiddir?",
+      "Sualtı preventorlarda plaşkaların 3-vəziyyətli 4-yollu klapanları hansı tipə aiddir?",
     options: [
       "Blok vəziyyətində (Neytral vəziyyətdə) təzyiqi buraxan selector tipli klapan.",
       "Blok vəziyyətində (Neytral vəziyyətdə) təzyiqi buraxan manipulyator tipli klapan.",
@@ -4651,6 +5231,69 @@ const questions = [
   },
   {
     question:
+      "Qazmaçı panelindən plaşka bağlanırsa normal halda aşağıdakılarda hansı dəyişikliklər müşahidə olunmalıdır?\n\nCavablar: 1 - Sabit, 2 - Azalar sonra artar, 3 - İşıq dəyişər, 4 - İşləyər sonra dayanar",
+    category: "Sualtı quyular. Avadanlıq. İdarəetmə sistemləri",
+    questionType: "diagram-labeling",
+    items: [
+      {
+        id: 1,
+        label: "Universal preventorun pilot təzyiqi",
+        correctAnswer: "1",
+        explanation:
+          "Pilot təzyiq sabit qalır, çünki o, yalnız siqnal ötürmək üçündür.",
+      },
+      {
+        id: 2,
+        label: "Universal preventorun həqiqi təzyiqi",
+        correctAnswer: "1",
+        explanation:
+          "Universal preventorun xəttindəki təzyiq sabit qalır, çünki bu əməliyyat zamanı ona təsir olunmur.",
+      },
+      {
+        id: 3,
+        label: "Manifoldun pilot təzyiqi",
+        correctAnswer: "1",
+        explanation: "Manifoldun pilot təzyiqi sabit qalır.",
+      },
+      {
+        id: 4,
+        label: "Manifoldun həqiqi təzyiqi",
+        correctAnswer: "2",
+        explanation:
+          "Plaşka bağlanarkən manifolddan maye sərf olunur, təzyiq əvvəlcə azalır, sonra nasoslar işə düşüb təzyiqi bərpa edir.",
+      },
+      {
+        id: 5,
+        label: "Akkumulyatorun təzyiqi",
+        correctAnswer: "2",
+        explanation:
+          "Akkumulyatordan maye sərf olunduğu üçün təzyiq əvvəlcə azalır, sonra nasoslar işə düşüb təzyiqi bərpa edir.",
+      },
+      {
+        id: 6,
+        label: "Plaşkaların işıqları",
+        correctAnswer: "3",
+        explanation:
+          "Plaşkanın vəziyyəti dəyişdiyi üçün işıq da dəyişir (açıqdan bağlıya və ya əksinə).",
+      },
+      {
+        id: 7,
+        label: "Hidravlik mayenin sərf göstəricisi",
+        correctAnswer: "4",
+        explanation:
+          "Plaşka bağlanarkən maye sərf olunur, göstərici işləyir. Bağlanma bitdikdə dayanır.",
+      },
+      {
+        id: 8,
+        label: "Buruğun hava sisteminin təzyiqi",
+        correctAnswer: "1",
+        explanation:
+          "Buruğun hava sistemindəki təzyiq bu əməliyyatdan təsirlənmir, sabit qalır.",
+      },
+    ],
+  },
+  {
+    question:
       "Sualtı quyularda avadanlıq - sualtı akkumulyatorlar zamanı preventor stansiyasındakı akkumulyatorların normal ilkin yükləmə təzyiqi 1000 psi-dır. Əgər rayzerin uzunluğu 2000 fut, dəniz suyunun qradienti 0,45 psi/fut – dursa, preventorun üzərində yerləşdirilmiş akkumulyator balonlarının ilkin yükləmə təzyiqi nə qədər olmalıdır?",
     options: ["1000 psi", "1450 psi", "1900 psi", "2000 psi"],
     category: "Sualtı quyular. Avadanlıq. Sualtı akkumulyatorlar",
@@ -4660,68 +5303,6 @@ const questions = [
       "Səhv hesablamanın nəticəsidir.",
       "Preventorun üzərinə yerləşdirilmiş (avtonom) akkumulyatorların ilkin yükləmə təzyiqi dəniz suyunun hidrostatikası qədər çox olmalıdır. Ona görə də axtarılan təzyiq: 1000 + 2000 × 0,45 = 1000 + 900 = 1900 psi.",
       "Səhv hesablamanın nəticəsidir.",
-    ],
-  },
-  {
-    question:
-      "Preventor stansiyasının verilmiş sxeminə görə avadanlıqların nömrələrini qeyd edin:",
-    category: "Yerüstü quyular. Avadanlıq",
-    questionType: "diagram-labeling",
-    image: "images/image20.png",
-    items: [
-      { id: 1, label: "Elektrik nasosu", correctAnswer: "10" },
-      { id: 2, label: "Akkumulyatorun buraxıcı klapanı", correctAnswer: "18" },
-      {
-        id: 3,
-        label: "Elektrik nasosunun birtərəfli klapanı",
-        correctAnswer: "15",
-      },
-      {
-        id: 4,
-        label: "Manifold təzyiqinin tənzimləyicisi (requlyatoru)",
-        correctAnswer: "20",
-      },
-      {
-        id: 5,
-        label: "Akkumulyatorların ayırıcı siyirtməsi",
-        correctAnswer: "16",
-      },
-      {
-        id: 6,
-        label: "Təzyiq sensorları (ötürücüləri)",
-        correctAnswer: "31, 32, 33",
-      },
-      { id: 7, label: "Akkumulyatorlar (balonlar)", correctAnswer: "17" },
-      {
-        id: 8,
-        label: "Universal preventorun təzyiqinin tənzimləyicisi",
-        correctAnswer: "27",
-      },
-      { id: 9, label: "3 vəziyyətli 4 yollu klapanlar", correctAnswer: "22" },
-      { id: 10, label: "Pnevmatik nasos", correctAnswer: "6" },
-      {
-        id: 11,
-        label: "Akkumulyatorun təzyiqinin manometri",
-        correctAnswer: "28",
-      },
-      {
-        id: 12,
-        label: "Universal preventorun təzyiqinin manometri",
-        correctAnswer: "30",
-      },
-      { id: 13, label: "Manifold təzyiqinin manometri", correctAnswer: "29" },
-      {
-        id: 14,
-        label: "Elektrik nasosunun qoşma/ayırma relesi (kontakt manometri)",
-        correctAnswer: "11",
-      },
-      {
-        id: 15,
-        label: "Pnevmatik nasosun qoşma/ayırma relesi (kontakt manometri)",
-        correctAnswer: "4",
-      },
-      { id: 16, label: "Baypas klapan", correctAnswer: "23" },
-      { id: 17, label: "Stansiya/Panel çeviricisi", correctAnswer: "26" },
     ],
   },
 ];

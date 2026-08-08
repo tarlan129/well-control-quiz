@@ -243,7 +243,7 @@ const TERMS = [
     ],
   },
   {
-    t: "3QT – Quyudibi Təzyiq",
+    t: "QT – Quyudibi Təzyiq",
     p: [
       "Quyudakı qazma məhlulunun və ya başqa fluidlərin hidrostatik təzyiqlərinin, QB və ya HF-da saxlanılan izafi təzyiqlərin və həlqəvi fəzada hidrodinamik təzyiq itkilərinin cəmi şəklində quyu dibinə göstərilən təzyiqdir.",
     ],
@@ -638,7 +638,7 @@ function renderOptions(q, st, multi) {
 }
 
 function renderDiagram(q, st) {
-  let html = `<p class="hint">Hər avadanlığın sxemdəki nömrəsini yazın.</p><div class="diag">`;
+  let html = `<p class="hint">Hər avadanlığın sxemdəki nömrəsini yazın. Yaxud suallara 'b' (Bəli) və ya 'x' (Xeyr) ilə cavab verin.</p><div class="diag">`;
   q.items.forEach((it, idx) => {
     const val = st ? (st.vals[idx] ?? "") : (diagramVals[it.id] ?? "");
     const perOk = st ? clean(val) === clean(it.correctAnswer) : null;
@@ -647,6 +647,10 @@ function renderDiagram(q, st) {
       <input class="diag-input" data-id="${it.id}" value="${esc(val)}" ${st ? "disabled" : ""} placeholder="№">
       ${st ? `<span class="diag-ans">${perOk ? "✔" : "✘ düzgün: " + esc(it.correctAnswer)}</span>` : ""}
     </div>`;
+    // İzahat göstər (əgər varsa)
+    if (st && it.explanation) {
+      html += `<div class="expl" style="margin-top:4px;margin-bottom:8px;padding:8px 12px;background:#f8f9fa;border-radius:6px;font-size:0.9rem;color:#475467;">${esc(it.explanation)}</div>`;
+    }
   });
   html += `</div>`;
   if (!st)
